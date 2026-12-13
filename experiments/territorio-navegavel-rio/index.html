@@ -114,8 +114,11 @@ const reduzido = matchMedia("(prefers-reduced-motion: reduce)").matches;
 const cv = document.getElementById("rio"), ctx = cv.getContext("2d");
 let W,H,t=0,mergulho=0,alvoMergulho=0,frameAgendado=false;
 const ancora=document.getElementById("ancora-rio");
-/* Âncora explícita do Rio na arte (coordenadas normalizadas da composição).
-   A mesma câmera corrente alimenta desenho e marcador: projeção compartilhada. */
+/* Âncora explícita do Rio na arte (coordenadas normalizadas da composição),
+   projetada pela câmera corrente. Honestidade geométrica: desenha() ainda
+   rasteriza em coordenadas de tela e alarga a correnteza (morph artístico),
+   sem amostrar o mundo pela inversa da câmera — marcador×fórmula está
+   verificado, marcador×glifo ainda não. Não afirmar marco medido. */
 const ANCORA_RIO={u:0.62,v:0.72};
 function camera(){return{zoom:1+mergulho*1.6,fx:0.5+mergulho*0.12,fy:0.5+mergulho*0.22};}
 function projectAnchor({u,v},{zoom,fx,fy},{width,height}){
@@ -131,7 +134,7 @@ function posicionaAncora(){
 function agendar(){ if(frameAgendado)return; frameAgendado=true;
   requestAnimationFrame(()=>{frameAgendado=false;desenha();}); }
 function tamanho(){W=cv.width=cv.clientWidth*devicePixelRatio;H=cv.height=cv.clientHeight*devicePixelRatio;}
-addEventListener("resize",()=>{tamanho();posicionaAncora();});tamanho();
+addEventListener("resize",()=>{tamanho();posicionaAncora();agendar();});tamanho();
 /* Paisagem mínima em caracteres: céu, arco, margens e o rio fluindo.
    Ao seguir a correnteza, a câmera mergulha no rio (mergulho 0→1):
    a paisagem vira correnteza, e a leitura nasce na margem abaixo. */
@@ -166,7 +169,15 @@ document.getElementById("sem-txai").addEventListener("click",e=>{
   e.currentTarget.textContent=sem?"Chamar o TxAI de volta":"Explorar sem o TxAI";
 });
 document.getElementById("txai-fechar").addEventListener("click",()=>{caixa.hidden=true;});
-addEventListener("scroll",()=>{ if(scrollY<innerHeight*0.4&&alvoMergulho===1){alvoMergulho=0;agendar();} },{passive:true});
+/* Retorno é gesto explícito (link ao panorama), nunca inferido da rolagem:
+   a rolagem suave da entrada não pode cancelar a intenção de mergulhar. */
+document.querySelectorAll('a[href="#panorama"]').forEach(link=>
+  link.addEventListener("click",()=>{
+    alvoMergulho=0;
+    if(reduzido){mergulho=0;}
+    agendar();
+  })
+);
 </script>
 </body>
 </html>

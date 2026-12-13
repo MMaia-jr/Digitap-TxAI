@@ -36,3 +36,14 @@ def test_dois_eixos_e_memoria_nao_consultada():
     assert "natureza: interpretação" in S and "expressão artística" in S
     assert "ainda não foi consultada" in S
     assert "não foram reunidas neste recorte" in S
+
+def test_regressoes_chromium_corrigidas():
+    # mergulho preservado durante rolagem: nenhum listener de scroll cancela intenção
+    assert "scrollY<innerHeight" not in S
+    # resize redesenha (canvas não fica transparente em reduced-motion)
+    assert 'addEventListener("resize",()=>{tamanho();posicionaAncora();agendar();});' in S
+    # retorno explícito e instantâneo em movimento reduzido
+    assert """document.querySelectorAll('a[href="#panorama"]')""" in S
+    assert "if(reduzido){mergulho=0;}" in S
+    # honestidade geométrica: morph, não câmera do mundo
+    assert "marcador×glifo ainda não" in S
