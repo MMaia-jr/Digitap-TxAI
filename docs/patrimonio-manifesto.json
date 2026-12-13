@@ -1,0 +1,105 @@
+{
+  "schema": "txai-patrimonio-manifesto/1",
+  "data": "2026-12-13",
+  "itens": [
+    {
+      "id": "avatar-a-png",
+      "descricao": "Avatar A companheiro neon (aprovado)",
+      "sha256": "6c841e5c303e7bd558e08a4619c0efde0e98a34c42c7f64b9e3ccab5569041a3",
+      "estado": "produzido",
+      "destino": "drive",
+      "origem": "acervo local/Drive Instagram Maia + Txai",
+      "executor": "TxAI via Muse, sob direção de Marcos Maia",
+      "direitos": "pendente de decisão de licença; não publicar sem autorização",
+      "versao": "2026-12-13"
+    },
+    {
+      "id": "avatar-a-ascii",
+      "descricao": "Matriz ASCII avatar A 150 colunas",
+      "sha256": "e30bdd27f4280f734de69e6cb27ad016746642018b170ce5b846adda747aebf3",
+      "estado": "produzido",
+      "destino": "drive",
+      "origem": "acervo local/Drive Instagram Maia + Txai",
+      "executor": "TxAI via Muse, sob direção de Marcos Maia",
+      "direitos": "pendente de decisão de licença; não publicar sem autorização",
+      "versao": "2026-12-13"
+    },
+    {
+      "id": "guia-avatar",
+      "descricao": "Guia rig v1 expressões",
+      "sha256": "da6dbc17d6733d8f115692107fe81216bc7eb358a17306c0e96a7eea34446ce7",
+      "estado": "produzido",
+      "destino": "drive",
+      "origem": "acervo local/Drive Instagram Maia + Txai",
+      "executor": "TxAI via Muse, sob direção de Marcos Maia",
+      "direitos": "pendente de decisão de licença; não publicar sem autorização",
+      "versao": "2026-12-13"
+    },
+    {
+      "id": "codigo-expressoes",
+      "descricao": "Código expressões v1",
+      "sha256": "7cd699a69138300eda691332ce0dd67174fb8b8cfe9deec2d834ceee0dcfcfd2",
+      "estado": "produzido",
+      "destino": "pendente",
+      "origem": "acervo local/Drive Instagram Maia + Txai",
+      "executor": "TxAI via Muse, sob direção de Marcos Maia",
+      "direitos": "pendente de decisão de licença; não publicar sem autorização",
+      "versao": "2026-12-13"
+    },
+    {
+      "id": "folha-expressoes",
+      "descricao": "Folha de expressões",
+      "sha256": "7b37aeb9314539f2d06a24bd89ca854be2be7c43216f64fbc7f936084d7c7f05",
+      "estado": "produzido",
+      "destino": "drive",
+      "origem": "acervo local/Drive Instagram Maia + Txai",
+      "executor": "TxAI via Muse, sob direção de Marcos Maia",
+      "direitos": "pendente de decisão de licença; não publicar sem autorização",
+      "versao": "2026-12-13"
+    },
+    {
+      "id": "codigo-ascii-articulado",
+      "descricao": "Motor ASCII articulado v1",
+      "sha256": "f5dfc4948a0029576f612325a5d610f8b71ae2f29cf3e68802021f3cbb5b74f9",
+      "estado": "produzido",
+      "destino": "pendente",
+      "origem": "acervo local/Drive Instagram Maia + Txai",
+      "executor": "TxAI via Muse, sob direção de Marcos Maia",
+      "direitos": "pendente de decisão de licença; não publicar sem autorização",
+      "versao": "2026-12-13"
+    },
+    {
+      "id": "esqueleto-json",
+      "descricao": "Esqueleto intercambiável JSON",
+      "sha256": "b0f3fffdccf43aea185aaf71320c2680c747f93a61285ce4b8c43b45bea111cb",
+      "estado": "produzido",
+      "destino": "pendente",
+      "origem": "acervo local/Drive Instagram Maia + Txai",
+      "executor": "TxAI via Muse, sob direção de Marcos Maia",
+      "direitos": "pendente de decisão de licença; não publicar sem autorização",
+      "versao": "2026-12-13"
+    },
+    {
+      "id": "folha-modelo",
+      "descricao": "Folha modelo 8 posições",
+      "sha256": "7977fc382c1dfcc108e4531e3a5fac0b81b619c523f6e077fce55ab3fdcfbea4",
+      "estado": "produzido",
+      "destino": "drive",
+      "origem": "acervo local/Drive Instagram Maia + Txai",
+      "executor": "TxAI via Muse, sob direção de Marcos Maia",
+      "direitos": "pendente de decisão de licença; não publicar sem autorização",
+      "versao": "2026-12-13"
+    },
+    {
+      "id": "rig-v2-readme",
+      "descricao": "README txai-rig-v2 Drive",
+      "sha256": "836df8b128a8ebc812241aba5a0f30e83f40b24289eaec2a3590ad27bcef37d6",
+      "estado": "produzido",
+      "destino": "drive",
+      "origem": "acervo local/Drive Instagram Maia + Txai",
+      "executor": "TxAI via Muse, sob direção de Marcos Maia",
+      "direitos": "pendente de decisão de licença; não publicar sem autorização",
+      "versao": "2026-12-13"
+    }
+  ]
+}
