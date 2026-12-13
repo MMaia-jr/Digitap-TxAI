@@ -14,6 +14,7 @@ header{position:fixed;inset:0 0 auto;z-index:5;display:flex;justify-content:spac
 header b span{color:var(--mag)}header nav{display:flex;gap:1rem;flex-wrap:wrap}header a{color:var(--mut);text-decoration:none}
 .hero{min-height:100svh;display:grid;align-content:end;padding:6rem clamp(1rem,5vw,4rem) 3rem;position:relative;overflow:hidden}
 #rio{position:absolute;inset:0;width:100%;height:100%}
+#ancora-rio{position:absolute;z-index:2;transform:translate(-50%,-50%);border:1px solid var(--cyan);border-radius:999px;padding:.15rem .6rem;background:#040814cc;color:var(--cyan);font-size:.78rem;pointer-events:none}
 .hero .copy{position:relative;max-width:42rem;text-shadow:0 2px 18px #000}
 .kicker{color:var(--cyan);letter-spacing:.12em;text-transform:uppercase;font-size:.8rem}
 h1{font-size:clamp(2.2rem,7vw,5rem);line-height:1.02;margin:.4rem 0}h1 em{color:var(--cyan);font-style:normal}
@@ -52,6 +53,7 @@ footer{padding:3rem clamp(1rem,5vw,4rem);color:var(--mut);border-top:1px solid v
 
 <section class="hero" id="panorama" aria-label="Paisagem de Itaperuna com o Rio Muriaé">
 <canvas id="rio" aria-hidden="true"></canvas>
+<span id="ancora-rio" aria-hidden="true">◎ Rio Muriaé</span>
 <div class="copy">
 <p class="kicker">Território digital navegável · protótipo</p>
 <h1>Siga o <em>Rio Muriaé</em>.</h1>
@@ -69,17 +71,17 @@ footer{padding:3rem clamp(1rem,5vw,4rem);color:var(--mut);border-top:1px solid v
 <p class="kicker">Na margem · conhecimento</p>
 <h2>A vida já está conectada</h2>
 <div class="doc">
-<p><span class="selo">[documento] registro “rio” da candidata DigItap</span></p>
-<p>O Rio Muriaé atravessa a área urbana de Itaperuna. Ele inspira continuidade entre lugares, tempos e pessoas, sem transformar esta paisagem em mapa georreferenciado.</p>
+<p><span class="selo">natureza: fato documentado</span> <span class="selo">cobertura: documentado neste recorte</span></p>
+<p>O Rio Muriaé atravessa a área urbana de Itaperuna. <span class="selo">natureza: interpretação</span> Ele inspira continuidade entre lugares, tempos e pessoas, sem transformar esta paisagem em mapa georreferenciado.</p>
 </div>
-<p class="arte"><span class="selo">[arte]</span> A correnteza de caracteres acima é interpretação nossa do território — ponte baixa, casas na margem, arco de conexões. Arte mostra; documento afirma. Não confundimos os dois.</p>
+<p class="arte"><span class="selo">natureza: expressão artística</span> <span class="selo">cobertura: não se aplica</span> A correnteza de caracteres acima é interpretação nossa do território — ponte baixa, casas na margem, arco de conexões. Arte mostra; documento afirma. Não confundimos os dois.</p>
 
 <a class="afluente" href="https://www.itaperuna.rj.gov.br/pmi/uploads/arquivos/secretaria-meio-ambiente/2024/P3_CM_Itaperuna_rev02.pdf" rel="noopener">
 Fonte S16 — Prefeitura de Itaperuna, Caracterização municipal (2023)
 <small>fonte oficial catalogada no DigItap · consultada em 2026-12-10 · abrir o documento ↗</small></a>
 
 <div class="lacuna" role="note">
-<strong>Lacuna visível:</strong> neste protótipo ainda não há memória correspondente recuperada da Memória Viva sobre o Rio Muriaé. Não inventamos uma. Quando houver registro autorizado, ele deságua aqui — com fonte, data e guardião.
+<strong>Lacuna visível:</strong> a Memória Viva ainda não foi consultada por este protótipo — ausência de consulta não é busca sem resultado, e nenhuma das duas prova que o conhecimento não exista. Séries de enchentes, biodiversidade e clima também não foram reunidas neste recorte. Não inventamos uma. Quando houver registro autorizado, ele deságua aqui — com fonte, data e guardião.
 </div>
 </section>
 
@@ -110,9 +112,26 @@ Fonte S16 — Prefeitura de Itaperuna, Caracterização municipal (2023)
 "use strict";
 const reduzido = matchMedia("(prefers-reduced-motion: reduce)").matches;
 const cv = document.getElementById("rio"), ctx = cv.getContext("2d");
-let W,H,t=0,mergulho=0,alvoMergulho=0;
+let W,H,t=0,mergulho=0,alvoMergulho=0,frameAgendado=false;
+const ancora=document.getElementById("ancora-rio");
+/* Âncora explícita do Rio na arte (coordenadas normalizadas da composição).
+   A mesma câmera corrente alimenta desenho e marcador: projeção compartilhada. */
+const ANCORA_RIO={u:0.62,v:0.72};
+function camera(){return{zoom:1+mergulho*1.6,fx:0.5+mergulho*0.12,fy:0.5+mergulho*0.22};}
+function projectAnchor({u,v},{zoom,fx,fy},{width,height}){
+  const x=width*(0.5+zoom*(u-fx)), y=height*(0.5+zoom*(v-fy));
+  return{x,y,visible:x>=0&&x<=width&&y>=0&&y<=height};
+}
+function posicionaAncora(){
+  const r=cv.getBoundingClientRect();
+  const p=projectAnchor(ANCORA_RIO,camera(),{width:r.width,height:r.height});
+  ancora.style.left=p.x+"px"; ancora.style.top=p.y+"px";
+  ancora.style.display=p.visible?"":"none";
+}
+function agendar(){ if(frameAgendado)return; frameAgendado=true;
+  requestAnimationFrame(()=>{frameAgendado=false;desenha();}); }
 function tamanho(){W=cv.width=cv.clientWidth*devicePixelRatio;H=cv.height=cv.clientHeight*devicePixelRatio;}
-addEventListener("resize",tamanho);tamanho();
+addEventListener("resize",()=>{tamanho();posicionaAncora();});tamanho();
 /* Paisagem mínima em caracteres: céu, arco, margens e o rio fluindo.
    Ao seguir a correnteza, a câmera mergulha no rio (mergulho 0→1):
    a paisagem vira correnteza, e a leitura nasce na margem abaixo. */
@@ -132,13 +151,13 @@ function desenha(){
     else if(v<0.55&&((x*7+y*13)%97===0)){ch=".";cor="#35506b";}
     if(ch){ctx.fillStyle=cor;ctx.globalAlpha=0.25+0.75*(1-mergulho*0.35);ctx.fillText(ch,x*cel,y*cel);}
   }
-  ctx.globalAlpha=1;
-  if(!reduzido||Math.abs(alvoMergulho-mergulho)>0.01)requestAnimationFrame(desenha);
+  ctx.globalAlpha=1; posicionaAncora();
+  if(!reduzido||Math.abs(alvoMergulho-mergulho)>0.01)agendar();
 }
 desenha();
 const fala=document.getElementById("txai-fala"), caixa=document.getElementById("txai");
 document.getElementById("seguir").addEventListener("click",()=>{
-  alvoMergulho=1; if(reduzido){mergulho=1;desenha();}
+  alvoMergulho=1; if(reduzido){mergulho=1;} agendar();
   fala.textContent="Mergulhando com você. Na margem: o que é documento, o que é arte, e o que ainda falta saber.";
 });
 document.getElementById("sem-txai").addEventListener("click",e=>{
@@ -147,7 +166,7 @@ document.getElementById("sem-txai").addEventListener("click",e=>{
   e.currentTarget.textContent=sem?"Chamar o TxAI de volta":"Explorar sem o TxAI";
 });
 document.getElementById("txai-fechar").addEventListener("click",()=>{caixa.hidden=true;});
-addEventListener("scroll",()=>{ if(scrollY<innerHeight*0.4&&alvoMergulho===1){alvoMergulho=0;desenha();} },{passive:true});
+addEventListener("scroll",()=>{ if(scrollY<innerHeight*0.4&&alvoMergulho===1){alvoMergulho=0;agendar();} },{passive:true});
 </script>
 </body>
 </html>

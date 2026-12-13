@@ -67,3 +67,20 @@ Testes: `python3 -m unittest tests.test_territorio_rio -v` na raiz do repo.
   dependências novas. Integração futura como componente autorizado, não
   iframe do site inteiro.
 - Licença pendente de decisão de Marcos.
+
+## Incremento: projeção compartilhada, loop único, dois eixos
+
+- Âncora explícita do Rio (u=0,62, v=0,72 na composição) projetada pela mesma
+  câmera corrente do desenho (`projectAnchor`); fora de quadro, o marcador
+  some — índice fixo do cabeçalho permanece. Regressão em
+  `tests/test_rio_projecao_loop.py` com controle deslocado de propósito.
+- Loop de renderização: hipótese do ChatGPT confirmada no código — scroll e
+  clique chamavam `desenha()` fora do ciclo, duplicando o agendamento.
+  Corrigido com guarda `frameAgendado`/`agendar()`: um único
+  `requestAnimationFrame` no arquivo.
+- Dois eixos por afirmação: natureza (fato documentado / interpretação /
+  expressão artística) × cobertura (documentado neste recorte / não se
+  aplica / não reunido). Memória Viva declarada **ainda não consultada**,
+  distinta de busca sem resultado.
+- Limite: alinhamento visual do marcador com os glifos ainda não medido em
+  navegador; âncora é fixture da composição, não cartografia.
