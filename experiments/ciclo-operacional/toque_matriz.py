@@ -29,29 +29,63 @@ def _dist(a, b):
 
 
 class Body:
-    """O corpo nao e so efetor: informa o que e viavel antes da acao."""
+    """O corpo nao e so efetor: informa o que e viavel antes da acao.
 
-    def __init__(self, rest_pose=REST_POSE):
-        self.shoulder = rest_pose["ombro"]
+    Correcao (descoberta do ChatGPT na PR #3): cadeia de dois segmentos
+    desiguais tem alcance MINIMO |l1-l2| alem do maximo. O alcance e um
+    anel [Rmin, Rmax]; alvo perto demais tambem e inviavel.
+    """
+
+    def __init__(self, rest_pose=REST_POSE, shoulder=None):
+        self.shoulder = shoulder if shoulder is not None else rest_pose["ombro"]
         self.l1 = _dist(rest_pose["ombro"], rest_pose["cotovelo"])
         self.l2 = _dist(rest_pose["cotovelo"], rest_pose["mao"])
+        self.min_reach = abs(self.l1 - self.l2)
         self.max_reach = SAFETY * (self.l1 + self.l2)
 
+    def shifted(self, dx, dy):
+        """Simulacao explicita de deslocamento da raiz/ombro (sem alegar
+        passos ou apoio reais)."""
+        return Body(shoulder=(self.shoulder[0] + dx, self.shoulder[1] + dy))
+
+    def capacity(self):
+        """Consulta de capacidade: o que foi calculado, o que nao foi.
+        Sem porcentagem de confianca para distancia exata."""
+        return {"alcance_min_h": self.min_reach, "alcance_max_h": self.max_reach,
+                "margem_seguranca": SAFETY, "pose_version": POSE_VERSION,
+                "restricoes_avaliadas": ["anel_radial"],
+                "restricoes_nao_avaliadas": ["limites_articulares", "equilibrio_apoio",
+                                             "identidade_visual", "trajetoria"]}
+
     def assess(self, target, region_radius=0.0):
-        """Alvo e regiao, nao ponto: basta alcancar a borda mais proxima."""
+        """Alvo e regiao: intervalo radial [max(0,d-r), d+r] precisa
+        intersectar o anel [Rmin, Rmax]. Residuo = distancia entre
+        intervalos quando nao intersectam (minimo geometrico, nao pose IK)."""
         d_center = _dist(self.shoulder, target)
-        d_edge = max(0.0, d_center - region_radius)
-        feasible = d_edge <= self.max_reach
-        residual = max(0.0, d_edge - self.max_reach)
-        # Ponto efetivamente alcancado (clamp na direcao do alvo).
-        if d_center == 0:
-            reached = self.shoulder
+        lo, hi = max(0.0, d_center - region_radius), d_center + region_radius
+        if hi < self.min_reach:
+            feasible, residual, motivo = False, self.min_reach - hi, "perto-demais"
+        elif lo > self.max_reach:
+            feasible, residual, motivo = False, lo - self.max_reach, "longe-demais"
         else:
-            r = min(d_edge, self.max_reach)
-            reached = (self.shoulder[0] + (target[0] - self.shoulder[0]) / d_center * r,
-                       self.shoulder[1] + (target[1] - self.shoulder[1]) / d_center * r)
-        return {"viavel": feasible, "residuo_h": residual,
-                "distancia_borda_h": d_edge, "alcance_max_h": self.max_reach,
+            feasible, residual, motivo = True, 0.0, "alcancavel"
+        # Ponto alcancado ao longo do raio ombro->alvo.
+        if d_center == 0:
+            direction = (1.0, 0.0)
+        else:
+            direction = ((target[0] - self.shoulder[0]) / d_center,
+                         (target[1] - self.shoulder[1]) / d_center)
+        if feasible:
+            r = min(max(d_center, max(lo, self.min_reach)), min(hi, self.max_reach))
+        elif motivo == "longe-demais":
+            r = self.max_reach
+        else:
+            r = self.min_reach
+        reached = (self.shoulder[0] + direction[0] * r,
+                   self.shoulder[1] + direction[1] * r)
+        return {"viavel": feasible, "motivo": motivo, "residuo_h": residual,
+                "distancia_borda_h": lo, "intervalo_regiao_h": (lo, hi),
+                "alcance_min_h": self.min_reach, "alcance_max_h": self.max_reach,
                 "ponto_alcancado": reached}
 
 
@@ -79,7 +113,8 @@ def run_cycle(*, target, region_radius, scene, lesson, authorized,
     verdict = body.assess(target, region_radius)
     base["residuo_h"] = verdict["residuo_h"]
     base["registro"]["corpo"] = {k: verdict[k] for k in
-                                 ("viavel", "residuo_h", "alcance_max_h")}
+                                 ("viavel", "motivo", "residuo_h",
+                                  "alcance_min_h", "alcance_max_h")}
     if not verdict["viavel"]:
         return {**base, "resultado": "inalcancavel"}
     events = [{"tipo": "contato", "ponto": verdict["ponto_alcancado"],
@@ -94,3 +129,76 @@ def run_cycle(*, target, region_radius, scene, lesson, authorized,
     events.append({"tipo": "efeito", "consequencia": lesson.get("consequencia")})
     base["registro"]["depois"] = {"zoom": scene.zoom}
     return {**base, "resultado": "realizado", "eventos": events}
+
+
+APPROACH_MARGIN_H = 0.02  # folga alem do residuo ao reposicionar a raiz
+
+
+def _experience(target, region_radius, verdict):
+    """Registro exportavel da tentativa (fixture de contrato; nao gravado
+    na Memoria Viva). E o que a tentativa C recupera."""
+    return {"alvo": target, "raio_regiao_h": region_radius,
+            "motivo": verdict["motivo"], "residuo_h": verdict["residuo_h"],
+            "alcance_min_h": verdict["alcance_min_h"],
+            "alcance_max_h": verdict["alcance_max_h"],
+            "pose_version": POSE_VERSION,
+            "estrategia": "reposicionar raiz pelo residuo+folga e reavaliar com o corpo",
+            "persistencia": "registro exportavel; nao gravado na Memoria Viva"}
+
+
+def run_adaptive(*, target, region_radius, scene, lesson, authorized,
+                 idempotency_key, experience=None, max_approach_h=0.65, body=None):
+    """Experimento A/B/C: o caso negativo no centro.
+
+    A: sem experiencia, alvo fora do anel -> falha observavel + experiencia.
+    B (controle): repetir sem recuperar a experiencia -> mesma falha.
+    C: recuperar a experiencia -> propor reposicionamento dentro do limite
+       permitido, reavaliar com o corpo, so entao contato->soltura->efeito.
+    A estrategia usa o residuo da geometria ATUAL (nao um deslocamento
+    memorizado), por isso transfere para situacao inedita -- inclusive
+    perto-demais, onde a adaptacao e afastar-se. Se o reposicionamento
+    necessario excede o limite permitido: precisa-ajuda, sem deslocar
+    a raiz nem produzir efeito. Politica deterministica de referencia:
+    nao prova cognicao de LLM nem aprendizagem persistente.
+    """
+    body = body or Body()
+    if not authorized or not lesson.get("autorizada"):
+        return {"resultado": "bloqueado", "eventos": [], "deslocamento_h": 0.0,
+                "residuo_h": None, "experiencia": None}
+    verdict = body.assess(target, region_radius)
+    if verdict["viavel"]:
+        r = run_cycle(target=target, region_radius=region_radius, scene=scene,
+                      lesson=lesson, authorized=authorized,
+                      idempotency_key=idempotency_key, body=body)
+        return {**r, "deslocamento_h": 0.0, "experiencia": None}
+    exp = _experience(target, region_radius, verdict)
+    if experience is None:
+        return {"resultado": "inalcancavel", "motivo": verdict["motivo"],
+                "eventos": [], "deslocamento_h": 0.0,
+                "residuo_h": verdict["residuo_h"], "experiencia": exp}
+    needed = verdict["residuo_h"] + APPROACH_MARGIN_H
+    if needed > max_approach_h:
+        return {"resultado": "precisa-ajuda", "motivo": verdict["motivo"],
+                "eventos": [], "deslocamento_h": 0.0,
+                "residuo_h": verdict["residuo_h"],
+                "deslocamento_necessario_h": needed,
+                "limite_permitido_h": max_approach_h, "experiencia": exp}
+    d = _dist(body.shoulder, target)
+    if d == 0:
+        ux, uy = 1.0, 0.0
+    else:
+        ux = (target[0] - body.shoulder[0]) / d
+        uy = (target[1] - body.shoulder[1]) / d
+    sign = 1.0 if verdict["motivo"] == "longe-demais" else -1.0
+    moved = body.shifted(sign * ux * needed, sign * uy * needed)
+    recheck = moved.assess(target, region_radius)
+    if not recheck["viavel"]:  # nao simular sucesso apos reposicionar
+        return {"resultado": "inalcancavel", "motivo": recheck["motivo"],
+                "eventos": [], "deslocamento_h": needed,
+                "residuo_h": recheck["residuo_h"], "experiencia": exp}
+    r = run_cycle(target=target, region_radius=region_radius, scene=scene,
+                  lesson=lesson, authorized=authorized,
+                  idempotency_key=idempotency_key, body=moved)
+    return {**r, "deslocamento_h": needed,
+            "direcao": "aproximar" if sign > 0 else "afastar",
+            "experiencia_recuperada": experience, "experiencia": exp}
