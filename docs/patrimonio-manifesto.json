@@ -11,7 +11,12 @@
       "origem": "acervo local/Drive Instagram Maia + Txai",
       "executor": "TxAI via Muse, sob direção de Marcos Maia",
       "direitos": "pendente de decisão de licença; não publicar sem autorização",
-      "versao": "2026-12-13"
+      "versao": "2026-12-13",
+      "verificacao_integridade": {
+        "estado": "verificado-local",
+        "data": "2026-12-13",
+        "metodo": "SHA-256 recalculado sobre bytes recuperados no acervo local/Drive; nao implica autorizacao de divulgacao nem aceite"
+      }
     },
     {
       "id": "avatar-a-ascii",
@@ -22,7 +27,12 @@
       "origem": "acervo local/Drive Instagram Maia + Txai",
       "executor": "TxAI via Muse, sob direção de Marcos Maia",
       "direitos": "pendente de decisão de licença; não publicar sem autorização",
-      "versao": "2026-12-13"
+      "versao": "2026-12-13",
+      "verificacao_integridade": {
+        "estado": "verificado-local",
+        "data": "2026-12-13",
+        "metodo": "SHA-256 recalculado sobre bytes recuperados no acervo local/Drive; nao implica autorizacao de divulgacao nem aceite"
+      }
     },
     {
       "id": "guia-avatar",
@@ -33,7 +43,12 @@
       "origem": "acervo local/Drive Instagram Maia + Txai",
       "executor": "TxAI via Muse, sob direção de Marcos Maia",
       "direitos": "pendente de decisão de licença; não publicar sem autorização",
-      "versao": "2026-12-13"
+      "versao": "2026-12-13",
+      "verificacao_integridade": {
+        "estado": "verificado-local",
+        "data": "2026-12-13",
+        "metodo": "SHA-256 recalculado sobre bytes recuperados no acervo local/Drive; nao implica autorizacao de divulgacao nem aceite"
+      }
     },
     {
       "id": "codigo-expressoes",
@@ -44,7 +59,12 @@
       "origem": "acervo local/Drive Instagram Maia + Txai",
       "executor": "TxAI via Muse, sob direção de Marcos Maia",
       "direitos": "pendente de decisão de licença; não publicar sem autorização",
-      "versao": "2026-12-13"
+      "versao": "2026-12-13",
+      "verificacao_integridade": {
+        "estado": "verificado-local",
+        "data": "2026-12-13",
+        "metodo": "SHA-256 recalculado sobre bytes recuperados no acervo local/Drive; nao implica autorizacao de divulgacao nem aceite"
+      }
     },
     {
       "id": "folha-expressoes",
@@ -55,7 +75,12 @@
       "origem": "acervo local/Drive Instagram Maia + Txai",
       "executor": "TxAI via Muse, sob direção de Marcos Maia",
       "direitos": "pendente de decisão de licença; não publicar sem autorização",
-      "versao": "2026-12-13"
+      "versao": "2026-12-13",
+      "verificacao_integridade": {
+        "estado": "verificado-local",
+        "data": "2026-12-13",
+        "metodo": "SHA-256 recalculado sobre bytes recuperados no acervo local/Drive; nao implica autorizacao de divulgacao nem aceite"
+      }
     },
     {
       "id": "codigo-ascii-articulado",
@@ -66,18 +91,42 @@
       "origem": "acervo local/Drive Instagram Maia + Txai",
       "executor": "TxAI via Muse, sob direção de Marcos Maia",
       "direitos": "pendente de decisão de licença; não publicar sem autorização",
-      "versao": "2026-12-13"
+      "versao": "2026-12-13",
+      "verificacao_integridade": {
+        "estado": "verificado-local",
+        "data": "2026-12-13",
+        "metodo": "SHA-256 recalculado sobre bytes recuperados no acervo local/Drive; nao implica autorizacao de divulgacao nem aceite"
+      }
     },
     {
       "id": "esqueleto-json",
-      "descricao": "Esqueleto intercambiável JSON",
+      "descricao": "Esqueleto intercambiavel JSON (variante v2; v1 preservada)",
       "sha256": "b0f3fffdccf43aea185aaf71320c2680c747f93a61285ce4b8c43b45bea111cb",
       "estado": "produzido",
       "destino": "pendente",
       "origem": "acervo local/Drive Instagram Maia + Txai",
       "executor": "TxAI via Muse, sob direção de Marcos Maia",
       "direitos": "pendente de decisão de licença; não publicar sem autorização",
-      "versao": "2026-12-13"
+      "versao": "2026-12-13",
+      "verificacao_integridade": {
+        "estado": "verificado-local",
+        "data": "2026-12-13",
+        "metodo": "SHA-256 recalculado sobre bytes recuperados no acervo local/Drive; nao implica autorizacao de divulgacao nem aceite"
+      },
+      "variantes": [
+        {
+          "versao": "v1",
+          "sha256": "3e3d5b0ceff12cf31b31f44b647e8478aa7ff2efc9d323f28fb73c1197001573",
+          "bytes": 2554,
+          "nota": "glyphs_used=7424; copia em txai-rig-v2/03-esqueleto (Drive), recuperada pelo ChatGPT"
+        },
+        {
+          "versao": "v2",
+          "sha256": "b0f3fffdccf43aea185aaf71320c2680c747f93a61285ce4b8c43b45bea111cb",
+          "bytes": 2555,
+          "nota": "glyphs_used=11571 apos correcao que recuperou raizes/detalhes; copia em txai-ascii-articulado, fonte do hash declarado"
+        }
+      ]
     },
     {
       "id": "folha-modelo",
@@ -88,7 +137,12 @@
       "origem": "acervo local/Drive Instagram Maia + Txai",
       "executor": "TxAI via Muse, sob direção de Marcos Maia",
       "direitos": "pendente de decisão de licença; não publicar sem autorização",
-      "versao": "2026-12-13"
+      "versao": "2026-12-13",
+      "verificacao_integridade": {
+        "estado": "verificado-local",
+        "data": "2026-12-13",
+        "metodo": "SHA-256 recalculado sobre bytes recuperados no acervo local/Drive; nao implica autorizacao de divulgacao nem aceite"
+      }
     },
     {
       "id": "rig-v2-readme",
@@ -99,7 +153,12 @@
       "origem": "acervo local/Drive Instagram Maia + Txai",
       "executor": "TxAI via Muse, sob direção de Marcos Maia",
       "direitos": "pendente de decisão de licença; não publicar sem autorização",
-      "versao": "2026-12-13"
+      "versao": "2026-12-13",
+      "verificacao_integridade": {
+        "estado": "verificado-local",
+        "data": "2026-12-13",
+        "metodo": "SHA-256 recalculado sobre bytes recuperados no acervo local/Drive; nao implica autorizacao de divulgacao nem aceite"
+      }
     }
   ]
 }
