@@ -1,0 +1,87 @@
+{
+  "condicoes_iniciais_abc": {
+    "alvo": [
+      0.9,
+      0.0
+    ],
+    "raio_regiao_h": 0.02,
+    "limite_deslocamento_h": 0.65,
+    "cena": "nova, zoom=1",
+    "unica_variavel_b_vs_c": "recuperar a experiencia de A"
+  },
+  "A_primeira_tentativa": {
+    "resultado": "inalcancavel",
+    "zoom_final": 1.0,
+    "deslocamento_h": 0.0,
+    "residuo_h": 0.57711,
+    "eventos": []
+  },
+  "experiencia_registrada": {
+    "alvo": [
+      0.9,
+      0.0
+    ],
+    "raio_regiao_h": 0.02,
+    "motivo": "longe-demais",
+    "residuo_h": 0.577109870886938,
+    "alcance_min_h": 0.024607719049232563,
+    "alcance_max_h": 0.30289012911306207,
+    "pose_version": "repouso-canonico-v1",
+    "estrategia": "reposicionar raiz pelo residuo+folga e reavaliar com o corpo",
+    "persistencia": "registro exportavel; nao gravado na Memoria Viva"
+  },
+  "B_controle_sem_recuperar": {
+    "resultado": "inalcancavel",
+    "zoom_final": 1.0,
+    "deslocamento_h": 0.0,
+    "residuo_h": 0.57711,
+    "eventos": []
+  },
+  "controle_sham_experiencia_falsa": {
+    "resultado": "experiencia-invalida",
+    "zoom_final": 1.0,
+    "deslocamento_h": 0.0,
+    "residuo_h": 0.57711,
+    "eventos": []
+  },
+  "C_recuperando_experiencia": {
+    "resultado": "realizado",
+    "zoom_final": 2.0,
+    "deslocamento_h": 0.59711,
+    "residuo_h": 0.0,
+    "eventos": [
+      "contato",
+      "soltura",
+      "efeito"
+    ]
+  },
+  "D_situacao_inedita_sem_memoria": {
+    "resultado": "inalcancavel",
+    "zoom_final": 1.0,
+    "deslocamento_h": 0.0,
+    "residuo_h": 0.377743,
+    "eventos": []
+  },
+  "D_situacao_inedita_com_memoria": {
+    "resultado": "realizado",
+    "zoom_final": 2.0,
+    "deslocamento_h": 0.397743,
+    "residuo_h": 0.0,
+    "eventos": [
+      "contato",
+      "soltura",
+      "efeito"
+    ]
+  },
+  "veredito": {
+    "memoria_acrescentou_capacidade": true,
+    "transferencia_situacao_inedita": true,
+    "se_b_igual_c": "resultado desfavoravel preservado: memoria nao acrescentou capacidade demonstrada"
+  },
+  "limites": [
+    "politica deterministica de referencia, sem inferencia real",
+    "experiencia e fixture exportavel, nao gravada na Memoria Viva",
+    "deslocamento da raiz e simulacao explicita, sem passos/apoio reais",
+    "restricoes nao avaliadas: limites articulares, equilibrio, identidade visual, trajetoria"
+  ]
+}

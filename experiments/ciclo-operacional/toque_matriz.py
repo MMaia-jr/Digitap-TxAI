@@ -132,6 +132,18 @@ def run_cycle(*, target, region_radius, scene, lesson, authorized,
 
 
 APPROACH_MARGIN_H = 0.02  # folga alem do residuo ao reposicionar a raiz
+STRATEGY = "reposicionar raiz pelo residuo+folga e reavaliar com o corpo"
+
+
+def _experience_valid(experience):
+    """O CONTEUDO recuperado precisa importar, nao so a presenca de um
+    objeto: estrategia reconhecida, pose compativel e residuo registrado.
+    Experiencia falsa/irrelevante nao desbloqueia adaptacao (controle sham)."""
+    return (isinstance(experience, dict)
+            and experience.get("estrategia") == STRATEGY
+            and experience.get("pose_version") == POSE_VERSION
+            and isinstance(experience.get("residuo_h"), (int, float))
+            and experience.get("motivo") in ("longe-demais", "perto-demais"))
 
 
 def _experience(target, region_radius, verdict):
@@ -142,7 +154,7 @@ def _experience(target, region_radius, verdict):
             "alcance_min_h": verdict["alcance_min_h"],
             "alcance_max_h": verdict["alcance_max_h"],
             "pose_version": POSE_VERSION,
-            "estrategia": "reposicionar raiz pelo residuo+folga e reavaliar com o corpo",
+            "estrategia": STRATEGY,
             "persistencia": "registro exportavel; nao gravado na Memoria Viva"}
 
 
@@ -172,6 +184,10 @@ def run_adaptive(*, target, region_radius, scene, lesson, authorized,
                       idempotency_key=idempotency_key, body=body)
         return {**r, "deslocamento_h": 0.0, "experiencia": None}
     exp = _experience(target, region_radius, verdict)
+    if experience is not None and not _experience_valid(experience):
+        return {"resultado": "experiencia-invalida", "motivo": verdict["motivo"],
+                "eventos": [], "deslocamento_h": 0.0,
+                "residuo_h": verdict["residuo_h"], "experiencia": exp}
     if experience is None:
         return {"resultado": "inalcancavel", "motivo": verdict["motivo"],
                 "eventos": [], "deslocamento_h": 0.0,
