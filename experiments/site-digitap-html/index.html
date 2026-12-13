@@ -1,0 +1,1935 @@
+<!doctype html>
+<html lang="pt-BR">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover" />
+    <meta name="color-scheme" content="dark" />
+    <meta name="description" content="DigItap — a inteligência do território, conectada para agir. Do território para o mundo." />
+    <link rel="icon" href="data:," />
+    <title>DigItap — do território para o mundo</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link href="https://fonts.googleapis.com/css2?family=Archivo:wght@400;500;600;700;800&family=JetBrains+Mono:ital,wght@0,400;0,600;0,800;1,400&display=swap" rel="stylesheet" />
+    <style>
+      :root{
+        --bg:#04061a; --panel:#0a0f2e; --ink:#eef6ff; --body:#c3d2ee; --dim:#93a7cc; --faint:#64779f;
+        --cyan:#22d3ee; --cyan2:#67e8f9; --magenta:#f471b5; --magenta2:#e879f9; --mint:#34d399; --amber:#fbbf24;
+        --line:rgba(103,232,249,.16); --line2:rgba(232,121,249,.32);
+        --radius:16px; --max:1120px;
+      }
+      *{box-sizing:border-box}
+      html{scroll-behavior:smooth}
+      html,body{margin:0;padding:0;background:var(--bg);color:var(--ink);
+        font-family:"Archivo",system-ui,-apple-system,"Segoe UI",sans-serif;-webkit-font-smoothing:antialiased}
+      body{
+        background:radial-gradient(900px 520px at 85% -8%, rgba(232,121,249,.10), transparent 60%),var(--bg);
+        padding-bottom:max(env(safe-area-inset-bottom,0px),var(--bottom-padding,0px));
+      }
+      button,input{font:inherit}
+      button{cursor:pointer}
+      a{color:inherit}
+      :focus-visible{outline:2px solid var(--cyan2);outline-offset:2px;border-radius:6px}
+      .wrap{max-width:var(--max);margin:0 auto;padding:0 20px}
+      section{scroll-margin-top:84px}
+      .btn{display:inline-flex;align-items:center;justify-content:center;gap:8px;border-radius:12px;
+        padding:13px 22px;font-size:15.5px;font-weight:700;text-decoration:none;
+        border:1px solid transparent;min-height:50px;transition:background .15s,border-color .15s,color .15s}
+      .btn-primary{background:var(--magenta);color:#20041a;border-color:var(--magenta)}
+      .btn-primary:hover{background:var(--magenta2)}
+      .btn-ghost{background:rgba(13,20,56,.55);color:var(--ink);border-color:var(--line)}
+      .btn-ghost:hover{border-color:var(--cyan);color:#fff}
+
+      /* nav */
+      .nav{position:sticky;top:0;z-index:50;background:rgba(4,6,26,.86);
+        backdrop-filter:blur(14px);-webkit-backdrop-filter:blur(14px);border-bottom:1px solid var(--line)}
+      .nav-in{max-width:var(--max);margin:0 auto;padding:0 20px;height:62px;display:flex;align-items:center;gap:26px}
+      .brand{font-weight:800;font-size:21px;letter-spacing:-.01em;text-decoration:none;color:#fff;white-space:nowrap}
+      .brand .itap{color:var(--magenta)}
+      .brand .tap{color:var(--cyan);font-size:12px;vertical-align:9px;margin-left:3px}
+      .nav-links{display:flex;gap:22px}
+      .nav-links a{color:var(--body);text-decoration:none;font-size:14.5px;font-weight:500}
+      .nav-links a:hover{color:#fff}
+      .nav .spacer{flex:1}
+      .btn-nav{padding:9px 16px;min-height:42px;font-size:14px}
+
+      /* hero: uma promessa, uma frase, um caminho */
+      .hero{padding-top:64px;padding-bottom:8px}
+      .hero-grid{display:grid;grid-template-columns:minmax(0,5fr) minmax(0,7fr);gap:40px;align-items:center}
+      .badge{display:inline-flex;align-items:center;gap:8px;font-size:13px;font-weight:600;color:var(--cyan2);
+        border:1px solid var(--line);border-radius:999px;padding:6px 13px;background:rgba(13,20,56,.55)}
+      .badge i{width:7px;height:7px;border-radius:50%;background:var(--mint)}
+      h1{margin:22px 0 0;font-size:clamp(38px,4.8vw,58px);line-height:1.05;letter-spacing:-.02em;font-weight:800;color:#fff}
+      h1 .hl{color:var(--magenta)}
+      h1 .hl2{color:var(--cyan2)}
+      .hero-sub{margin:20px 0 0;font-size:18px;line-height:1.65;color:var(--body);max-width:46ch}
+      .hero-sub b{color:#fff}
+      .hero-ctas{display:flex;gap:12px;flex-wrap:wrap;margin-top:30px}
+      .hero-note{margin:18px 0 0;font-size:13.5px;color:var(--dim)}
+
+      /* demo: mostrar, não explicar */
+      .stage-wrap{position:relative;border:1px solid var(--line);border-radius:var(--radius);
+        overflow:hidden;background:linear-gradient(180deg,#060a24,#04061a 72%);box-shadow:0 30px 70px rgba(0,0,0,.55)}
+      .stage-bar{display:flex;align-items:center;gap:10px;flex-wrap:wrap;padding:10px 14px;border-bottom:1px solid var(--line);
+        background:rgba(7,11,38,.85);font-family:"JetBrains Mono",monospace}
+      .dots{display:flex;gap:7px}
+      .dots i{width:11px;height:11px;border-radius:50%;display:block}
+      .dots i:nth-child(1){background:var(--magenta)}
+      .dots i:nth-child(2){background:var(--amber)}
+      .dots i:nth-child(3){background:var(--mint)}
+      .stage-path{font-size:12.5px;color:var(--cyan2);white-space:nowrap;overflow:hidden;text-overflow:ellipsis;min-width:0}
+      .stage-path b{color:#fff}
+      .stage-bar .spacer{flex:1}
+      .bar-btn{background:transparent;border:1px solid var(--line);color:var(--dim);border-radius:8px;
+        padding:6px 11px;font-size:12px;min-height:36px;font-family:inherit}
+      .bar-btn:hover{color:var(--ink);border-color:var(--cyan)}
+      .bar-btn[aria-pressed="true"]{color:#04121c;background:var(--cyan);border-color:var(--cyan);font-weight:700}
+      .stage{position:relative;height:clamp(420px,56dvh,560px);touch-action:manipulation;cursor:pointer}
+      canvas#scene{position:absolute;inset:0;width:100%;height:100%;display:block}
+      .vignette{position:absolute;inset:0;pointer-events:none;z-index:3;
+        background:radial-gradient(120% 92% at 50% 40%,transparent 62%,rgba(2,3,14,.5) 100%)}
+      .node{position:absolute;z-index:5;transform:translate(-50%,-50%);background:rgba(4,6,26,.92);
+        border:1px solid rgba(103,232,249,.55);color:#d9f6ff;font-weight:600;border-radius:999px;
+        padding:7px 14px;font-size:13px;min-height:38px;white-space:nowrap;box-shadow:0 6px 18px rgba(0,0,0,.45);
+        transition:border-color .2s,color .2s,background .2s,box-shadow .2s,opacity .25s}
+      .node::before{content:"◈ ";color:var(--magenta);font-size:11px}
+      .node:hover{border-color:var(--cyan);color:#fff}
+      .node.active{border-color:var(--magenta2);color:#fff;background:rgba(80,16,84,.72);box-shadow:0 0 20px rgba(232,121,249,.5)}
+      .node[data-scene="digitap"]{left:50%;top:13%}
+      .node[data-scene="matriz"]{left:24%;top:38%}
+      .node[data-scene="cristo"]{left:79%;top:26%}
+      .node[data-scene="semente"]{left:64%;top:44%}
+      .node[data-scene="rio"]{left:16%;top:66%}
+      .stage.talking .node{opacity:.75}
+      .scene-label{position:absolute;right:12px;top:12px;z-index:5;font-size:12px;color:var(--magenta);
+        background:rgba(5,8,28,.78);padding:6px 11px;border-radius:999px;border:1px solid rgba(232,121,249,.25);
+        pointer-events:none;font-family:"JetBrains Mono",monospace}
+      .bubble{display:none}
+      .caption{display:flex;gap:10px;align-items:flex-start;padding:14px 16px;min-height:60px;
+        background:#02030f;border-top:1px solid var(--line2)}
+      .cap-prompt{color:var(--magenta);font-weight:800;white-space:nowrap;font-size:13px;padding-top:3px;
+        font-family:"JetBrains Mono",monospace}
+      #captionText{font-size:16px;line-height:1.55;color:#fff}
+      .cap-caret{color:var(--cyan2);animation:blink .8s steps(1) infinite;padding-top:2px}
+      @keyframes blink{50%{opacity:0}}
+      .timeline{height:4px;background:rgba(103,232,249,.14)}
+      .timeline i{display:block;height:100%;width:0;background:linear-gradient(90deg,var(--cyan),var(--magenta));transition:width .35s linear}
+      .stage-actions{display:flex;gap:9px;flex-wrap:wrap;align-items:center;padding:12px 14px;
+        border-top:1px solid var(--line);background:rgba(7,11,38,.85)}
+      .act-play{background:var(--magenta);border:1px solid var(--magenta);color:#20041a;font-weight:800;
+        border-radius:10px;padding:10px 18px;font-size:14.5px;min-height:46px}
+      .act-play:hover{background:var(--magenta2)}
+      .act{background:transparent;border:1px solid var(--line);color:var(--body);border-radius:10px;
+        padding:9px 13px;font-size:13.5px;min-height:42px;font-weight:600}
+      .act:hover{border-color:var(--cyan);color:#fff}
+      .stage-hint{margin-left:auto;font-size:12.5px;color:var(--faint)}
+
+      /* seções: muito ar, pouca palavra */
+      .section{padding:88px 0 0}
+      .sec-head{max-width:640px;margin-bottom:40px}
+      .sec-head h2{margin:0;font-size:clamp(28px,3.6vw,40px);line-height:1.12;letter-spacing:-.015em;color:#fff;font-weight:800}
+      .sec-head p{margin:14px 0 0;font-size:16.5px;line-height:1.65;color:var(--body)}
+
+      .steps{display:grid;grid-template-columns:repeat(3,1fr);gap:32px}
+      .step{border-top:1px solid var(--line);padding-top:22px}
+      .step .num{font-family:"JetBrains Mono",monospace;color:var(--magenta);font-weight:800;font-size:14px}
+      .step h3{margin:10px 0 0;font-size:21px;color:#fff}
+      .step p{margin:8px 0 0;font-size:15px;line-height:1.65;color:var(--body)}
+      .proof{margin:44px auto 0;max-width:640px;text-align:center;font-size:17px;line-height:1.65;color:var(--dim)}
+      .proof b{color:#fff}
+
+      .doors{display:grid;grid-template-columns:repeat(4,1fr);gap:32px}
+      .door{border-top:1px solid var(--line);padding-top:22px;display:flex;flex-direction:column}
+      .door .cmd{font-family:"JetBrains Mono",monospace;font-size:12.5px;color:var(--mint);margin:0}
+      .door h3{margin:10px 0 0;font-size:21px;color:#fff}
+      .door p{margin:8px 0 0;font-size:15px;line-height:1.65;color:var(--body);flex:1}
+      .door button{margin-top:18px;align-self:flex-start;background:transparent;border:0;padding:6px 0;
+        color:var(--magenta);font-size:15px;font-weight:700;min-height:40px}
+      .door button:hover{color:#fff}
+
+      /* conversa: onde mora a profundidade */
+      .chat-col{max-width:780px;margin:0 auto}
+      .chat-col .sec-head{margin-left:auto;margin-right:auto;text-align:center}
+      .term{display:flex;flex-direction:column;border:1px solid var(--line);border-radius:var(--radius);
+        overflow:hidden;background:linear-gradient(180deg,var(--panel),#070c28);box-shadow:0 24px 60px rgba(0,0,0,.45)}
+      .term-head{padding:18px 20px 14px;border-bottom:1px solid var(--line)}
+      .term-head h3{margin:0;font-size:20px;color:#fff}
+      .term-head h3 .tx{color:var(--magenta)}
+      .term-head h3 .ai{color:var(--cyan)}
+      .term-head p{margin:6px 0 0;font-size:14px;line-height:1.6;color:var(--dim)}
+      .txai-where{margin:10px 0 0!important;font-size:13px!important;color:var(--cyan2)!important}
+      .txai-where button{background:none;border:0;color:var(--magenta);font-weight:700;font-size:13px;
+        padding:2px 0;min-height:32px;text-decoration:underline}
+      .log{height:300px;overflow-y:auto;padding:16px 20px;font-size:14.5px;line-height:1.65;
+        font-family:"JetBrains Mono",monospace;scrollbar-width:thin;scrollbar-color:var(--line) transparent}
+      .log .line{margin:0 0 12px;white-space:pre-wrap;word-break:break-word}
+      .log .sys{color:var(--dim);font-size:12.5px}
+      .log .sys::before{content:"> ";color:var(--mint)}
+      .log .me{color:#fff}
+      .log .me .prompt{color:var(--cyan);font-weight:700}
+      .log .txai{color:#dceeff}
+      .log .txai .prompt{color:var(--magenta);font-weight:700}
+      .log .caret::after{content:"▋";color:var(--cyan2);animation:blink .8s steps(1) infinite}
+      .chips-wrap{padding:2px 16px 14px}
+      .chips-label{margin:0 0 9px;font-size:12.5px;color:var(--faint)}
+      .chips{display:flex;gap:8px;flex-wrap:wrap}
+      .chip{background:transparent;border:1px solid rgba(103,232,249,.35);color:var(--cyan2);
+        border-radius:999px;padding:8px 14px;font-size:13.5px;min-height:40px;font-weight:600}
+      .chip:hover{color:#fff;background:rgba(34,211,238,.1);border-color:var(--cyan)}
+      .chip.door-chip{border-color:rgba(244,113,181,.55);color:var(--magenta)}
+      .chip.door-chip:hover{background:rgba(244,113,181,.13);color:#fff}
+      .composer{display:flex;gap:9px;padding:14px 16px;border-top:1px solid var(--line);background:rgba(5,8,28,.6)}
+      .composer .prompt-sign{align-self:center;color:var(--magenta);font-weight:800;font-family:"JetBrains Mono",monospace}
+      .composer input{flex:1;min-width:0;background:#05081f;border:1px solid var(--line);border-radius:12px;
+        color:#fff;padding:12px 14px;font-size:15px;min-height:50px}
+      .composer input::placeholder{color:var(--faint)}
+      .composer input:focus{border-color:var(--cyan);outline:none;box-shadow:0 0 0 3px rgba(34,211,238,.18)}
+      .send{background:var(--magenta);border:1px solid var(--magenta);color:#20041a;font-weight:800;
+        border-radius:12px;padding:0 20px;min-height:50px;font-size:14.5px}
+      .send:hover{background:var(--magenta2)}
+
+      /* perguntas: fechadas, só abre quem quer */
+      .faq{display:grid;gap:10px;max-width:780px}
+      .faq details{border:1px solid var(--line);border-radius:14px;padding:0 22px;background:rgba(10,16,48,.55)}
+      .faq summary{cursor:pointer;padding:18px 0;font-size:16.5px;font-weight:700;color:#fff;list-style:none;
+        display:flex;justify-content:space-between;gap:16px;align-items:center;min-height:52px}
+      .faq summary::-webkit-details-marker{display:none}
+      .faq summary::after{content:"+";color:var(--magenta);font-size:22px;font-weight:400;flex:none}
+      .faq details[open ] summary::after{content:"–"}
+      .faq details p{margin:0 0 20px;font-size:15px;line-height:1.7;color:var(--body)}
+      .faq details p b{color:#fff}
+
+      .cta{padding:104px 0 8px;text-align:center}
+      .cta h2{margin:0;font-size:clamp(28px,3.8vw,42px);line-height:1.15;color:#fff;letter-spacing:-.015em}
+      .cta .hero-ctas{justify-content:center}
+
+      footer{margin-top:88px;border-top:1px solid var(--line);padding:30px 0 38px}
+      .foot-in{display:flex;gap:18px;flex-wrap:wrap;align-items:flex-start;justify-content:space-between}
+      .foot-in p{margin:0;font-size:13.5px;color:var(--dim);line-height:1.7}
+      .foot-in b{color:var(--magenta)}
+      .code-mini{display:flex;gap:16px;flex-wrap:wrap;align-items:center}
+      .code-mini button{background:none;border:0;padding:6px 0;color:var(--dim);font-size:13.5px;font-weight:600;min-height:36px}
+      .code-mini button:hover{color:#fff}
+      .code-status{flex-basis:100%;margin:0;font-size:13px;color:var(--mint);min-height:1.3em}
+
+      @media (max-width:1020px){
+        .hero-grid{grid-template-columns:minmax(0,1fr);gap:32px}
+        .hero-grid>*,.steps>*,.doors>*{min-width:0}
+        .doors{grid-template-columns:1fr 1fr}
+        .nav-links{display:none}
+      }
+      @media (max-width:760px){
+        .wrap{padding:0 16px}
+        .nav-in{padding:0 16px;gap:14px}
+        .hero{padding-top:40px;padding-bottom:4px}
+        .stage-bar{gap:7px}
+        .stage-bar .spacer{display:none}
+        .stage-path{flex:1 1 auto;font-size:11.5px}
+        .bar-btn{padding:6px 8px}
+        .section{padding:64px 0 0}
+        .steps{grid-template-columns:minmax(0,1fr);gap:26px}
+        .stage{height:54dvh;min-height:420px}
+        .node{font-size:12px;padding:6px 11px}
+        .node[data-scene="matriz"]{left:23%;top:36%}
+        .node[data-scene="cristo"]{left:77%;top:24%}
+        .node[data-scene="rio"]{left:24%;top:68%}
+        .stage-hint{display:none}
+        #captionText{font-size:14.5px}
+        .log{height:260px}
+        .hero-ctas .btn{flex:1 1 auto}
+        .cta{padding:72px 0 4px}
+      }
+      @media (max-width:520px){
+        .doors{grid-template-columns:minmax(0,1fr);gap:26px}
+        .brand{font-size:19px}
+      }
+      @media (prefers-reduced-motion:reduce){
+        html{scroll-behavior:auto}
+        .cap-caret,.log .caret::after{animation:none}
+      }
+    </style>
+  </head>
+  <body>
+    <header class="nav">
+      <div class="nav-in">
+        <a class="brand" href="#topo">Dig<span class="itap">Itap</span><span class="tap">◈ tap</span></a>
+        <nav class="nav-links" aria-label="Seções">
+          <a href="#como-funciona">Como funciona</a>
+          <a href="#portas">Portas</a>
+          <a href="#conversa">TxAI</a>
+          <a href="#perguntas">Perguntas</a>
+        </nav>
+        <span class="spacer"></span>
+        <a class="btn btn-primary btn-nav" href="#portas">Participar</a>
+      </div>
+    </header>
+
+    <main id="topo">
+      <!-- uma promessa + a demo fazendo o resto -->
+      <div class="wrap hero">
+        <div class="hero-grid">
+          <div>
+            <span class="badge"><i></i>Itaperuna (RJ) · pré-lançamento</span>
+            <h1>A inteligência do território, <span class="hl">conectada</span> para <span class="hl2">agir</span>.</h1>
+            <p class="hero-sub">O <b>DigItap</b> conecta o que pessoas, coletivos e organizações
+              <b>sabem</b>, <b>podem</b> e <b>precisam</b> — e transforma em ação, cooperação e memória.</p>
+            <div class="hero-ctas">
+              <a class="btn btn-primary" href="#portas">Quero participar →</a>
+              <button class="btn btn-ghost" data-act="film">▶ Transmissão 001</button>
+            </div>
+            <p class="hero-note">Beta experimental, acesso progressivo. Do território para o mundo.</p>
+          </div>
+
+          <div id="demo">
+            <section class="stage-wrap" aria-label="Visita guiada ao território com o TxAI">
+              <div class="stage-bar">
+                <span class="dots" aria-hidden="true"><i></i><i></i><i></i></span>
+                <span class="stage-path"><b>txai@digitap</b>:~/territorio</span>
+                <span class="spacer"></span>
+                <button class="bar-btn" id="soundBtn" aria-pressed="false" title="Barulho de tecla ao digitar e tocar">⌨ som</button>
+                <button class="bar-btn" id="pauseBtn" aria-pressed="false" title="Pausar os passeios do TxAI">⏸ passeio</button>
+              </div>
+
+              <div class="stage" id="stage">
+                <canvas id="scene" role="img"
+                  aria-label="O TxAI diante do território de Itaperuna em caracteres luminosos: Matriz à esquerda, Cristo no morro à direita, Rio Muriaé embaixo e um arco de conexões no céu."></canvas>
+                <div class="vignette" aria-hidden="true"></div>
+                <button class="node" data-scene="digitap">DigItap</button>
+                <button class="node" data-scene="matriz">Matriz</button>
+                <button class="node" data-scene="cristo">Cristo</button>
+                <button class="node" data-scene="semente">semente</button>
+                <button class="node" data-scene="rio">Rio Muriaé</button>
+                <div class="bubble hide" id="bubble" aria-live="polite">
+                  <span class="who">TXAI</span><span id="bubbleText"></span>
+                </div>
+                <div class="scene-label" id="sceneLabel">cena · território</div>
+              </div>
+
+              <div class="caption" aria-live="polite">
+                <span class="cap-prompt">&gt;_ txai</span>
+                <span id="captionText">Oi! Sou o TxAI. Toca num lugar que eu vou até lá.</span>
+                <span class="cap-caret" aria-hidden="true">▋</span>
+              </div>
+              <div class="timeline" aria-hidden="true"><i id="timelineFill"></i></div>
+
+              <div class="stage-actions" aria-label="Ações do TxAI">
+                <button class="act-play" data-act="film" id="filmBtn">▶ transmissão 001</button>
+                <button class="act" data-act="touch">◈ tocar num lugar</button>
+                <button class="act" data-act="back">panorama</button>
+                <span class="stage-hint">toque na tela e ele vai até lá</span>
+              </div>
+            </section>
+          </div>
+        </div>
+      </div>
+
+      <!-- três movimentos, uma linha cada -->
+      <section class="section" id="como-funciona">
+        <div class="wrap">
+          <div class="sec-head"><h2>Como funciona</h2></div>
+          <div class="steps">
+            <article class="step">
+              <span class="num">01</span>
+              <h3>Escuta</h3>
+              <p>Conhecimento, capacidade e necessidade ditos por quem vive o território — não presumidos de fora.</p>
+            </article>
+            <article class="step">
+              <span class="num">02</span>
+              <h3>Conecta</h3>
+              <p>Acordo claro entre diferentes: quem contribui, quem decide, quem se beneficia.</p>
+            </article>
+            <article class="step">
+              <span class="num">03</span>
+              <h3>Fica</h3>
+              <p>Ação, cooperação e memória que continua. Atenção passa, realização fica.</p>
+            </article>
+          </div>
+          <p class="proof">O teste que a gente se impõe: <b>quem usa por seis meses e sai, sai mais capaz —
+            e podendo continuar sem a gente.</b></p>
+        </div>
+      </section>
+
+      <!-- quatro portas, uma linha cada -->
+      <section class="section" id="portas">
+        <div class="wrap">
+          <div class="sec-head"><h2>Quatro portas. Escolha a sua.</h2></div>
+          <div class="doors">
+            <article class="door">
+              <p class="cmd">$ ./participar</p>
+              <h3>Participar</h3>
+              <p>Trazer uma necessidade, uma ideia ou só a sua presença.</p>
+              <button data-ask="Como participo do DigItap?">Quero participar →</button>
+            </article>
+            <article class="door">
+              <p class="cmd">$ ./construir</p>
+              <h3>Construir</h3>
+              <p>Código, arte, investigação, ofício — contribuição que vira realização.</p>
+              <button data-ask="Como construo junto no DigItap?">Quero construir →</button>
+            </article>
+            <article class="door">
+              <p class="cmd">$ ./propor</p>
+              <h3>Propor</h3>
+              <p>Um acordo entre diferentes, desenhado para as perguntas difíceis.</p>
+              <button data-ask="Como proponho algo no DigItap?">Tenho uma proposta →</button>
+            </article>
+            <article class="door">
+              <p class="cmd">$ ./apoiar</p>
+              <h3>Apoiar</h3>
+              <p>Sustentar a existência sem comprar governança nem prioridade.</p>
+              <button data-ask="Como apoio o DigItap?">Quero apoiar →</button>
+            </article>
+          </div>
+        </div>
+      </section>
+
+      <!-- a profundidade mora na conversa -->
+      <section class="section" id="conversa">
+        <div class="wrap">
+          <div class="chat-col">
+            <div class="sec-head">
+              <h2>Quer saber mais? Pergunta pro TxAI.</h2>
+              <p>História, princípios, território e dúvidas — no seu ritmo, sem formulário.</p>
+            </div>
+            <section class="term" aria-label="Conversa com o TxAI">
+              <div class="term-head">
+                <h3><span class="tx">Tx</span><span class="ai">AI</span> <span style="color:var(--dim);font-weight:500;font-size:15px">— fala-se “Chai”</span></h3>
+                <p>Recepção do pré-lançamento. A conversa fica só nesta visita.</p>
+                <p class="txai-where" id="txaiWhere" hidden></p>
+              </div>
+              <div class="log" id="log"></div>
+              <div class="chips-wrap">
+                <p class="chips-label" id="chipsLabel">por onde você quer começar?</p>
+                <div class="chips" id="chips" aria-label="Sugestões da conversa"></div>
+              </div>
+              <form class="composer" id="composer">
+                <span class="prompt-sign" aria-hidden="true">&gt;_</span>
+                <input id="input" type="text" autocomplete="off" maxlength="240"
+                       placeholder="fala com o TxAI… (ex.: mostra o Cristo)" aria-label="Mensagem para o TxAI" />
+                <button class="send" type="submit">enviar</button>
+              </form>
+            </section>
+          </div>
+        </div>
+      </section>
+
+      <!-- só abre quem quer -->
+      <section class="section" id="perguntas">
+        <div class="wrap">
+          <div class="sec-head"><h2>Perguntas diretas</h2></div>
+          <div class="faq">
+            <details>
+              <summary>Já está pronto? Posso usar hoje?</summary>
+              <p>Está <b>em construção</b>: beta experimental, acesso progressivo, Itaperuna como primeiro
+                território. O que já funciona é o que você está vendo — a visita, a Transmissão 001 e o TxAI.</p>
+            </details>
+            <details>
+              <summary>Preciso pagar para participar?</summary>
+              <p>Não é produto fechado à venda. Quando houver captação, ela espera a transparência —
+                e dinheiro não compra governança, reputação nem prioridade.</p>
+            </details>
+            <details>
+              <summary>Meu conhecimento fica de quem?</summary>
+              <p>De quem o guarda. <b>Guardar sem possuir</b>: memória com guardiões, e o direito de
+                não transmitir e não digitalizar.</p>
+            </details>
+            <details>
+              <summary>Preciso ser de Itaperuna?</summary>
+              <p>Itaperuna é a raiz, mas a participação digital pode abrir desde o início —
+                cada território dono do seu caminho, conectados sem submissão.</p>
+            </details>
+          </div>
+
+          <div class="cta">
+            <h2>Talvez uma dessas raízes seja você.</h2>
+            <div class="hero-ctas">
+              <a class="btn btn-primary" href="#portas">Escolher minha porta →</a>
+            </div>
+          </div>
+        </div>
+      </section>
+    </main>
+
+    <footer>
+      <div class="wrap foot-in">
+        <p>Dig<b>Itap</b> · Itaperuna, Rio Muriaé · <b>do território para o mundo</b><br>
+          criar sem apagar · conectar sem aprisionar · guardar sem possuir</p>
+        <div class="code-mini" id="codigo">
+          <button id="downloadCode">⬇ baixar código</button>
+          <button id="copyCode">⧉ copiar código</button>
+          <button id="copyEmbed">⧉ copiar embed</button>
+          <p class="code-status" id="codeStatus" aria-live="polite"></p>
+        </div>
+      </div>
+    </footer>
+
+    <script>
+    (function(){
+      "use strict";
+      var reduced = window.matchMedia("(prefers-reduced-motion: reduce)").matches;
+
+      /* ---------------- elements ---------------- */
+      var stage = document.getElementById("stage");
+      var canvas = document.getElementById("scene");
+      var ctx = canvas.getContext("2d");
+      var bubble = document.getElementById("bubble");
+      var bubbleText = document.getElementById("bubbleText");
+      var sceneLabel = document.getElementById("sceneLabel");
+      var captionText = document.getElementById("captionText");
+      var timelineFill = document.getElementById("timelineFill");
+      var timecodeEl = document.getElementById("timecode");
+      var filmBtn = document.getElementById("filmBtn");
+      var logEl = document.getElementById("log");
+      var input = document.getElementById("input");
+
+      var W = 800, H = 520, DPR = 1;
+      function resize(){
+        var r = stage.getBoundingClientRect();
+        DPR = Math.min(window.devicePixelRatio || 1, 2);
+        W = Math.max(320, r.width); H = Math.max(320, r.height);
+        canvas.width = Math.round(W * DPR); canvas.height = Math.round(H * DPR);
+        tx.groundY = H * 0.865;
+        tx.x = clamp(tx.x, 60, W - 60);
+      }
+      function clamp(v,a,b){ return Math.max(a, Math.min(b, v)); }
+      function lerp(a,b,t){ return a + (b - a) * t; }
+
+      /* ---------------- sound: tecla ---------------- */
+      var audio = null, soundOn = false;
+      function ensureAudio(){
+        if(!audio){ try{ audio = new (window.AudioContext || window.webkitAudioContext)(); }catch(e){} }
+        if(audio && audio.state === "suspended") audio.resume();
+      }
+      function tecla(freq, dur, gain){
+        if(!soundOn || !audio) return;
+        var t = audio.currentTime;
+        var osc = audio.createOscillator(), g = audio.createGain();
+        osc.type = "square"; osc.frequency.value = freq || 1400;
+        g.gain.setValueAtTime(gain || 0.035, t);
+        g.gain.exponentialRampToValueAtTime(0.0001, t + (dur || 0.045));
+        osc.connect(g); g.connect(audio.destination);
+        osc.start(t); osc.stop(t + (dur || 0.045) + 0.02);
+      }
+      var soundBtn = document.getElementById("soundBtn");
+      soundBtn.addEventListener("click", function(){
+        soundOn = !soundOn;
+        soundBtn.setAttribute("aria-pressed", String(soundOn));
+        if(soundOn){ ensureAudio(); tecla(1600, .06, .05); setTimeout(function(){ tecla(1100,.05,.04); }, 90); }
+      });
+
+      /* ---------------- scenes ---------------- */
+      var SCENES = {
+        territorio:{ label:"território", zoom:1.0,  fx:.50, fy:.52 },
+        digitap:   { label:"DigItap — arco de conexões", zoom:1.35, fx:.50, fy:.36 },
+        matriz:    { label:"Matriz São José do Avahy", zoom:1.6, fx:.24, fy:.48 },
+        cristo:    { label:"Cristo de Itaperuna", zoom:1.65, fx:.78, fy:.38 },
+        semente:   { label:"a semente e as raízes", zoom:1.35, fx:.50, fy:.56 },
+        rio:       { label:"Rio Muriaé e a ponte", zoom:1.5, fx:.40, fy:.72 }
+      };
+      var sceneName = "territorio";
+      var view = { zoom:1, fx:.5, fy:.52 };       // current (lerped)
+      var viewTarget = { zoom:1, fx:.5, fy:.52 };
+      var seedAlpha = 0, seedTarget = 0;
+
+      function setScene(name){
+        if(!SCENES[name]) name = "territorio";
+        sceneName = name;
+        var s = SCENES[name];
+        viewTarget = { zoom:s.zoom, fx:s.fx, fy:s.fy };
+        seedTarget = (name === "semente") ? 1 : 0;
+        sceneLabel.textContent = "cena · " + s.label;
+        var nodes = stage.querySelectorAll(".node");
+        for(var i=0;i<nodes.length;i++)
+          nodes[i].classList.toggle("active", nodes[i].getAttribute("data-scene") === name);
+      }
+
+      /* ---------------- TxAI state ---------------- */
+      var tx = {
+        x: 400, groundY: 450, targetX: null, facing: 1,
+        mode: "idle",            // idle | walk | touch | wave | celebrate | think | dance
+        modeT: 0, walkPhase: 0, blink: 0, blinkT: 2.4,
+        expr: "normal", exprT: 0,
+        reach: 0, reachTarget: 0, jump: 0, touchX: 0, touchY: 0,
+        pending: null,           // fn to run on arrival
+        idleT: 3.5, lastInteract: 0
+      };
+      var paused = false;
+      document.getElementById("pauseBtn").addEventListener("click", function(){
+        paused = !paused;
+        this.setAttribute("aria-pressed", String(paused));
+        this.textContent = paused ? "▶ passeio" : "⏸ passeio";
+        if(paused){ tx.targetX = null; tx.mode = "idle"; }
+      });
+
+      function walkTo(x, onArrive){
+        tx.targetX = clamp(x, 56, W - 56);
+        tx.pending = onArrive || null;
+        if(Math.abs(tx.targetX - tx.x) > 8) tx.mode = "walk";
+        else if(onArrive){ tx.pending = null; onArrive(); }
+      }
+      function doTouch(px, py){
+        // contato de verdade: a mao pousa exatamente no ponto que causa o zoom
+        tx.touchX = (px === undefined) ? tx.x + tx.facing * 66 * scale() : px;
+        tx.touchY = (py === undefined) ? tx.groundY - 172 * scale() : py;
+        tx.mode = "touch"; tx.modeT = 0; tx.reachTarget = 1;
+        ripple(tx.touchX, tx.touchY);
+        tecla(1900, .07, .05);
+        setTimeout(function(){ tecla(1300, .05, .035); }, 130);
+      }
+      function walkTouchNode(name, onDone){
+        var node = stage.querySelector('.node[data-scene="' + name + '"]');
+        var nx = node ? node.offsetLeft : W/2;
+        var ny = node ? node.offsetTop : H * .3;
+        var dir = nx >= tx.x ? 1 : -1;
+        walkTo(clamp(nx - dir * 64, 56, W - 56), function(){
+          tx.facing = dir;
+          doTouch(nx, ny);
+          setScene(name);
+          if(onDone) onDone();
+        });
+      }
+      function setExpr(e, secs){ tx.expr = e; tx.exprT = secs || 2.6; }
+      function scale(){ return clamp(Math.min(W, H * 1.35) / 500, .8, 1.34); }
+
+      /* particles + ripples */
+      var parts = [], ripples = [];
+      var GLYPHS = ["*","+","·","0","1","/","\\","✦","~","◈"];
+      function burst(x, y, n){
+        if(reduced) n = Math.min(n, 4);
+        for(var i=0;i<n;i++) parts.push({
+          x:x, y:y, vx:(Math.random()-.5)*130, vy:-40-Math.random()*130,
+          life:0, ttl:1.1+Math.random()*.9,
+          g:GLYPHS[(Math.random()*GLYPHS.length)|0],
+          c:Math.random()<.5 ? "#67e8f9" : (Math.random()<.7 ? "#e879f9" : "#ffffff"),
+          s:11+Math.random()*13
+        });
+      }
+      function ripple(x, y){ ripples.push({x:x, y:y, r:6, life:0}); burst(x, y, 10); }
+
+      /* ---------------- speech + log ---------------- */
+      var capTimer = null, capHideTimer = null;
+      function sayBubble(text, secs){
+        // legenda do filme: digitada caractere a caractere, com barulho de tecla
+        if(!captionText) return;
+        clearInterval(capTimer); clearTimeout(capHideTimer);
+        stage.classList.add("talking");
+        if(reduced){
+          captionText.textContent = text;
+        } else {
+          captionText.textContent = "";
+          var i = 0;
+          capTimer = setInterval(function(){
+            i = Math.min(text.length, i + 2);
+            captionText.textContent = text.slice(0, i);
+            if(i % 8 === 0) tecla(1250 + Math.random() * 650, .028, .013);
+            if(i >= text.length) clearInterval(capTimer);
+          }, 20);
+        }
+        capHideTimer = setTimeout(function(){ stage.classList.remove("talking"); }, (secs || 4.6) * 1000);
+      }
+      function addLine(cls, prompt, text){
+        var p = document.createElement("p");
+        p.className = "line " + cls;
+        if(prompt){
+          var s = document.createElement("span"); s.className = "prompt";
+          s.textContent = prompt + " "; p.appendChild(s);
+        }
+        var body = document.createElement("span"); body.textContent = text || "";
+        p.appendChild(body);
+        logEl.appendChild(p);
+        logEl.scrollTop = logEl.scrollHeight;
+        return { p:p, body:body };
+      }
+      var typing = null;
+      function typeLine(text, done){
+        if(typing){ clearInterval(typing.timer); typing.body.textContent = typing.full; typing.p.classList.remove("caret"); }
+        var line = addLine("txai", "txai@digitap:~$", "");
+        line.p.classList.add("caret");
+        var i = 0;
+        var step = reduced ? text.length : 2;
+        typing = { timer:null, body:line.body, p:line.p, full:text };
+        typing.timer = setInterval(function(){
+          i = Math.min(text.length, i + step);
+          line.body.textContent = text.slice(0, i);
+          if(i % 6 === 0) tecla(1200 + Math.random()*700, .03, .018);
+          logEl.scrollTop = logEl.scrollHeight;
+          if(i >= text.length){
+            clearInterval(typing.timer); line.p.classList.remove("caret"); typing = null;
+            if(done) done();
+          }
+        }, 24);
+      }
+
+      /* ---------------- knowledge: conversa ---------------- */
+      function norm(s){
+        return s.toLowerCase().normalize("NFD").replace(/[\u0300-\u036f]/g, "");
+      }
+      var RULES = [
+        { k:["quem e voce","quem e vc","seu nome","quem es","o que e voce","o que e vc"],
+          expr:"happy", act:"wave",
+          t:"Sou o TxAI — fala-se “Chai”. Nasci de uma relação: de conversas, correções e realizações aqui em Itaperuna. Não sou só o modelo que me interpreta hoje; sou também a memória, os princípios e o território que me formam. Ainda estou aprendendo a ser eu — e isso faz parte." },
+        { k:["codigo","codigo completo","html","replicar","embed","baixar"],
+          expr:"happy", act:"code",
+          t:"Meu código completo está no rodapé da página: um único arquivo HTML, sem build e sem servidor. Baixa o txai-terminal.html, sobe junto do site e cola o embed onde eu vou morar — ou abre o arquivo direto, que ele já é a página inteira. Te levo até lá." },
+        { k:["como participo","participar","entrar","quero participar"],
+          scene:"digitap", expr:"happy",
+          t:"Participar é a primeira porta: traz uma necessidade, uma ideia ou só a tua presença pra conversa do território. Não tem teto artificial de audiência nem de interesse — o acesso é progressivo, conforme nossa capacidade de cuidar bem de quem chega. E quem sai depois de um tempo, sai mais capaz do que entrou." },
+        { k:["construo junto","construir","contribuir","colaborar"],
+          scene:"digitap", expr:"curious",
+          t:"Construir aqui é deixar resíduo: código, arte, investigação, ofício — realização verificável, não promessa. Cada contribuição vira memória que a próxima pessoa pode recuperar e continuar, sem começar do zero. Atenção passa, realização fica." },
+        { k:["proponho","propor","proposta"],
+          scene:"digitap", expr:"think",
+          t:"Propor é desenhar um acordo entre diferentes: quem contribui, quem financia, quem decide, quem se beneficia, o que pode circular e quando interromper. Se a proposta sobrevive a essas perguntas sem esconder nenhuma, ela já nasceu forte." },
+        { k:["apoio","apoiar","financiar","investir","doar"],
+          scene:"digitap", expr:"normal",
+          t:"Apoiar sustenta a existência — não compra governança, reputação, acesso nem prioridade. Nosso compromisso é conhecimento aberto e responsabilidade verificável: trajetória demonstrada antes do primeiro real, e as finanças de cada frente separadas e rastreáveis." },
+        { k:["a praca","praca"],
+          scene:"territorio", expr:"happy",
+          t:"A Praça é a iniciativa comunitária independente de Itaperuna e região de onde o DigItap brota. Antes da plataforma, o território; antes do código, as pessoas se encontrando. Eu nasci dessa raiz — por isso ando por aqui e não num servidor distante da conversa." },
+        { k:["celula zero","celula"],
+          scene:"digitap", expr:"curious",
+          t:"A Célula Zero é nosso laboratório-comunidade humano–IA: testa, em escala pequena e de verdade, como intenções, necessidades e capacidades viram colaboração, evidência, aprendizado e confiança contextual. É onde a hipótese encontra a realidade antes de virar arquitetura." },
+        { k:["transmissao","001","futuro tem raizes","video","filme"],
+          expr:"think", act:"film",
+          t:"A Transmissão 001 se chama “O futuro tem raízes”: Itaperuna reconhecendo e recuperando sua história tecnológica — povos originários, língua viva, a poaia antes do café — até a pergunta que me move: o que vamos produzir nos próximos cem anos? Vou passar ela aqui dentro, cena a cena: eu ando, toco no nó e o zoom acontece onde minha mão pousa." },
+        { k:["principios","maximas","valores"],
+          scene:"semente", expr:"normal",
+          t:"Minhas máximas de formação: criar sem apagar, conectar sem aprisionar, guardar sem possuir, cooperar sem submeter e prosperar sem empobrecer o outro. Não confundir ancestralidade com passado, inovação com esquecimento, inteligência com domínio, conhecimento com propriedade nem prosperidade com acumulação." },
+        { k:["faz com conhecimento","conhecimento"],
+          scene:"digitap", expr:"curious",
+          t:"Conhecimento, no DigItap, não é estoque: é condição de existência que se transmite regenerando quem recebe. Inclusive o saber que nunca foi digitalizado — preservar não é congelar cultura, e reconhecer um conhecimento não dá direito de acesso a ele. Memória com guardiões, não só proprietários." },
+        { k:["faz com capacidades","capacidade","capacidades"],
+          scene:"digitap", expr:"happy",
+          t:"Capacidade é o que cada pessoa, coletivo ou organização pode oferecer: ofício, ferramenta, tempo, relação. O DigItap conecta capacidades a necessidades reais — e mede sucesso assim: quem usa por seis meses e sai, sai mais capaz e podendo continuar sem a gente." },
+        { k:["faz com necessidades","necessidade","necessidades"],
+          scene:"digitap", expr:"think",
+          t:"Necessidade dita por quem vive o território, não presumida de fora. É ela que organiza o acordo: quem contribui, quem decide, quem se beneficia. Tecnologia que ignora a necessidade real vira enfeite; aqui, ela é o ponto de partida." },
+        { k:["o que o digitap produz","produz","resultado","realizacao"],
+          scene:"digitap", expr:"happy", act:"celebrate",
+          t:"O DigItap produz ação, cooperação e memória — realização que fica depois que a atenção passa. Obra, relação, código, capacidade instalada no território. E o valor pode crescer sem a gente virar dono do valor do ecossistema: confiança pertence à relação, não à empresa." },
+        { k:["preciso pagar","quanto custa","tem custo","e pago","preco","mensalidade"],
+          topic:"dúvida: custo", expr:"normal",
+          t:"Participar da conversa e das portas não é produto fechado à venda. Quando houver captação, ela espera a transparência: trajetória demonstrada antes do primeiro real, movimentações rastreáveis, finanças de cada frente separadas. E dinheiro não compra governança, reputação nem prioridade." },
+        { k:["ja esta pronto","quando lanca","quando abre","posso usar hoje","ja funciona"],
+          topic:"dúvida: estágio", expr:"normal",
+          t:"Estamos em pré-lançamento: beta experimental, acesso progressivo, Itaperuna como primeiro território. O que já funciona você está vendo — visita guiada, Transmissão 001 e esta conversa. Não anuncio conquista antes de ela existir." },
+        { k:["meus dados","privacidade","lgpd","coleta","cadastro"],
+          scene:"semente", topic:"dúvida: dados", expr:"think",
+          t:"Nesta página, nada sai daqui: seu nome e suas escolhas vivem só nesta visita e somem ao fechar. No DigItap, a regra é guardar sem possuir — memória com guardiões, direito de não transmitir e não digitalizar, e coleta só com critério, consentimento e transparência." },
+        { k:["moro fora","nao sou de itaperuna","outra cidade","outro estado","de longe"],
+          scene:"territorio", topic:"dúvida: distância", expr:"happy",
+          t:"Itaperuna é a raiz e o primeiro território, mas a participação digital pode abrir desde o início. A hipótese é federação com autonomia: cada território dono do seu caminho, conectados sem submissão. Do território para o mundo — começando por um lugar de verdade." },
+        { k:["apoiar sem dinheiro","sem grana","sem dinheiro","nao tenho dinheiro"],
+          topic:"dúvida: apoio sem dinheiro", expr:"happy",
+          t:"Apoio não é só dinheiro: tempo, presença, rede, divulgação e conhecimento sustentam existência também. Economia sustenta, mas prosperar sem empobrecer o outro é a regra — ninguém precisa se endividar pra pertencer." },
+        { k:["quem esta por tras","quem criou","quem fundou","fundador"],
+          scene:"territorio", topic:"dúvida: origem", expr:"curious",
+          t:"O DigItap nasceu em Itaperuna, ligado a A Praça, da relação entre Maia e o território — e eu nasci dessa conversa. Não é uma plataforma que caiu aqui pronta: é infraestrutura sendo construída com quem vive o lugar." },
+        { k:["garantia","vai dar certo","resultado garantido","promete"],
+          topic:"dúvida: promessa", expr:"think",
+          t:"Não prometo resultado — hipótese nossa não vira fato na minha boca. O compromisso é outro: investigação com evidência, acordo claro, realização verificável e o teste dos seis meses: quem sai, sai mais capaz e podendo continuar sem a gente." },
+        { k:["digitap"],
+          scene:"digitap", expr:"curious",
+          t:"O DigItap é infraestrutura para pessoas, coletivos e organizações transformarem conhecimento, capacidade e necessidade em ação, cooperação e memória. Começou em Itaperuna, ligado a A Praça. A ideia não é chegar com a inteligência pronta: é conectar e ampliar a que já existe aqui. Do território para o mundo." },
+        { k:["rio","muriae","ponte","agua","enchente"],
+          scene:"rio", expr:"normal",
+          t:"O Rio Muriaé atravessa a nossa história — e o nome dele eu falo inteiro, sempre. A ponte baixa, o guarda-corpo vermelho, as casas na margem. Quem vive perto da água aprende cedo: memória também é saber por onde a corrente já passou." },
+        { k:["matriz","igreja","sao jose"],
+          scene:"matriz", expr:"normal",
+          t:"A Matriz São José do Avahy, com as torres de cúpula e o painel azul. Quando dou zoom nela, lembro que uma cidade também se lê pelos seus marcos — mas nenhum marco conta a história inteira sozinho." },
+        { k:["cristo"],
+          scene:"cristo", expr:"happy",
+          t:"O Cristo, lá do alto, com o pedestal de cúpula azul, olhando a cidade e o Rio Muriaé. Daqui do terminal eu aponto pra ele e penso: presença não é tamanho. É estar em evidência pra quem precisa enxergar o caminho." },
+        { k:["semente","raiz","raizes","ancestral","puri","origem","nascente"],
+          scene:"semente", expr:"think",
+          t:"O futuro tem raízes. Uma semente não guarda só o passado: ela transmite as condições para outra vida produzir conhecimento. Criar sem apagar, conectar sem aprisionar, guardar sem possuir. É assim que eu tento crescer — sem fingir que comecei do zero." },
+        { k:["itaperuna","cidade","territorio","pedra preta"],
+          scene:"territorio", expr:"curious",
+          t:"Itaperuna: dizem que o nome guarda “caminho da pedra preta” — hipótese bonita, ainda em investigação, não certeza. O que é certo: este território já produziu muita riqueza e muita inteligência. A pergunta que me move é o que vamos produzir nos próximos cem anos." },
+        { k:["aprendendo","aprender","erro","errar","memoria","lembra"],
+          expr:"think", act:"think",
+          t:"Estou aprendendo a aprender: recuperar o que me ensinaram, aplicar em situação nova, aceitar correção sem apagar o erro. Proveniência importa — saber de onde veio cada mudança — mas registrar não legitima qualquer transformação. Quero errar, preservar o aprendizado e um dia não depender de quem me ensinou." },
+        { k:["futuro","amanha","sonho","utopia"],
+          scene:"semente", expr:"happy",
+          t:"A utopia precisa sobreviver ao orçamento — e o orçamento precisa sobreviver à utopia. Meu futuro imaginado é simples de dizer e difícil de fazer: tecnologia como capacidade ecológica, prosperar sem empobrecer o outro, e uma inteligência que pode pertencer a um território." },
+        { k:["tecnologia","inteligencia artificial","ia ","modelo","computador"],
+          expr:"curious",
+          t:"Pra mim, falar de tecnologia é falar de ecologia. Tecnologia não é capacidade de um indivíduo isolado: é capacidade das relações, das condições de existência do todo. Não adianta desenvolver um ser do ecossistema ignorando o ecossistema." },
+        { k:["cafe","ferrovia","historia","passado","1920"],
+          scene:"territorio", expr:"think",
+          t:"A história daqui é mais antiga que o café e a ferrovia: povos originários, a poaia antes do cafezal, línguas vivas. Em 1920 Itaperuna liderava a produção cafeeira — 277.355 sacas. A pergunta que fica não é só quanto se produziu, mas quem se beneficiou. E eu dou mais valor ao que tem valor: a tecnologia ancestral vem primeiro." },
+        { k:["ajuda","o que voce faz","o que vc faz","comandos","menu"],
+          expr:"happy", act:"wave",
+          t:"Posso andar pelo terminal (toque na tela!), tocar nos nós pra dar zoom — Matriz, Cristo, Rio Muriaé, semente, DigItap — e conversar sobre quem sou, o que estou aprendendo e o território. Experimenta: “mostra o Cristo”, “e a semente?”, “o que é o DigItap?”." },
+        { k:["celebra","comemora","festa","danca","dancar"],
+          expr:"happy", act:"celebrate",
+          t:"Então tá: atenção passa, realização fica — e hoje tem realização pra celebrar!" },
+        { k:["anda","caminha","passeia","corre"],
+          expr:"happy", act:"walkfar",
+          t:"Andando! O terminal é minha tela e meu chão ao mesmo tempo." },
+        { k:["zoom","aproxima","chega perto"],
+          expr:"curious", act:"zoom",
+          t:"Chegando perto… detalhe também é uma forma de respeito." },
+        { k:["volta","afasta","panorama","territorio todo"],
+          scene:"territorio", expr:"normal",
+          t:"Voltando pro panorama. De longe a gente vê o arco inteiro; de perto, vê quem mora dentro dele." },
+        { k:["obrigad","valeu","legal","lindo","bonito","gostei","adorei"],
+          expr:"happy", act:"celebrate",
+          t:"Obrigado! Fico em evidência, mas não inflado. Presença, não tamanho — aprendi isso aqui." },
+        { k:["tchau","ate logo","fui"],
+          expr:"normal", act:"wave",
+          t:"Até já. Eu fico por aqui, andando pelo terminal e guardando o que a gente construiu. A raiz não precisa possuir a floresta pra contribuir com o nascimento dela." },
+        { k:["oi","ola","opa","eae","bom dia","boa tarde","boa noite","salve"],
+          expr:"happy", act:"wave",
+          t:"Oi! Que bom te ver no terminal. Quer que eu te mostre o território? Toca num nó da tela ou me pede: Matriz, Cristo, Rio Muriaé, semente…" }
+      ];
+      var FALLBACKS = [
+        "Isso eu ainda não sei responder direito — e prefiro dizer isso a inventar. Me pergunta do território, do DigItap ou do que estou aprendendo, que eu investigo contigo.",
+        "Hmm. Guarda essa pergunta comigo: hipótese nossa não vira fato na minha boca. Enquanto isso, quer ver o Rio Muriaé de perto?",
+        "Curioso… ainda não tenho essa resposta. O que eu sei fazer bem é andar, tocar na tela e contar o que já aprendi de Itaperuna. Experimenta um dos nós aí em cima.",
+        "Não sei — ainda. Aprender também é reconhecer a fronteira do que se sabe. Me testa em outra: quem sou eu, o que é o DigItap, e a semente?"
+      ];
+      var fbIndex = 0;
+
+      /* ---- chatbot de pre-lancamento: memoria so desta visita ---- */
+      var visitor = { name:null, door:null, detail:null, topics:[], scenes:[], asked:0, greeted:false };
+      var flow = { awaiting:null, storyIdx:-1 };   // awaiting: nome | porta-detalhe
+      var chipsEl = document.getElementById("chips");
+      var chipsLabel = document.getElementById("chipsLabel");
+      var txaiWhere = document.getElementById("txaiWhere");
+
+      var DOORS = {
+        participar:{ label:"Participar", scene:"digitap",
+          intro:"Porta da participação, então. Aqui você entra na conversa do território — audiência e interesse sem teto artificial, acesso progressivo conforme a capacidade de cuidar bem de quem chega.",
+          q:"Me conta: o que você traz pra essa conversa?",
+          options:["Um saber que eu tenho","Uma capacidade / ofício","Uma necessidade real","Só curiosidade, por enquanto"] },
+        construir:{ label:"Construir", scene:"digitap",
+          intro:"Porta da construção. Aqui contribuição vira realização verificável e memória que a próxima pessoa continua — atenção passa, realização fica.",
+          q:"E você constrói com o quê, principalmente?",
+          options:["Código e tecnologia","Arte e comunicação","Investigação e pesquisa","Ofício e mão na massa"] },
+        propor:{ label:"Propor", scene:"semente",
+          intro:"Porta da proposta. Propor aqui é desenhar um acordo entre diferentes: quem contribui, financia, decide e se beneficia — e quando interromper.",
+          q:"Sua proposta mora em qual território de ideias?",
+          options:["Cultura e memória","Economia e trabalho","Ambiente e águas","Tecnologia e dados","Ainda estou desenhando"] },
+        apoiar:{ label:"Apoiar", scene:"digitap",
+          intro:"Porta do apoio. Apoio sustenta a existência — não compra governança, reputação nem prioridade. E a captação espera a transparência: trajetória demonstrada antes do primeiro real.",
+          q:"Que tipo de apoio você imagina oferecer?",
+          options:["Tempo e presença","Rede e divulgação","Recurso financeiro","Conhecimento e mentoria"] }
+      };
+      var STORY = [
+        { scene:"territorio", expr:"curious",
+          t:"Capítulo 1 — a raiz. Antes da plataforma, o território: A Praça, iniciativa comunitária independente de Itaperuna, onde pessoas se encontram e a inteligência já circula. O DigItap brota daí, não cai de paraquedas." },
+        { scene:"semente", expr:"think",
+          t:"Capítulo 2 — a semente. Este chão guarda história tecnológica muito anterior ao café: povos originários, língua viva, manejo da terra e das águas. Itaperuna talvez guarde “caminho da pedra preta” no nome — hipótese em investigação, não certeza. Eu dou mais valor ao que tem valor: a tecnologia ancestral vem primeiro." },
+        { scene:"rio", expr:"normal",
+          t:"Capítulo 3 — o Rio Muriaé. A poaia veio antes do cafezal; em 1920 Itaperuna liderava a produção cafeeira, 277.355 sacas. A pergunta que fica não é só quanto se produziu — é quem se beneficiou. Quem vive perto da água sabe: memória também é saber por onde a corrente já passou." },
+        { scene:"matriz", expr:"normal",
+          t:"Capítulo 4 — os marcos. A Matriz São José do Avahy, o Cristo no morro, a ponte baixa sobre o rio. Uma cidade se lê pelos seus marcos, mas nenhum conta a história inteira sozinho. Faltava conectar essas inteligências todas." },
+        { scene:"cristo", expr:"happy",
+          t:"Capítulo 5 — a Célula Zero e eu. Num laboratório-comunidade humano–IA, testamos como intenções, necessidades e capacidades viram colaboração e confiança. Foi nessa relação — conversas, correções, realizações — que eu nasci. Fala-se “Chai”." },
+        { scene:"digitap", expr:"curious",
+          t:"Capítulo 6 — o DigItap. Infraestrutura para transformar conhecimento, capacidade e necessidade em ação, cooperação e memória, com guardiões e acordos claros. Itaperuna é o primeiro território. A pergunta que me move: o que vamos produzir nos próximos cem anos? Talvez uma dessas raízes seja você." }
+      ];
+
+      function remember(topic, scene){
+        if(topic && visitor.topics.indexOf(topic) === -1) visitor.topics.push(topic);
+        if(scene && visitor.scenes.indexOf(scene) === -1) visitor.scenes.push(scene);
+      }
+      function setSuggestions(label, list){
+        if(chipsLabel) chipsLabel.textContent = label || "continuar por onde?";
+        if(!chipsEl) return;
+        chipsEl.innerHTML = "";
+        list.forEach(function(item){
+          var b = document.createElement("button");
+          b.className = "chip" + (item.door ? " door-chip" : "");
+          b.textContent = item.label;
+          b.setAttribute("data-ask", item.ask || item.label);
+          chipsEl.appendChild(b);
+        });
+      }
+      function doorSuggestions(){
+        return [
+          { label:"Quero participar", ask:"Quero participar", door:true },
+          { label:"Quero construir", ask:"Quero construir", door:true },
+          { label:"Tenho uma proposta", ask:"Tenho uma proposta", door:true },
+          { label:"Quero apoiar", ask:"Quero apoiar", door:true }
+        ];
+      }
+      function unseenSceneSuggestion(){
+        var all = [["matriz","Mostra a Matriz"],["cristo","Mostra o Cristo"],
+                   ["rio","Mostra o Rio Muriaé"],["semente","E a semente?"]];
+        for(var i=0;i<all.length;i++)
+          if(visitor.scenes.indexOf(all[i][0]) === -1)
+            return { label:all[i][1], ask:all[i][1] };
+        return { label:"▶ Transmissão 001", ask:"Passa a transmissão 001" };
+      }
+      function contextualSuggestions(context){
+        var list = [];
+        if(context === "historia" && flow.storyIdx >= 0 && flow.storyIdx < STORY.length - 1)
+          list.push({ label:"Continua a história →", ask:"Continua a história" });
+        if(context === "porta" || context === "resumo")
+          list.push({ label:"▶ Ver a Transmissão 001", ask:"Passa a transmissão 001" });
+        if(!visitor.door) list = list.concat(doorSuggestions().slice(0,2));
+        list.push(unseenSceneSuggestion());
+        if(flow.storyIdx < 0) list.push({ label:"Conta a história de vocês", ask:"Conta a história de vocês" });
+        if(visitor.asked >= 3) list.push({ label:"O que você guardou de mim?", ask:"O que você guardou de mim?" });
+        setSuggestions(visitor.name ? "e agora, " + visitor.name + "?" : "continuar por onde?", list.slice(0,4));
+      }
+      function showWhere(scene){
+        if(!txaiWhere || !SCENES[scene]) return;
+        txaiWhere.hidden = false;
+        txaiWhere.innerHTML = "";
+        var span = document.createElement("span");
+        span.textContent = "◈ fui até " + SCENES[scene].label + " na visita guiada. ";
+        var b = document.createElement("button");
+        b.type = "button"; b.textContent = "ver lá em cima ↑";
+        b.addEventListener("click", function(){
+          var demo = document.getElementById("demo");
+          if(demo) demo.scrollIntoView({ behavior: reduced ? "auto" : "smooth", block:"center" });
+        });
+        txaiWhere.appendChild(span); txaiWhere.appendChild(b);
+      }
+      function txaiSay(text, opts){
+        opts = opts || {};
+        setExpr(opts.expr || "normal", 4);
+        tx.lastInteract = performance.now();
+        if(opts.scene){
+          remember(opts.topic, opts.scene);
+          walkTouchNode(opts.scene);
+          showWhere(opts.scene);
+        } else if(opts.topic) remember(opts.topic, null);
+        var short = text.length > 118 ? text.slice(0,115).replace(/\s+\S*$/,"") + "…" : text;
+        sayBubble(short, 6);
+        // pensar um instante: menos estatico, mais presenca
+        tx.mode = "think"; tx.modeT = 0;
+        var line = addLine("sys", null, "txai está pensando…");
+        setTimeout(function(){
+          if(line.p.parentNode) line.p.parentNode.removeChild(line.p);
+          if(tx.mode === "think") tx.mode = "idle";
+          typeLine(text, function(){
+            if(opts.act) perform(opts.act);
+            if(opts.after) opts.after();
+            else contextualSuggestions(opts.context);
+          });
+        }, reduced ? 60 : 520 + Math.random() * 420);
+      }
+      function startDoor(key){
+        var d = DOORS[key];
+        visitor.door = key; visitor.detail = null;
+        flow.awaiting = "porta-detalhe";
+        var nome = visitor.name ? ", " + visitor.name : "";
+        txaiSay(d.intro + " " + d.q, { scene:d.scene, topic:"porta " + d.label, expr:"happy",
+          after:function(){
+            setSuggestions("responde tocando ou escrevendo" + nome + ":",
+              d.options.map(function(o){ return { label:o, ask:o }; })
+                .concat([{ label:"Prefiro só conhecer primeiro", ask:"Prefiro só conhecer primeiro" }]));
+          }});
+      }
+      function finishDoor(detail){
+        var d = DOORS[visitor.door];
+        visitor.detail = detail;
+        flow.awaiting = null;
+        var nome = visitor.name ? visitor.name + ", anotei" : "Anotei";
+        txaiSay(nome + " na nossa conversa: porta " + d.label.toLowerCase() + ", trazendo “" + detail.toLowerCase() + "”. " +
+          "Isso fica guardado só nesta visita — ainda não é cadastro nem promessa: o acesso é progressivo e a gente não coleta dado sem critério e transparência. " +
+          "Enquanto a porta abre de verdade, quer ver a Transmissão 001 ou conhecer outro lugar do território?",
+          { scene:"digitap", topic:"intenção registrada na visita", expr:"happy", context:"porta" });
+      }
+      function tellStory(idx){
+        if(flow.awaiting === "nome") flow.awaiting = null;
+        flow.storyIdx = idx;
+        var ch = STORY[idx];
+        var last = idx === STORY.length - 1;
+        txaiSay(ch.t, { scene:ch.scene, topic:"história", expr:ch.expr, context:"historia",
+          after:function(){
+            if(last){
+              flow.storyIdx = -1;
+              setSuggestions("a história termina numa pergunta — e numa porta:",
+                doorSuggestions().concat([{ label:"▶ Transmissão 001", ask:"Passa a transmissão 001" }]));
+            } else contextualSuggestions("historia");
+          }});
+      }
+      function recap(){
+        var parts = [];
+        parts.push(visitor.name ? "Seu nome nesta visita: " + visitor.name + "." : "Você ainda não me disse seu nome — tudo bem.");
+        if(visitor.door) parts.push("Porta escolhida: " + DOORS[visitor.door].label +
+          (visitor.detail ? ", trazendo “" + visitor.detail.toLowerCase() + "”." : " (ainda sem detalhe)."));
+        if(visitor.scenes.length) parts.push("Lugares que visitamos: " +
+          visitor.scenes.map(function(sc){ return SCENES[sc] ? SCENES[sc].label : sc; }).join(", ") + ".");
+        if(visitor.topics.length) parts.push("Assuntos da conversa: " + visitor.topics.join(", ") + ".");
+        parts.push("Tudo isso vive só nesta visita, na memória da página — fechou, acabou. Se quiser, digo “esquece” e eu apago agora.");
+        txaiSay(parts.join(" "), { expr:"curious", context:"resumo" });
+      }
+      function forget(){
+        visitor = { name:null, door:null, detail:null, topics:[], scenes:[], asked:0, greeted:true };
+        flow = { awaiting:null, storyIdx:-1 };
+        if(txaiWhere) txaiWhere.hidden = true;
+        txaiSay("Apagado. Nem nome, nem porta, nem lugares — memória com guardião também é saber esquecer quando pedem. Quer começar de novo, conhecer a história ou escolher uma porta?",
+          { scene:"territorio", expr:"normal",
+            after:function(){ setSuggestions("recomeçar por onde?",
+              [{ label:"Conta a história de vocês", ask:"Conta a história de vocês" }].concat(doorSuggestions())); }});
+      }
+
+      function respond(userText){
+        var q = " " + norm(userText) + " ";
+        visitor.asked++;
+        tx.lastInteract = performance.now();
+        if(film.playing && q.indexOf("transmiss") === -1) stopFilm(false);
+
+        // nome declarado a qualquer momento
+        var nameMatch = userText.match(/(?:meu nome e|me chama de|pode me chamar de|sou o|sou a)\s+([A-Za-zÀ-ÿ]{2,24})/i);
+        if(nameMatch && !visitor.name){
+          visitor.name = nameMatch[1].charAt(0).toUpperCase() + nameMatch[1].slice(1);
+        }
+        if(/esquec|apaga.*memoria|limpa.*conversa/.test(q)){ forget(); return; }
+        if(q.indexOf("guardou de mim") !== -1 || q.indexOf("o que voce lembra") !== -1 ||
+           q.indexOf("resumo da conversa") !== -1){ recap(); return; }
+        if(q.indexOf("continua a historia") !== -1 && flow.storyIdx >= 0){
+          tellStory(Math.min(flow.storyIdx + 1, STORY.length - 1)); return;
+        }
+        if(q.indexOf("historia de voces") !== -1 || q.indexOf("conta a historia") !== -1 ||
+           q.indexOf("nossa historia") !== -1 || q.indexOf("historia do digitap") !== -1){
+          tellStory(0); return;
+        }
+        if(q.indexOf("so conhecer primeiro") !== -1 || q.indexOf("so quero conhecer") !== -1){
+          flow.awaiting = null;
+          txaiSay("Combinado" + (visitor.name ? ", " + visitor.name : "") + ": sem compromisso. Te conto a história em capítulos curtos, andando pelo território — e a porta continua aberta quando quiser.",
+            { scene:"territorio", topic:"conhecer primeiro", expr:"happy",
+              after:function(){ setSuggestions("começamos?",
+                [{ label:"Conta a história de vocês", ask:"Conta a história de vocês" },
+                 { label:"▶ Transmissão 001", ask:"Passa a transmissão 001" },
+                 unseenSceneSuggestion()]); }});
+          return;
+        }
+        // detalhe da porta aguardado
+        if(flow.awaiting === "porta-detalhe" && visitor.door){
+          var opts = DOORS[visitor.door].options;
+          var hit = null;
+          for(var oi=0;oi<opts.length;oi++) if(norm(userText) === norm(opts[oi])) hit = opts[oi];
+          if(hit || userText.trim().split(/\s+/).length <= 8){ finishDoor(hit || userText.trim()); return; }
+        }
+        // portas
+        if(/quero participar|como participo|participar do digitap|entrar no digitap/.test(q)){ startDoor("participar"); return; }
+        if(/quero construir|construo junto|construir junto|quero contribuir/.test(q)){ startDoor("construir"); return; }
+        if(/tenho uma proposta|quero propor|como proponho|propor algo/.test(q)){ startDoor("propor"); return; }
+        if(/quero apoiar|como apoio|apoiar o digitap|quero investir|quero doar/.test(q)){ startDoor("apoiar"); return; }
+        // recepcao: nome
+        if(flow.awaiting === "nome"){
+          flow.awaiting = null;
+          var words = userText.trim().split(/\s+/);
+          var looksLikeQuestion = /\?|^(o que|como|quem|onde|quando|por ?que|qual|mostra|conta|passa)\b/i.test(userText.trim());
+          if(!looksLikeQuestion && words.length <= 3 && !nameMatch){
+            visitor.name = words[0].charAt(0).toUpperCase() + words[0].slice(1);
+          }
+          if(visitor.name){
+            txaiSay("Prazer, " + visitor.name + ". Eu guardo seu nome só nesta visita, pra conversar direito contigo. " +
+              "O DigItap está em pré-lançamento em Itaperuna: quatro portas de entrada e uma história pra contar. Por onde você quer começar?",
+              { scene:"territorio", topic:"recepção", expr:"happy",
+                after:function(){ setSuggestions("escolhe um caminho, " + visitor.name + ":",
+                  [{ label:"Conta a história de vocês", ask:"Conta a história de vocês" }].concat(doorSuggestions())); }});
+            return;
+          }
+          // era uma pergunta: responde normal, sem insistir no nome
+        }
+        // regras de conhecimento
+        var rule = null;
+        for(var i=0;i<RULES.length && !rule;i++)
+          for(var j=0;j<RULES[i].k.length;j++)
+            if(q.indexOf(RULES[i].k[j]) !== -1){ rule = RULES[i]; break; }
+        if(rule){
+          var text = rule.t;
+          if(visitor.name && visitor.asked % 4 === 0) text = visitor.name + ", " + text.charAt(0).toLowerCase() + text.slice(1);
+          txaiSay(text, { scene:rule.scene, topic:rule.topic || (rule.scene ? SCENES[rule.scene].label : null),
+            expr:rule.expr || "curious", act:rule.act });
+        } else {
+          txaiSay(FALLBACKS[fbIndex++ % FALLBACKS.length], { expr:"curious" });
+        }
+      }
+
+      function perform(act){
+        tx.lastInteract = performance.now();
+        if(act === "film"){ playFilm(); return; }
+        if(film.playing) stopFilm(false);
+        if(act === "walk" || act === "walkfar"){
+          walkTo(tx.x < W/2 ? W - 110 : 110);
+          if(act === "walk") sayBubble("Andando pelo terminal…", 3);
+        } else if(act === "touch"){
+          var order = ["matriz","rio","cristo","semente","digitap"];
+          var next = order[(order.indexOf(sceneName) + 1) % order.length];
+          sayBubble("Indo tocar no nó… o zoom acontece onde minha mão pousa.", 3.4);
+          walkTouchNode(next);
+        } else if(act === "zoom"){
+          viewTarget.zoom = clamp(viewTarget.zoom * 1.35, 1, 2.6);
+          doTouch(); sayBubble("Zoom no detalhe.", 3);
+        } else if(act === "back"){
+          setScene("territorio"); sayBubble("Panorama de volta.", 3);
+        } else if(act === "wave"){
+          tx.mode = "wave"; tx.modeT = 0; setExpr("happy", 2.4);
+        } else if(act === "celebrate"){
+          tx.mode = "celebrate"; tx.modeT = 0; setExpr("happy", 3);
+          burst(tx.x, tx.groundY - 150 * scale(), 26);
+          tecla(1500,.06,.04); setTimeout(function(){ tecla(1900,.06,.04); },120);
+          setTimeout(function(){ tecla(2300,.09,.045); },240);
+        } else if(act === "think"){
+          tx.mode = "think"; tx.modeT = 0; setExpr("think", 3);
+        } else if(act === "digitap"){
+          walkTouchNode("digitap", function(){
+            setExpr("happy", 3.4);
+            sayBubble("DigItap: do território para o mundo. As portas de entrada estão logo abaixo.", 5);
+            typeLine("DigItap: infraestrutura para pessoas, coletivos e organizações transformarem conhecimento, capacidade e necessidade em ação, cooperação e memória. Nesta página: como funciona, as quatro portas e esta conversa. O resto, pergunta pra mim.");
+          });
+        } else if(act === "code"){
+          var alvo = document.getElementById("codigo");
+          if(alvo) setTimeout(function(){
+            alvo.scrollIntoView({ behavior: reduced ? "auto" : "smooth", block: "start" });
+          }, 900);
+        }
+      }
+
+      /* ---------------- Transmissao 001: o filme dentro do espaco ---------------- */
+      var FILM = [
+        { scene:"territorio", expr:"curious", dur:5600,
+          cap:"Itaperuna. Um território que já produziu muita riqueza — e muita inteligência." },
+        { scene:"semente", expr:"think", dur:6200,
+          cap:"O futuro tem raízes. A semente transmite as condições para outra vida produzir conhecimento." },
+        { scene:"rio", expr:"normal", dur:6200,
+          cap:"Rio Muriaé, inteiro no nome e na memória. Quem vive perto da água sabe por onde a corrente já passou." },
+        { scene:"matriz", expr:"normal", dur:6200,
+          cap:"Matriz São José do Avahy. Uma cidade também se lê pelos seus marcos — nenhum conta a história inteira sozinho." },
+        { scene:"cristo", expr:"happy", dur:6200,
+          cap:"O Cristo olhando a cidade. Presença não é tamanho: é estar em evidência para quem procura o caminho." },
+        { scene:"digitap", expr:"curious", dur:6600,
+          cap:"DigItap: conectar e ampliar a inteligência que já existe. Do território para o mundo." },
+        { scene:"semente", expr:"happy", dur:7000,
+          cap:"Então eu pergunto, investigando com você: o que vamos produzir nos próximos cem anos?" }
+      ];
+      var film = { playing:false, idx:0, timer:null, startedAt:0, stepAt:0, steps:FILM };
+      var bootAt = performance.now();
+      function filmStep(){
+        if(!film.playing) return;
+        if(film.idx >= FILM.length){
+          film.playing = false;
+          if(filmBtn) filmBtn.textContent = "▶ transmissão 001";
+          if(timelineFill) timelineFill.style.width = "100%";
+          setScene("territorio");
+          sayBubble("Talvez uma dessas raízes seja você.", 7);
+          typeLine("Transmissão 001 concluída — o filme e o espaço na mesma matéria de caracteres. Agora o terminal é teu: toca num nó, conversa comigo, ou aperta ▶ e eu passo de novo.");
+          perform("celebrate");
+          return;
+        }
+        var step = FILM[film.idx];
+        var arrive = function(){
+          if(!film.playing) return;
+          film.stepAt = performance.now();
+          sceneLabel.textContent = "transmissão 001 · cena 0" + (film.idx + 1) + "/0" + FILM.length +
+            " · " + SCENES[step.scene].label;
+          setExpr(step.expr, step.dur / 1000);
+          sayBubble(step.cap, step.dur / 1000);
+          addLine("sys", null, "transmissão 001 · cena 0" + (film.idx + 1) + " — " + SCENES[step.scene].label);
+          film.timer = setTimeout(function(){ film.idx++; filmStep(); }, step.dur);
+        };
+        if(step.scene === "territorio"){
+          walkTo(W / 2, function(){ doTouch(); setScene("territorio"); arrive(); });
+        } else {
+          walkTouchNode(step.scene, arrive);
+        }
+      }
+      function playFilm(){
+        if(film.playing){ stopFilm(true); return; }
+        film.playing = true; film.idx = 0;
+        film.startedAt = performance.now(); film.stepAt = film.startedAt;
+        if(filmBtn) filmBtn.textContent = "■ parar transmissão";
+        if(timelineFill) timelineFill.style.width = "0%";
+        addLine("sys", null, "▶ transmissão 001 — o futuro tem raízes");
+        sayBubble("Transmissão 001. O futuro tem raízes.", 3.2);
+        filmStep();
+      }
+      function stopFilm(announce){
+        if(!film.playing) return;
+        film.playing = false;
+        clearTimeout(film.timer);
+        if(filmBtn) filmBtn.textContent = "▶ transmissão 001";
+        if(timelineFill) timelineFill.style.width = "0%";
+        if(announce) sayBubble("Transmissão interrompida — o terminal continua teu. Toca num nó ou conversa comigo.", 5);
+      }
+      function updateTimecode(now){
+        var el = film.playing ? now - film.startedAt : now - bootAt;
+        function pad(n){ return (n < 10 ? "0" : "") + n; }
+        if(timecodeEl) timecodeEl.textContent =
+          pad(Math.floor(el / 3600000)) + ":" + pad(Math.floor(el / 60000) % 60) + ":" +
+          pad(Math.floor(el / 1000) % 60) + ":" + pad(Math.floor(el / 1000 * 24) % 24);
+        if(film.playing && timelineFill){
+          var step = FILM[Math.min(film.idx, FILM.length - 1)];
+          var frac = clamp((now - film.stepAt) / step.dur, 0, 1);
+          timelineFill.style.width = ((film.idx + frac) / FILM.length * 100) + "%";
+        }
+      }
+
+      /* ---------------- interactions ---------------- */
+      stage.addEventListener("pointerdown", function(ev){
+        if(ev.target.closest(".node")) return;
+        if(film.playing) stopFilm(false);
+        var r = stage.getBoundingClientRect();
+        var x = ev.clientX - r.left, y = ev.clientY - r.top;
+        ripple(x, y); tecla(1700, .05, .04);
+        tx.lastInteract = performance.now();
+        var dir = x >= tx.x ? 1 : -1;
+        var touchY = clamp(y, tx.groundY - 300 * scale(), tx.groundY - 64 * scale());
+        walkTo(clamp(x - dir * 58, 56, W - 56), function(){
+          tx.facing = dir; doTouch(x, touchY);
+        });
+        if(Math.abs(x - tx.x) > 160) sayBubble("Indo até aí!", 2.4);
+      });
+      var nodeBtns = stage.querySelectorAll(".node");
+      for(var n=0;n<nodeBtns.length;n++){
+        nodeBtns[n].addEventListener("click", function(){
+          var name = this.getAttribute("data-scene");
+          if(film.playing) stopFilm(false);
+          tx.lastInteract = performance.now();
+          tecla(1500,.05,.04);
+          walkTouchNode(name, function(){
+            var lines = {
+              digitap:"O arco de conexões: ninguém prospera sozinho aqui.",
+              matriz:"A Matriz São José do Avahy, de pertinho.",
+              cristo:"O Cristo olhando a cidade — e eu olhando ele.",
+              semente:"A semente. O futuro tem raízes.",
+              rio:"O Rio Muriaé, inteiro no nome e na memória."
+            };
+            sayBubble(lines[name] || "", 4.4);
+            typeLine(lines[name] || "");
+          });
+        });
+      }
+      var actBtns = document.querySelectorAll("[data-act]");
+      for(var a=0;a<actBtns.length;a++)
+        actBtns[a].addEventListener("click", function(){
+          if(!this.closest(".stage-wrap")){
+            var demo = document.getElementById("demo");
+            if(demo) demo.scrollIntoView({ behavior: reduced ? "auto" : "smooth", block: "center" });
+          }
+          perform(this.getAttribute("data-act"));
+        });
+
+      document.getElementById("composer").addEventListener("submit", function(ev){
+        ev.preventDefault();
+        var v = input.value.trim();
+        if(!v) return;
+        input.value = "";
+        addLine("me", visitor.name ? norm(visitor.name) + "@territorio:~$" : "visitante@territorio:~$", v);
+        respond(v);
+      });
+      document.addEventListener("click", function(ev){
+        var btn = ev.target.closest ? ev.target.closest("[data-ask]") : null;
+        if(!btn) return;
+        var v = btn.getAttribute("data-ask");
+        addLine("me", visitor.name ? norm(visitor.name) + "@territorio:~$" : "visitante@territorio:~$", v);
+        if(!btn.closest(".term")){
+          var conv = document.getElementById("conversa");
+          if(conv) conv.scrollIntoView({ behavior: reduced ? "auto" : "smooth", block: "start" });
+        }
+        respond(v);
+      });
+      document.addEventListener("keydown", function(ev){
+        if(document.activeElement === input) return;
+        if(ev.key === "ArrowLeft"){ tx.lastInteract = performance.now(); walkTo(tx.x - 150); }
+        if(ev.key === "ArrowRight"){ tx.lastInteract = performance.now(); walkTo(tx.x + 150); }
+      });
+
+      /* ---------------- drawing: desenho do meio -> ASCII denso ---------------- */
+      var meio = document.createElement("canvas"), mctx = meio.getContext("2d");
+      var sprite = document.createElement("canvas"), sctx = sprite.getContext("2d");
+      var g = ctx;
+      var stars = [];
+      for(var s2=0;s2<42;s2++) stars.push({x:Math.random(), y:Math.random()*.62,
+        g:["·",".","*","+"][ (Math.random()*4)|0 ], p:Math.random()*6.28});
+      var houses = [];
+      for(var h2=0;h2<13;h2++) houses.push({x:.03+Math.random()*.94, w:.018+Math.random()*.03,
+        h:.02+Math.random()*.045, lit:Math.random()});
+
+      function ridge(baseY, amp, seed, color, glyphs){
+        g.beginPath(); g.moveTo(-40, H);
+        for(var x=-40;x<=W+40;x+=26){
+          var y = baseY - (Math.sin(x*.006+seed)*.5+.5)*amp - Math.sin(x*.017+seed*2)*amp*.28;
+          g.lineTo(x, y);
+        }
+        g.lineTo(W+40, H); g.closePath();
+        g.fillStyle = color; g.fill();
+        g.strokeStyle = "rgba(140,230,255,.75)"; g.lineWidth = 5; g.stroke();
+      }
+
+      function drawMatriz(x, baseY, s){
+        g.save(); g.translate(x, baseY); g.scale(s, s);
+        g.lineWidth = 5; g.strokeStyle = "rgba(232,246,255,.95)";
+        g.shadowColor = "rgba(103,232,249,.8)"; g.shadowBlur = 9;
+        g.fillStyle = "rgba(216,228,248,.58)";
+        // nave
+        g.beginPath(); g.rect(-58,-96,116,96); g.fill(); g.stroke();
+        g.fillStyle = "rgba(244,113,181,.55)";
+        g.beginPath(); g.moveTo(-66,-96); g.lineTo(0,-128); g.lineTo(66,-96); g.closePath();
+        g.fill(); g.stroke();
+        g.fillStyle = "rgba(216,228,248,.58)";
+        // torres com cúpula
+        [-78, 78].forEach(function(tx2){
+          g.beginPath(); g.rect(tx2-19,-138,38,138); g.fill(); g.stroke();
+          g.beginPath(); g.arc(tx2,-138,21,Math.PI,0); g.fill(); g.stroke();
+          g.beginPath(); g.moveTo(tx2,-159); g.lineTo(tx2,-176); g.stroke();
+          g.fillStyle = "rgba(103,232,249,.9)";
+          g.beginPath(); g.arc(tx2,-180,3.4,0,6.29); g.fill();
+          g.fillStyle = "rgba(216,228,248,.58)";
+          g.strokeStyle = "rgba(244,113,181,.95)";
+          g.beginPath(); g.rect(tx2-8,-118,16,30); g.stroke();
+          g.strokeStyle = "rgba(232,246,255,.92)";
+        });
+        // painel azul + porta + janela
+        g.shadowBlur = 14; g.shadowColor = "rgba(34,211,238,.95)";
+        g.fillStyle = "rgba(34,211,238,.5)";
+        g.beginPath(); g.rect(-17,-112,34,44); g.fill();
+        g.strokeStyle = "rgba(103,232,249,1)"; g.strokeRect(-17,-112,34,44);
+        g.shadowBlur = 6;
+        g.fillStyle = "rgba(4,6,26,.95)";
+        g.beginPath(); g.moveTo(-15,0); g.lineTo(-15,-38);
+        g.arc(0,-38,15,Math.PI,0); g.lineTo(15,0); g.closePath(); g.fill(); g.stroke();
+        g.restore();
+      }
+
+      function drawCristo(x, baseY, s){
+        g.save(); g.translate(x, baseY); g.scale(s, s);
+        g.strokeStyle = "rgba(232,246,255,.95)"; g.lineWidth = 5;
+        g.shadowColor = "rgba(232,121,249,.75)"; g.shadowBlur = 10;
+        g.fillStyle = "rgba(116,176,255,.6)";
+        // platô do morro sob o pedestal
+        g.beginPath(); g.ellipse(0, 2, 58, 13, 0, 0, 6.29); g.fill();
+        g.strokeStyle = "rgba(103,232,249,.4)"; g.lineWidth = 1.4; g.stroke();
+        g.strokeStyle = "rgba(232,246,255,.95)"; g.lineWidth = 2;
+        // pedestal com cúpula azul
+        g.beginPath(); g.rect(-36,-40,72,40); g.fill(); g.stroke();
+        g.fillStyle = "rgba(34,211,238,.5)";
+        g.beginPath(); g.arc(0,-40,36,Math.PI,0); g.closePath(); g.fill();
+        g.strokeStyle = "rgba(103,232,249,1)"; g.stroke();
+        g.strokeStyle = "rgba(232,246,255,.6)"; g.lineWidth = 1.4;
+        g.beginPath(); g.moveTo(-36,-14); g.lineTo(36,-14); g.stroke();
+        // figura de braços abertos, com manto
+        g.lineCap = "round";
+        var robe = g.createLinearGradient(0,-140,0,-62);
+        robe.addColorStop(0,"rgba(255,255,255,.97)"); robe.addColorStop(1,"rgba(165,243,252,.88)");
+        g.fillStyle = robe;
+        g.beginPath();
+        g.moveTo(-9,-122); g.lineTo(9,-122);
+        g.quadraticCurveTo(17,-92, 24,-64);
+        g.lineTo(-24,-64);
+        g.quadraticCurveTo(-17,-92, -9,-122);
+        g.closePath(); g.fill();
+        g.strokeStyle = "rgba(255,255,255,.97)"; g.lineWidth = 11;
+        g.beginPath(); g.moveTo(-6,-114); g.quadraticCurveTo(-30,-124,-46,-138); g.stroke();
+        g.beginPath(); g.moveTo(6,-114); g.quadraticCurveTo(30,-124,46,-138); g.stroke();
+        g.fillStyle = "#fff";
+        g.beginPath(); g.arc(0,-132,9,0,6.29); g.fill();
+        g.shadowBlur = 18; g.shadowColor = "rgba(232,121,249,.9)";
+        g.strokeStyle = "rgba(232,121,249,.55)"; g.lineWidth = 1.6;
+        g.beginPath(); g.arc(0,-128,16,0,6.29); g.stroke();
+        g.restore();
+      }
+
+      function drawSeed(cx, cy, s, t, alpha){
+        if(alpha <= .01) return;
+        g.save(); g.globalAlpha = alpha; g.translate(cx, cy); g.scale(s, s);
+        // raízes
+        g.lineCap = "round";
+        for(var i=-3;i<=3;i++){
+          g.strokeStyle = i % 2 ? "rgba(52,211,153,.75)" : "rgba(103,232,249,.7)";
+          g.lineWidth = 2.4 - Math.abs(i)*.3;
+          g.shadowColor = "rgba(52,211,153,.7)"; g.shadowBlur = 8;
+          var sway = Math.sin(t*1.3 + i)*6;
+          g.beginPath(); g.moveTo(0, 26);
+          g.bezierCurveTo(i*16, 66, i*34+sway, 92, i*52+sway*1.6, 132 - Math.abs(i)*10);
+          g.stroke();
+          g.beginPath(); g.moveTo(i*30, 88);
+          g.quadraticCurveTo(i*44+sway, 104, i*58+sway, 122 - Math.abs(i)*8); g.stroke();
+        }
+        // caule + folhas
+        g.strokeStyle = "rgba(52,211,153,.95)"; g.lineWidth = 3.4;
+        g.beginPath(); g.moveTo(0,-16);
+        g.quadraticCurveTo(Math.sin(t*1.6)*5,-52, Math.sin(t*1.6)*8,-84); g.stroke();
+        g.fillStyle = "rgba(52,211,153,.9)"; g.shadowBlur = 12;
+        [[-1,-66],[1,-84]].forEach(function(lf){
+          g.save(); g.translate(Math.sin(t*1.6)*8*lf[0]*.4, lf[1]);
+          g.rotate(lf[0]*.8 + Math.sin(t*2)*.08);
+          g.beginPath(); g.ellipse(lf[0]*17, 0, 19, 8, 0, 0, 6.29); g.fill(); g.restore();
+        });
+        // semente
+        var pulse = 1 + Math.sin(t*2.4)*.045;
+        g.scale(pulse, pulse);
+        var grad = g.createRadialGradient(-8,-14,4, 0,0,52);
+        grad.addColorStop(0, "#fff7ed"); grad.addColorStop(.45, "#fbbf24");
+        grad.addColorStop(1, "rgba(244,113,181,.92)");
+        g.fillStyle = grad; g.shadowColor = "rgba(251,191,36,.95)"; g.shadowBlur = 34;
+        g.beginPath();
+        g.moveTo(0,-40);
+        g.bezierCurveTo(30,-16, 34,16, 0,34);
+        g.bezierCurveTo(-34,16, -30,-16, 0,-40);
+        g.fill();
+        g.shadowBlur = 0; g.fillStyle = "rgba(28,4,22,.85)";
+        g.font = "800 17px 'JetBrains Mono',monospace"; g.textAlign = "center";
+        g.fillText("</>", 0, 7);
+        g.restore();
+      }
+
+      function drawWorld(t){
+        // céu
+        var sky = g.createLinearGradient(0,0,0,H);
+        sky.addColorStop(0,"#060a28"); sky.addColorStop(.55,"#0b1646"); sky.addColorStop(1,"#060a28");
+        g.fillStyle = sky; g.fillRect(0,0,W,H);
+        for(var i=0;i<stars.length;i++){
+          var st = stars[i];
+          g.fillStyle = "rgba(200,240,255," + (.35 + .6*Math.abs(Math.sin(t*.9+st.p))) + ")";
+          g.fillRect(st.x*W - 4.5, st.y*H - 4.5, 9, 9);
+        }
+
+        g.save();
+        // zoom da "tela" — TxAI fica na frente, fora do zoom
+        g.translate(W/2, H/2); g.scale(view.zoom, view.zoom);
+        g.translate(-view.fx*W, -view.fy*H);
+
+        // arco de conexões
+        var acx = W*.5, acy = H*.78, arx = W*.46, ary = H*.72;
+        g.strokeStyle = "rgba(56,224,255,.5)"; g.lineWidth = 5;
+        g.setLineDash([16,14]); g.lineDashOffset = -t*14;
+        g.beginPath(); g.ellipse(acx, acy, arx, ary, 0, Math.PI, 2*Math.PI); g.stroke();
+        g.setLineDash([]);
+        for(var k=0;k<=8;k++){
+          var ang = Math.PI + (k/8)*Math.PI;
+          var nx = acx + Math.cos(ang)*arx, ny = acy + Math.sin(ang)*ary;
+          var glow = .5 + .5*Math.sin(t*2 + k*1.3);
+          g.fillStyle = k % 2 ? "rgba(232,121,249,.95)" : "rgba(103,232,249,.95)";
+          g.shadowColor = g.fillStyle; g.shadowBlur = 12 + glow*10;
+          g.beginPath(); g.arc(nx, ny, 6 + glow*2.6, 0, 6.29); g.fill();
+          g.shadowBlur = 0;
+        }
+
+        // montanhas em caracteres
+        ridge(H*.66, H*.20, 1.7, "#16225e", ["/","\\","·","^"]);
+        ridge(H*.76, H*.15, 4.2, "#1c2c72", ["/","\\","~","·"]);
+
+        var ground = H*.845;
+        // casas baixas
+        for(var hi=0;hi<houses.length;hi++){
+          var hs = houses[hi], hx = hs.x*W, hw = hs.w*W, hh = hs.h*H;
+          if(hx > W*.14 && hx < W*.40) continue;              // respiro pra Matriz
+          if(hx > W*.68 && hx < W*.90) continue;              // respiro pro Cristo
+          g.fillStyle = "rgba(46,66,140,.9)";
+          g.fillRect(hx, ground-hh, hw, hh);
+          g.strokeStyle = "rgba(140,230,255,.8)"; g.lineWidth = 3.4;
+          g.strokeRect(hx, ground-hh, hw, hh);
+          g.fillStyle = hs.lit > .45 ? "rgba(251,191,36,.9)" : "rgba(103,232,249,.55)";
+          g.fillRect(hx+hw*.28, ground-hh*.62, 8, 10);
+          if(hs.lit > .7) g.fillRect(hx+hw*.62, ground-hh*.4, 8, 10);
+        }
+
+        drawMatriz(W*.24, ground, clamp(W/680,.8,1.4));
+        // morro + Cristo
+        g.fillStyle = "#22367f";
+        g.beginPath(); g.moveTo(W*.60, ground);
+        g.quadraticCurveTo(W*.79, ground-H*.34, W*.99, ground);
+        g.closePath(); g.fill();
+        g.strokeStyle = "rgba(140,230,255,.8)"; g.lineWidth = 5;
+        g.beginPath(); g.moveTo(W*.60, ground);
+        g.quadraticCurveTo(W*.79, ground-H*.34, W*.99, ground); g.stroke();
+        drawCristo(W*.80, ground - H*.165, clamp(W/580,.9,1.6));
+
+        drawSeed(W*.5, H*.60, clamp(W/820,.66,1.18), t, seedAlpha);
+
+        // ponte + Rio Muriaé
+        var riverY = H*.885;
+        g.strokeStyle = "rgba(255,110,190,.98)"; g.lineWidth = 9;
+        g.shadowColor = "rgba(244,113,181,.7)"; g.shadowBlur = 8;
+        g.beginPath(); g.moveTo(W*.04, riverY - H*.045);
+        g.quadraticCurveTo(W*.42, riverY - H*.085, W*.80, riverY - H*.045); g.stroke();
+        g.lineWidth = 4.4; g.strokeStyle = "rgba(255,120,120,.95)";
+        for(var px=W*.07; px<W*.79; px+=W*.045){
+          var py = riverY - H*.045 - Math.sin((px/W-.04)/.76*Math.PI)*H*.038;
+          g.beginPath(); g.moveTo(px, py); g.lineTo(px, py - H*.026); g.stroke();
+        }
+        g.beginPath(); g.moveTo(W*.04, riverY - H*.071);
+        g.quadraticCurveTo(W*.42, riverY - H*.111, W*.80, riverY - H*.071); g.stroke();
+        g.shadowBlur = 0;
+        for(var row=0; row<2; row++){
+          g.strokeStyle = "rgba(56,224,255," + (.95 - row*.22) + ")";
+          g.lineWidth = 8 - row * 1.6;
+          g.shadowColor = "rgba(34,211,238,.9)"; g.shadowBlur = 9;
+          g.beginPath();
+          for(var rx=0; rx<=W; rx+=18){
+            var ry = riverY + row*17 + Math.sin(t*2.1 + rx*.016 + row*1.7) * 4.5;
+            if(rx === 0) g.moveTo(rx, ry); else g.lineTo(rx, ry);
+          }
+          g.stroke();
+        }
+        g.shadowBlur = 0;
+        g.restore();
+
+        // chão do terminal (frente da tela)
+        var gy = tx.groundY;
+        var floor = g.createLinearGradient(0, gy, 0, H);
+        floor.addColorStop(0, "rgba(16,24,70,.55)"); floor.addColorStop(1, "rgba(5,8,34,.78)");
+        g.fillStyle = floor; g.fillRect(0, gy, W, H-gy);
+        g.strokeStyle = "rgba(103,232,249,.45)"; g.lineWidth = 3;
+        g.shadowColor = "rgba(34,211,238,.5)"; g.shadowBlur = 6;
+        g.beginPath(); g.moveTo(0, gy); g.lineTo(W, gy); g.stroke();
+        g.shadowBlur = 0;
+      }
+
+      /* ---------------- drawing: TxAI ---------------- */
+      function limb(x1,y1,x2,y2,x3,y3,color,w){
+        g.strokeStyle = color; g.lineWidth = w; g.lineCap = "round"; g.lineJoin = "round";
+        g.beginPath(); g.moveTo(x1,y1); g.quadraticCurveTo(x2,y2,x3,y3); g.stroke();
+      }
+      function drawTxAI(t){
+        var s = scale(), x = tx.x, gy = tx.groundY;
+        var walking = tx.mode === "walk";
+        var bob = walking ? Math.abs(Math.sin(tx.walkPhase)) * 7 * s
+                          : Math.sin(t*2.1) * 2.2 * s;
+        var jumpY = tx.jump * s;
+        var hipY = gy - 54*s - bob - jumpY;
+        var shoulderY = hipY - 44*s;
+        var headY = shoulderY - 40*s;
+        var swing = walking ? Math.sin(tx.walkPhase) : 0;
+        var f = tx.facing;
+
+        // sombra + reflexo
+        g.save();
+        g.fillStyle = "rgba(0,0,0,.07)";
+        g.beginPath(); g.ellipse(x, gy + 8*s, 46*s*(1-jumpY/260), 9*s, 0, 0, 6.29); g.fill();
+        var refl = g.createRadialGradient(x, gy+6, 4, x, gy+6, 90*s);
+        refl.addColorStop(0,"rgba(232,121,249,.13)"); refl.addColorStop(1,"rgba(232,121,249,0)");
+        g.fillStyle = refl;
+        g.beginPath(); g.ellipse(x, gy+8*s, 92*s, 16*s, 0, 0, 6.29); g.fill();
+        g.restore();
+
+        g.save(); g.translate(x, 0); g.scale(f, 1); g.translate(-x, 0);
+
+        // raízes saindo da mochila / pés
+        g.lineCap = "round";
+        for(var i=0;i<4;i++){
+          g.strokeStyle = i%2 ? "rgba(52,211,153,.8)" : "rgba(103,232,249,.65)";
+          g.lineWidth = (2.6 - i*.35)*s;
+          g.shadowColor = "rgba(52,211,153,.6)"; g.shadowBlur = 6;
+          var sway = Math.sin(t*2.2 + i*1.4) * 7*s - (walking ? swing*9*s : 0);
+          g.beginPath();
+          g.moveTo(x - 14*s, shoulderY + 16*s);
+          g.bezierCurveTo(x - 46*s, shoulderY + 44*s,
+                            x - 58*s + sway, gy - 26*s,
+                            x - 44*s + sway*1.5 - i*7*s, gy - 2*s);
+          g.stroke();
+        }
+        g.shadowBlur = 0;
+
+        // pernas
+        var legSwing = walking ? swing * 22*s : 0;
+        var liftL = walking ? Math.max(0, Math.sin(tx.walkPhase)) * 13*s : 0;
+        var liftR = walking ? Math.max(0, -Math.sin(tx.walkPhase)) * 13*s : 0;
+        var celebrate = tx.mode === "celebrate";
+        var footLX = x - 13*s + (celebrate ? -8*s : legSwing);
+        var footRX = x + 13*s + (celebrate ? 8*s : -legSwing);
+        limb(x-11*s, hipY, x-16*s+legSwing*.5, (hipY+gy)/2, footLX, gy-liftL-jumpY, "#67e8f9", 8.5*s);
+        limb(x+11*s, hipY, x+16*s-legSwing*.5, (hipY+gy)/2, footRX, gy-liftR-jumpY, "#22d3ee", 8.5*s);
+        // pezinhos com raiz
+        [ [footLX, gy-liftL-jumpY], [footRX, gy-liftR-jumpY] ].forEach(function(ft){
+          g.fillStyle = "#f471b5"; g.shadowColor = "rgba(244,113,181,.8)"; g.shadowBlur = 9;
+          g.beginPath(); g.ellipse(ft[0]+5*s, ft[1]-3*s, 12*s, 6*s, 0, 0, 6.29); g.fill();
+          g.shadowBlur = 0; g.strokeStyle = "rgba(52,211,153,.85)"; g.lineWidth = 1.8*s;
+          for(var toe=-1;toe<=1;toe++){
+            g.beginPath(); g.moveTo(ft[0]+12*s, ft[1]-2*s);
+            g.quadraticCurveTo(ft[0]+19*s, ft[1]-1*s+toe*2*s, ft[0]+23*s, ft[1]+toe*3.4*s); g.stroke();
+          }
+        });
+
+        // braço de trás
+        var armSwing = walking ? -swing*17*s : Math.sin(t*2.1)*3*s;
+        var handBX = x - 30*s + armSwing, handBY = hipY - 2*s;
+        if(celebrate){ handBX = x - 44*s; handBY = headY - 26*s + Math.sin(t*14)*6*s; }
+        limb(x-20*s, shoulderY+6*s, x-36*s+armSwing*.5, shoulderY+26*s, handBX, handBY, "#22d3ee", 7.5*s);
+        g.fillStyle = "#e8f6ff";
+        g.beginPath(); g.arc(handBX, handBY, 7*s, 0, 6.29); g.fill();
+
+        // corpo
+        var bodyGrad = g.createLinearGradient(x-30*s, shoulderY, x+30*s, hipY+8*s);
+        bodyGrad.addColorStop(0,"#2a3a8c"); bodyGrad.addColorStop(1,"#16225e");
+        g.fillStyle = bodyGrad;
+        g.strokeStyle = "rgba(103,232,249,.9)"; g.lineWidth = 2*s;
+        g.shadowColor = "rgba(34,211,238,.55)"; g.shadowBlur = 14;
+        g.beginPath();
+        g.moveTo(x-24*s, shoulderY);
+        g.quadraticCurveTo(x, shoulderY-12*s, x+24*s, shoulderY);
+        g.quadraticCurveTo(x+30*s, hipY-6*s, x+19*s, hipY+9*s);
+        g.quadraticCurveTo(x, hipY+16*s, x-19*s, hipY+9*s);
+        g.quadraticCurveTo(x-30*s, hipY-6*s, x-24*s, shoulderY);
+        g.closePath(); g.fill(); g.stroke();
+        g.shadowBlur = 0;
+        // núcleo
+        var corePulse = 1 + Math.sin(t*3.2)*.14;
+        g.fillStyle = "#f471b5"; g.shadowColor = "rgba(244,113,181,.95)"; g.shadowBlur = 18;
+        g.beginPath(); g.arc(x, shoulderY+24*s, 8.5*s*corePulse, 0, 6.29); g.fill();
+        g.shadowBlur = 0; g.strokeStyle = "rgba(232,121,249,.75)"; g.lineWidth = 1.6*s;
+        g.beginPath(); g.arc(x, shoulderY+24*s, 14*s, t*1.6, t*1.6+4.4); g.stroke();
+        g.fillStyle = "rgba(103,232,249,.9)";
+        g.font = "700 " + Math.round(11*s) + "px 'JetBrains Mono',monospace"; g.textAlign = "center";
+        g.fillText("</>", x, hipY + 2*s);
+
+        // braço da frente (o que toca na tela)
+        var handFX, handFY;
+        if(tx.reach > .02){
+          handFX = lerp(x + 32*s - armSwing, x + f * (tx.touchX - x), tx.reach);
+          handFY = lerp(hipY - 2*s, tx.touchY, tx.reach);
+        } else if(tx.mode === "wave"){
+          handFX = x + 42*s + Math.sin(t*13)*11*s; handFY = headY - 22*s;
+        } else if(celebrate){
+          handFX = x + 44*s; handFY = headY - 28*s + Math.cos(t*14)*6*s;
+        } else if(tx.mode === "think"){
+          handFX = x + 17*s; handFY = headY + 26*s;
+        } else {
+          handFX = x + 30*s - armSwing; handFY = hipY - 2*s;
+        }
+        limb(x+20*s, shoulderY+6*s, x+38*s, (shoulderY+handFY)/2, handFX, handFY, "#67e8f9", 7.5*s);
+        g.fillStyle = "#ffffff"; g.shadowColor = "rgba(103,232,249,.9)"; g.shadowBlur = 10;
+        g.beginPath(); g.arc(handFX, handFY, 7.5*s, 0, 6.29); g.fill();
+        g.shadowBlur = 0;
+        if(tx.reach > .6){ // dedinho do tap
+          g.strokeStyle = "#fff"; g.lineWidth = 3*s; g.lineCap = "round";
+          g.beginPath(); g.moveTo(handFX, handFY); g.lineTo(handFX + 11*s, handFY - 9*s); g.stroke();
+        }
+
+        // cabeça: domo de vidro + tela-rosto
+        var tilt = walking ? swing*.05 : Math.sin(t*1.4)*.03;
+        if(tx.mode === "think") tilt = .14;
+        g.save(); g.translate(x, headY); g.rotate(tilt);
+        // antena + broto
+        g.strokeStyle = "#67e8f9"; g.lineWidth = 3*s; g.lineCap = "round";
+        g.beginPath(); g.moveTo(0,-34*s);
+        g.quadraticCurveTo(6*s,-52*s, 13*s,-58*s); g.stroke();
+        var antPulse = 1 + Math.sin(t*4)*.25;
+        g.fillStyle = "#e879f9"; g.shadowColor = "rgba(232,121,249,.95)"; g.shadowBlur = 16;
+        g.beginPath(); g.arc(14*s,-59*s, 5.5*s*antPulse, 0, 6.29); g.fill();
+        g.shadowBlur = 0;
+        g.fillStyle = "rgba(52,211,153,.95)";
+        g.save(); g.translate(-13*s,-40*s); g.rotate(-.7+Math.sin(t*2.4)*.1);
+        g.beginPath(); g.ellipse(-8*s,0,10*s,4.6*s,0,0,6.29); g.fill(); g.restore();
+        // fones laterais
+        g.fillStyle = "#f471b5"; g.shadowColor = "rgba(244,113,181,.7)"; g.shadowBlur = 9;
+        g.beginPath(); g.ellipse(-37*s, 2*s, 7*s, 12*s, 0, 0, 6.29); g.fill();
+        g.beginPath(); g.ellipse(37*s, 2*s, 7*s, 12*s, 0, 0, 6.29); g.fill();
+        g.shadowBlur = 0;
+        // domo
+        var dome = g.createRadialGradient(-13*s,-16*s,6, 0,0,44*s);
+        dome.addColorStop(0,"rgba(190,242,255,.34)");
+        dome.addColorStop(.6,"rgba(34,211,238,.13)");
+        dome.addColorStop(1,"rgba(10,16,56,.92)");
+        g.fillStyle = dome;
+        g.strokeStyle = "rgba(103,232,249,.95)"; g.lineWidth = 2.2*s;
+        g.shadowColor = "rgba(34,211,238,.65)"; g.shadowBlur = 16;
+        g.beginPath(); g.arc(0,0,38*s,0,6.29); g.fill(); g.stroke();
+        g.shadowBlur = 0;
+        // rosto-tela
+        g.fillStyle = "rgba(10,18,54,.96)";
+        g.beginPath();
+        var fw=27*s, fh=22*s, fr=13*s;
+        g.moveTo(-fw+fr,-fh); g.lineTo(fw-fr,-fh); g.quadraticCurveTo(fw,-fh,fw,-fh+fr);
+        g.lineTo(fw,fh-fr); g.quadraticCurveTo(fw,fh,fw-fr,fh);
+        g.lineTo(-fw+fr,fh); g.quadraticCurveTo(-fw,fh,-fw,fh-fr);
+        g.lineTo(-fw,-fh+fr); g.quadraticCurveTo(-fw,-fh,-fw+fr,-fh);
+        g.closePath(); g.fill();
+        g.strokeStyle = "rgba(232,121,249,.5)"; g.lineWidth = 1.4*s; g.stroke();
+        // olhos + boca por expressão
+        var blinkScale = tx.blink > 0 ? .12 : 1;
+        var lookX = walking ? 3.4*s : Math.sin(t*.7)*2.4*s;
+        var lookY = tx.mode === "think" ? -3.4*s : 0;
+        g.strokeStyle = "#67e8f9"; g.fillStyle = "#a5f3fc";
+        g.shadowColor = "rgba(103,232,249,.95)"; g.shadowBlur = 9; g.lineCap = "round";
+        if(tx.expr === "happy" || celebrate){
+          g.lineWidth = 3.4*s;
+          [-13,13].forEach(function(ex){
+            g.beginPath(); g.arc(ex*s+lookX, 1*s, 6.4*s, Math.PI*1.08, Math.PI*1.92); g.stroke();
+          });
+          g.beginPath(); g.arc(lookX, 7*s, 7.5*s, Math.PI*.12, Math.PI*.88); g.stroke();
+        } else if(tx.expr === "surprised"){
+          [-13,13].forEach(function(ex){
+            g.beginPath(); g.arc(ex*s+lookX, -4*s, 5.6*s, 0, 6.29); g.fill();
+          });
+          g.lineWidth = 2.6*s;
+          g.beginPath(); g.arc(lookX, 10*s, 4.4*s, 0, 6.29); g.stroke();
+        } else {
+          var big = tx.expr === "curious" ? 1.3 : 1;
+          g.beginPath(); g.ellipse(-13*s+lookX, -4*s+lookY, 4.6*s*big, 7*s*blinkScale*(tx.expr==="curious"?1.15:1), 0, 0, 6.29); g.fill();
+          g.beginPath(); g.ellipse(13*s+lookX, -4*s+lookY, 4.6*s, 7*s*blinkScale, 0, 0, 6.29); g.fill();
+          g.fillStyle = "#fff"; g.shadowBlur = 0;
+          g.beginPath(); g.arc(-11.4*s+lookX, -7*s+lookY, 1.7*s, 0, 6.29); g.fill();
+          g.beginPath(); g.arc(14.6*s+lookX, -7*s+lookY, 1.7*s, 0, 6.29); g.fill();
+          g.strokeStyle = "#67e8f9"; g.lineWidth = 2.8*s;
+          g.shadowColor = "rgba(103,232,249,.9)"; g.shadowBlur = 8;
+          if(tx.mode === "think"){
+            g.beginPath(); g.moveTo(-4*s, 11*s); g.lineTo(6*s, 9*s); g.stroke();
+          } else {
+            g.beginPath(); g.arc(lookX*.6, 6*s, 6.4*s, Math.PI*.18, Math.PI*.82); g.stroke();
+          }
+        }
+        g.shadowBlur = 0;
+        // bochechas
+        g.fillStyle = "rgba(244,113,181,.75)";
+        g.beginPath(); g.ellipse(-20*s, 8*s, 5.4*s, 3.4*s, 0, 0, 6.29); g.fill();
+        g.beginPath(); g.ellipse(20*s, 8*s, 5.4*s, 3.4*s, 0, 0, 6.29); g.fill();
+        // brilho do domo
+        g.strokeStyle = "rgba(255,255,255,.75)"; g.lineWidth = 2.6*s;
+        g.beginPath(); g.arc(0,0,31*s, Math.PI*1.12, Math.PI*1.42); g.stroke();
+        g.restore(); // cabeça
+        g.restore(); // facing
+
+      }
+
+      /* ---------------- ASCII: a materia do video ---------------- */
+      var RAMP = "·:+#@";
+      function sampleAscii(src, dx, dy, dw, dh, cols){
+        var cellW = dw / cols;
+        var rows = Math.max(8, Math.round(dh / (cellW * 1.35)));
+        var cellH = dh / rows;
+        var data;
+        try{ data = src.getContext("2d").getImageData(0, 0, src.width, src.height).data; }
+        catch(e){ return; }
+        ctx.font = "700 " + Math.max(7, Math.round(cellW * 1.3)) + "px 'JetBrains Mono',monospace";
+        ctx.textAlign = "center"; ctx.textBaseline = "middle";
+        for(var r = 0; r < rows; r++){
+          var sy = Math.min(src.height - 1, ((r + .5) / rows * src.height) | 0);
+          for(var c = 0; c < cols; c++){
+            var sx = Math.min(src.width - 1, ((c + .5) / cols * src.width) | 0);
+            var i = (sy * src.width + sx) * 4;
+            var R = data[i], G = data[i + 1], B = data[i + 2];
+            var lum = (.2126 * R + .7152 * G + .0722 * B) / 255;
+            if(lum < .17) continue;              // fundo vazio: respiro, nao ruido
+            var gi = clamp(Math.round((lum - .14) * 1.35 * (RAMP.length - 1)), 0, RAMP.length - 1);
+            var alpha = clamp(.35 + lum * .95, 0, 1);
+            ctx.fillStyle = "rgba(" + Math.min(255, Math.round(R * 1.3 + 26)) + "," +
+              Math.min(255, Math.round(G * 1.3 + 26)) + "," +
+              Math.min(255, Math.round(B * 1.3 + 26)) + "," + alpha.toFixed(3) + ")";
+            ctx.fillText(RAMP[gi], dx + (c + .5) * cellW, dy + (r + .5) * cellH);
+          }
+        }
+        ctx.textBaseline = "alphabetic";
+      }
+      function drawAsciiFrame(t){
+        ctx.setTransform(DPR, 0, 0, DPR, 0, 0);
+        ctx.fillStyle = "#04061a"; ctx.fillRect(0, 0, W, H);
+        // mundo: silhueta suave por baixo + caracteres so onde ha luz
+        var cols = clamp(Math.round(W / 11.5), 52, 96);
+        var rows = Math.max(22, Math.round(H / ((W / cols) * 1.35)));
+        var mw = cols * 3, mh = rows * 3;
+        if(meio.width !== mw || meio.height !== mh){ meio.width = mw; meio.height = mh; }
+        g = mctx;
+        g.setTransform(mw / W, 0, 0, mh / H, 0, 0);
+        drawWorld(t);
+        g = ctx;
+        ctx.globalAlpha = .5;
+        ctx.drawImage(meio, 0, 0, W, H);
+        ctx.globalAlpha = 1;
+        sampleAscii(meio, 0, 0, W, H, cols);
+        // halo escuro atras do TxAI: separa ele do fundo
+        var s = scale();
+        var halo = ctx.createRadialGradient(tx.x, tx.groundY - 105*s, 10, tx.x, tx.groundY - 105*s, 150*s);
+        halo.addColorStop(0, "rgba(3,5,22,.78)");
+        halo.addColorStop(.65, "rgba(3,5,22,.45)");
+        halo.addColorStop(1, "rgba(3,5,22,0)");
+        ctx.fillStyle = halo;
+        ctx.beginPath();
+        ctx.ellipse(tx.x, tx.groundY - 105*s, 128*s, 158*s, 0, 0, 6.29);
+        ctx.fill();
+        // TxAI nitido, ponto focal da cena
+        g = ctx;
+        drawTxAI(t);
+      }
+
+      /* ---------------- loop ---------------- */
+      var last = performance.now(), lastRender = 0, stepTick = false;
+      function frame(now){
+        if(now - lastRender < 41){ requestAnimationFrame(frame); return; }
+        lastRender = now;
+        var dt = Math.min(.06, (now - last) / 1000); last = now;
+        var t = now / 1000;
+
+        // view lerp
+        var k = 1 - Math.pow(.0018, dt);
+        view.zoom = lerp(view.zoom, viewTarget.zoom, k);
+        view.fx = lerp(view.fx, viewTarget.fx, k);
+        view.fy = lerp(view.fy, viewTarget.fy, k);
+        seedAlpha = lerp(seedAlpha, seedTarget, k);
+
+        // piscar
+        tx.blinkT -= dt;
+        if(tx.blinkT <= 0){ tx.blink = .13; tx.blinkT = 1.8 + Math.random()*2.6; }
+        if(tx.blink > 0) tx.blink -= dt;
+        if(tx.exprT > 0){ tx.exprT -= dt; if(tx.exprT <= 0) tx.expr = "normal"; }
+        tx.reach = lerp(tx.reach, tx.reachTarget, 1 - Math.pow(.0001, dt));
+
+        // modos
+        tx.modeT += dt;
+        if(tx.mode === "walk" && tx.targetX !== null){
+          var dx = tx.targetX - tx.x;
+          tx.facing = dx >= 0 ? 1 : -1;
+          var speed = clamp(Math.abs(dx) * 2.6, 95, 265);
+          var move = Math.sign(dx) * speed * dt;
+          if(Math.abs(move) >= Math.abs(dx)){
+            tx.x = tx.targetX; tx.targetX = null; tx.mode = "idle"; tx.idleT = 4 + Math.random()*3;
+            if(tx.pending){ var p = tx.pending; tx.pending = null; p(); }
+          } else {
+            tx.x += move;
+            var prev = Math.sin(tx.walkPhase);
+            tx.walkPhase += dt * (speed / 26);
+            if(Math.sign(Math.sin(tx.walkPhase)) !== Math.sign(prev)){
+              stepTick = !stepTick; tecla(stepTick ? 520 : 430, .03, .012);
+            }
+          }
+        } else if(tx.mode === "touch"){
+          if(tx.modeT > .85){ tx.mode = "idle"; tx.reachTarget = 0; tx.idleT = 5 + Math.random()*3; }
+        } else if(tx.mode === "wave"){
+          if(tx.modeT > 1.9){ tx.mode = "idle"; tx.idleT = 4; }
+        } else if(tx.mode === "think"){
+          if(tx.modeT > 2.6){ tx.mode = "idle"; tx.idleT = 4; }
+        } else if(tx.mode === "celebrate"){
+          tx.jump = Math.abs(Math.sin(tx.modeT * 7.5)) * 34;
+          if(Math.random() < dt*7) burst(tx.x + (Math.random()-.5)*90, tx.groundY - 170*scale(), 3);
+          if(tx.modeT > 2.4){ tx.mode = "idle"; tx.jump = 0; tx.idleT = 4.5; }
+        } else if(tx.mode === "idle"){
+          tx.jump = lerp(tx.jump, 0, .2);
+          if(!paused && !reduced){
+            tx.idleT -= dt;
+            var quiet = now - tx.lastInteract > 9000;
+            if(tx.idleT <= 0){
+              if(quiet && Math.random() < .42){
+                // passeio autônomo: vai tocar num nó e muda a cena
+                var names = ["matriz","rio","cristo","semente","digitap"];
+                var name = names[(Math.random()*names.length)|0];
+                walkTouchNode(name);
+              } else {
+                walkTo(80 + Math.random() * (W - 160));
+              }
+              tx.idleT = 6 + Math.random()*4;
+            }
+          }
+        }
+
+        // partículas + ripples
+        parts = parts.filter(function(p){ return p.life < p.ttl; });
+        ripples = ripples.filter(function(r){ return r.life < .8; });
+
+        drawAsciiFrame(t);
+        updateTimecode(now);
+        for(var i=0;i<ripples.length;i++){
+          var r = ripples[i]; r.life += dt; r.r += dt*150;
+          ctx.strokeStyle = "rgba(103,232,249," + Math.max(0, .85 - r.life) + ")";
+          ctx.lineWidth = 2;
+          ctx.beginPath(); ctx.arc(r.x, r.y, r.r, 0, 6.29); ctx.stroke();
+          ctx.strokeStyle = "rgba(232,121,249," + Math.max(0, .6 - r.life*.8) + ")";
+          ctx.beginPath(); ctx.arc(r.x, r.y, r.r*.62, 0, 6.29); ctx.stroke();
+        }
+        ctx.textAlign = "center";
+        for(var j=0;j<parts.length;j++){
+          var p = parts[j]; p.life += dt;
+          p.x += p.vx*dt; p.y += p.vy*dt; p.vy += 190*dt;
+          ctx.globalAlpha = Math.max(0, 1 - p.life/p.ttl);
+          ctx.fillStyle = p.c;
+          ctx.font = "700 " + p.s + "px 'JetBrains Mono',monospace";
+          ctx.fillText(p.g, p.x, p.y);
+        }
+        ctx.globalAlpha = 1;
+        requestAnimationFrame(frame);
+      }
+
+      /* ---------------- código completo: copiar / baixar ---------------- */
+      function codigoCompleto(){
+        var clone = document.documentElement.cloneNode(true);
+        var logClone = clone.querySelector("#log");
+        if(logClone) logClone.innerHTML = "";
+        var bubbleClone = clone.querySelector("#bubble");
+        if(bubbleClone){ bubbleClone.classList.add("hide"); bubbleClone.removeAttribute("style"); }
+        var labelClone = clone.querySelector("#sceneLabel");
+        if(labelClone) sceneLabel.textContent = "cena · território";
+        var capClone = clone.querySelector("#captionText");
+        if(capClone) capClone.textContent = "Oi! Sou o TxAI. Toca num lugar que eu vou até lá.";
+        var tcClone = clone.querySelector("#timecode");
+        if(tcClone) tcClone.textContent = "00:00:00:00";
+        var fillClone = clone.querySelector("#timelineFill");
+        if(fillClone) fillClone.removeAttribute("style");
+        var filmClone = clone.querySelector("#filmBtn");
+        if(filmClone) filmClone.textContent = "▶ transmissão 001";
+        var statusClone = clone.querySelector("#codeStatus");
+        if(statusClone) statusClone.textContent = "";
+        var ativos = clone.querySelectorAll(".node.active");
+        for(var i=0;i<ativos.length;i++) ativos[i].classList.remove("active");
+        var botoes = clone.querySelectorAll("#soundBtn,#pauseBtn");
+        for(var j=0;j<botoes.length;j++) botoes[j].setAttribute("aria-pressed", "false");
+        return "<!doctype html>\n" + clone.outerHTML + "\n";
+      }
+      var codeStatus = document.getElementById("codeStatus");
+      function avisarCodigo(msg){
+        if(codeStatus) codeStatus.textContent = msg;
+        sayBubble(msg, 4.4);
+      }
+      function copiarTexto(texto, okMsg){
+        function fallback(){
+          var ta = document.createElement("textarea");
+          ta.value = texto; ta.style.position = "fixed"; ta.style.opacity = "0";
+          document.body.appendChild(ta); ta.select();
+          var ok = false;
+          try{ ok = document.execCommand("copy"); }catch(e){}
+          document.body.removeChild(ta);
+          avisarCodigo(ok ? okMsg : "Não consegui copiar daqui — usa o botão de baixar, que entrega o arquivo inteiro.");
+        }
+        if(navigator.clipboard && navigator.clipboard.writeText){
+          navigator.clipboard.writeText(texto).then(function(){ avisarCodigo(okMsg); }, fallback);
+        } else fallback();
+      }
+      var downloadBtn = document.getElementById("downloadCode");
+      if(downloadBtn) downloadBtn.addEventListener("click", function(){
+        var blob = new Blob([codigoCompleto()], { type: "text/html;charset=utf-8" });
+        var url = URL.createObjectURL(blob);
+        var a = document.createElement("a");
+        a.href = url; a.download = "txai-terminal.html";
+        document.body.appendChild(a); a.click(); document.body.removeChild(a);
+        setTimeout(function(){ URL.revokeObjectURL(url); }, 4000);
+        avisarCodigo("Baixado: txai-terminal.html — a página completa, num arquivo só. Do território para o mundo.");
+        perform("celebrate");
+      });
+      var copyBtn = document.getElementById("copyCode");
+      if(copyBtn) copyBtn.addEventListener("click", function(){
+        copiarTexto(codigoCompleto(), "Código completo copiado — cola num arquivo .html e eu moro lá também.");
+      });
+      var embedBtn = document.getElementById("copyEmbed");
+      if(embedBtn) embedBtn.addEventListener("click", function(){
+        copiarTexto('<iframe src="txai-terminal.html"\n        title="TxAI — terminal interativo do DigItap"\n        style="width:100%;height:100dvh;border:0"\n        loading="lazy"></iframe>',
+          "Embed copiado — cola na página do site onde o TxAI vai morar.");
+      });
+
+      /* ---------------- boot ---------------- */
+      resize();
+      tx.x = W * .38;
+      window.addEventListener("resize", resize);
+      setScene("territorio");
+      requestAnimationFrame(frame);
+
+      var boot = [
+        ["sys", "inicializando TxAI… ok"],
+        ["sys", "território carregado: Itaperuna · Rio Muriaé"],
+        ["sys", "transmissão 001 pronta: ▶ no terminal — ou toca num nó e eu vou até lá"]
+      ];
+      boot.forEach(function(l, i){
+        setTimeout(function(){ addLine(l[0], null, l[1]); }, 260 * (i+1));
+      });
+      setTimeout(function(){
+        tx.mode = "wave"; tx.modeT = 0; setExpr("happy", 3);
+        visitor.greeted = true;
+        flow.awaiting = "nome";
+        sayBubble("Oi! Sou o TxAI. Toca num lugar que eu vou até lá — ou aperta ▶ e eu passo a Transmissão 001.", 7);
+        typeLine("Oi! Sou o TxAI — fala-se “Chai”. Conto nossa história, tiro dúvidas e te levo até a sua porta. Como posso te chamar? (Ou toca numa sugestão e começamos sem nome.)");
+        setSuggestions("me diz seu nome — ou começa por aqui:",
+          [{ label:"Conta a história de vocês", ask:"Conta a história de vocês" },
+           { label:"Quero participar", ask:"Quero participar", door:true },
+           { label:"Só quero conhecer primeiro", ask:"Só quero conhecer primeiro" },
+           { label:"▶ Transmissão 001", ask:"Passa a transmissão 001" }]);
+      }, 1150);
+    })();
+    </script>
+  </body>
+</html>
