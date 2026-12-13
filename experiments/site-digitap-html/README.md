@@ -12,7 +12,7 @@ parceria. Hipótese não vira fato.
 ## O que tem aqui
 
 - `index.html` — **todo o código**: HTML, CSS e JavaScript embutidos num
-  arquivo só (~112 KB). Sem build, sem servidor, sem framework.
+  arquivo só (~120 KB). Sem build, sem servidor, sem framework.
 - `manifest.json` — origem, estado, hash SHA-256 do `index.html`, dependências
   e limites declarados.
 - `../../tests/test_site_html.py` — testes estruturais sem dependências.
@@ -33,7 +33,17 @@ Comunicação de produto enxuta — menos é mais:
    guiada com o TxAI andando até cada cena, dúvidas (custo, estágio, dados,
    distância), portas com pergunta de aprofundamento, sugestões contextuais e
    memória só da visita (“o que você guardou de mim?” / “esquece”).
-6. **FAQ fechado** e rodapé com baixar o código, copiar o código e copiar o
+6. **Índice territorial, não labirinto:** os marcos na paisagem são âncoras
+   que acompanham a projeção da câmera (fora do enquadramento, saem de cena);
+   um índice persistente abaixo da tela leva direto a qualquer lugar, em
+   qualquer zoom, com ou sem TxAI — destino imediato, ele acompanha, não é
+   porteiro. O passeio autônomo nunca muda a cena nem rouba o foco de quem
+   lê; visita guiada é opt-in (filme, toque, conversa). Cada lugar mostra
+   seus estados epistêmicos coexistindo — `[documentado]`, `[parcial]`,
+   `[lacuna]`, `[simbolico]` — ex.: Rio Muriaé documentado (fonte municipal
+   S16 no registro do DigItap) e, ao mesmo tempo, lacuna de enchentes,
+   biodiversidade e clima ainda não reunidos neste recorte.
+7. **FAQ fechado** e rodapé com baixar o código, copiar o código e copiar o
    embed de iframe.
 
 ## Como reproduzir
@@ -67,7 +77,10 @@ python3 -m unittest tests.test_site_html -v
 
 Os testes verificam: arquivo único autocontido, ausência de segredos/coleta
 (sem `fetch`, sem `localStorage`), estrutura de produto, demo e conversa
-presentes, ausência de promessas não estabelecidas e hash do manifesto.
+presentes, ausência de promessas não estabelecidas, hash do manifesto,
+marcos acompanhando a projeção (verificação numérica Rio/Cristo extraída do
+próprio HTML), índice persistente com destino direto, passeio autônomo sem
+roubar foco e estados epistêmicos coexistindo.
 
 ## Limites honestos
 

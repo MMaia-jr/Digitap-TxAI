@@ -62,6 +62,74 @@ class TestSiteHtml(unittest.TestCase):
         self.assertEqual(dados["arquivos"]["index.html"]["bytes"],
                          HTML.stat().st_size)
 
+    # --- índice territorial, não labirinto (resposta ao ChatGPT, PR #4) ---
+
+    def _extrair(self, padrao):
+        m = re.search(padrao, self.html, re.S)
+        self.assertIsNotNone(m, padrao)
+        return m.group(1)
+
+    def test_marcos_acompanham_projecao_sem_posicao_fixa(self):
+        # nenhum botão de marco com left/top fixo em CSS
+        self.assertNotRegex(self.html, r'\.node\[data-scene="\w+"\]\{left:')
+        # projeção é a mesma transformação da câmera de drawWorld
+        self.assertIn("function projectAnchor(u, v, vw)", self.html)
+        self.assertIn(".5 + vw.zoom * (u - vw.fx)", self.html)
+        self.assertIn("positionNodes();", self.html)
+        # âncora fora do quadro sai de cena, sem botão fantasma
+        self.assertIn('classList.toggle("fora", fora)', self.html)
+
+    def test_projecao_numerica_rio_e_cristo(self):
+        # âncoras e cenas extraídas do próprio HTML; fórmula do ChatGPT
+        pares = re.findall(r'(\w+):\{ u:([\d.]+), v:([\d.]+) \}',
+                           self._extrair(r"var LANDMARKS = \{(.*?)\};"))
+        lm = {n: (float(u), float(v)) for n, u, v in pares}
+        cenas = {n: (float(z), float(fx), float(fy)) for n, z, fx, fy in
+                 re.findall(r'(\w+):\s*\{ label:"[^"]*", zoom:([\d.]+),\s*fx:([\d.]+), fy:([\d.]+) \}',
+                            self._extrair(r"var SCENES = \{(.*?)\n      \};"))}
+        def proj(u, v, cena):
+            zoom, fx, fy = cenas[cena]
+            return (.5 + zoom * (u - fx), .5 + zoom * (v - fy))
+        # ponto focal de qualquer cena projeta no centro da tela
+        for cena, (zoom, fx, fy) in cenas.items():
+            x, y = proj(fx, fy, cena)
+            self.assertAlmostEqual(x, .5); self.assertAlmostEqual(y, .5)
+        # no zoom do Rio, a âncora do Rio acompanha a paisagem (não fica
+        # nos 16%/66% do panorama) e a do Cristo sai do enquadramento
+        rx, ry = proj(*lm["rio"], "rio")
+        self.assertNotAlmostEqual(rx, lm["rio"][0])
+        self.assertTrue(.02 < rx < .98 and .02 < ry < .98)
+        cx, cy = proj(*lm["cristo"], "rio")
+        self.assertTrue(cx > .98 or cy < .02)
+
+    def test_indice_persistente_destino_direto(self):
+        for nome in ("territorio", "digitap", "matriz", "cristo",
+                     "semente", "rio"):
+            self.assertIn(f'data-index-scene="{nome}"', self.html)
+        self.assertIn('aria-label="Índice do território"', self.html)
+        # destino imediato, sem depender do TxAI terminar de andar
+        bloco = self._extrair(r"function selectScene\(name, via\)\{(.*?)\n      \}")
+        self.assertIn("setScene(name);", bloco)
+        self.assertIn("userSelection = name;", bloco)
+
+    def test_passeio_autonomo_nao_rouba_foco(self):
+        bloco = self._extrair(r"passeio autônomo NUNCA muda a cena(.*?)tx\.idleT = 6")
+        self.assertNotIn("walkTouchNode", bloco)
+        self.assertNotIn("setScene", bloco)
+        self.assertIn("walkTo(", bloco)
+
+    def test_estados_epistemicos_coexistem(self):
+        for selo in ("documentado", "parcial", "lacuna", "simbolico"):
+            self.assertIn(selo, self.html)
+        # Rio: documentado E lacuna ao mesmo tempo; sem inventar séries
+        rio = re.search(r'\brio:\{ selos:\[(.*?)\],', self.html, re.S).group(1) if False else re.search(r'\brio:\{ selos:\[(.*?)\],\s*nota:', self._extrair(r"var EPISTEMIC = \{(.*?)\n      \};"), re.S).group(1)
+        self.assertIn("documentado", rio)
+        nota = re.search(r'\brio:\{ selos:.*?nota:"([^"]*)"', self.html, re.S).group(1)
+        self.assertIn("S16", nota)
+        self.assertIn("ainda não foram reunidos", nota)
+        # semente é símbolo, não dado
+        self.assertIn("não é registro factual", self.html)
+
 
 if __name__ == "__main__":
     unittest.main()

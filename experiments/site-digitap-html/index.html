@@ -94,11 +94,21 @@
       .node::before{content:"◈ ";color:var(--magenta);font-size:11px}
       .node:hover{border-color:var(--cyan);color:#fff}
       .node.active{border-color:var(--magenta2);color:#fff;background:rgba(80,16,84,.72);box-shadow:0 0 20px rgba(232,121,249,.5)}
-      .node[data-scene="digitap"]{left:50%;top:13%}
-      .node[data-scene="matriz"]{left:24%;top:38%}
-      .node[data-scene="cristo"]{left:79%;top:26%}
-      .node[data-scene="semente"]{left:64%;top:44%}
-      .node[data-scene="rio"]{left:16%;top:66%}
+      /* âncoras espaciais: posição vem da projeção da câmera (JS), nunca fixa */
+      .node.fora{opacity:0;pointer-events:none}
+      .territory-index{display:flex;gap:7px;flex-wrap:wrap;align-items:center;padding:10px 14px;
+        border-top:1px solid var(--line);background:rgba(4,6,26,.92)}
+      .territory-index .idx-label{font-size:11px;letter-spacing:.08em;text-transform:uppercase;color:var(--dim)}
+      .idx-btn{background:transparent;border:1px solid var(--line);color:var(--dim);border-radius:999px;
+        padding:6px 12px;font-size:12.5px;min-height:34px;font-family:inherit}
+      .idx-btn:hover{color:#fff;border-color:var(--cyan)}
+      .idx-btn[aria-pressed="true"]{color:#04121c;background:var(--cyan);border-color:var(--cyan);font-weight:700}
+      .epistemic{display:flex;gap:8px;flex-wrap:wrap;align-items:baseline;padding:9px 14px;
+        border-top:1px solid var(--line2);background:#02030f;font-size:12.5px;color:var(--dim)}
+      .epistemic .selo{font-family:"JetBrains Mono",monospace;font-size:11px;padding:2px 8px;
+        border-radius:999px;border:1px solid rgba(103,232,249,.4);color:var(--cyan2);white-space:nowrap}
+      .epistemic .selo.lacuna{border-color:rgba(251,191,36,.55);color:#fcd34d}
+      .epistemic .selo.simbolico{border-color:rgba(232,121,249,.5);color:var(--magenta2)}
       .stage.talking .node{opacity:.75}
       .scene-label{position:absolute;right:12px;top:12px;z-index:5;font-size:12px;color:var(--magenta);
         background:rgba(5,8,28,.78);padding:6px 11px;border-radius:999px;border:1px solid rgba(232,121,249,.25);
@@ -229,9 +239,6 @@
         .steps{grid-template-columns:minmax(0,1fr);gap:26px}
         .stage{height:54dvh;min-height:420px}
         .node{font-size:12px;padding:6px 11px}
-        .node[data-scene="matriz"]{left:23%;top:36%}
-        .node[data-scene="cristo"]{left:77%;top:24%}
-        .node[data-scene="rio"]{left:24%;top:68%}
         .stage-hint{display:none}
         #captionText{font-size:14.5px}
         .log{height:260px}
@@ -310,6 +317,18 @@
                 <span class="cap-caret" aria-hidden="true">▋</span>
               </div>
               <div class="timeline" aria-hidden="true"><i id="timelineFill"></i></div>
+
+              <!-- índice persistente: caminho direto, com ou sem TxAI, em qualquer zoom -->
+              <nav class="territory-index" aria-label="Índice do território">
+                <span class="idx-label">índice</span>
+                <button class="idx-btn" data-index-scene="territorio" aria-pressed="true">panorama</button>
+                <button class="idx-btn" data-index-scene="digitap" aria-pressed="false">DigItap</button>
+                <button class="idx-btn" data-index-scene="matriz" aria-pressed="false">Matriz</button>
+                <button class="idx-btn" data-index-scene="cristo" aria-pressed="false">Cristo</button>
+                <button class="idx-btn" data-index-scene="semente" aria-pressed="false">semente</button>
+                <button class="idx-btn" data-index-scene="rio" aria-pressed="false">Rio Muriaé</button>
+              </nav>
+              <div class="epistemic" id="epistemic" aria-live="polite"></div>
 
               <div class="stage-actions" aria-label="Ações do TxAI">
                 <button class="act-play" data-act="film" id="filmBtn">▶ transmissão 001</button>
@@ -524,7 +543,37 @@
         semente:   { label:"a semente e as raízes", zoom:1.35, fx:.50, fy:.56 },
         rio:       { label:"Rio Muriaé e a ponte", zoom:1.5, fx:.40, fy:.72 }
       };
+      /* Âncoras canônicas na paisagem (coordenadas normalizadas do panorama).
+         O botão é marcador ancorado: sua posição de tela é a projeção da
+         câmera, a mesma transformação de drawWorld. Quem já sabe o que
+         procura usa o índice persistente; quem descobre toca na paisagem. */
+      var LANDMARKS = {
+        digitap:{ u:.50, v:.13 }, matriz:{ u:.24, v:.38 },
+        cristo:{ u:.79, v:.26 },  semente:{ u:.64, v:.44 },
+        rio:{ u:.16, v:.66 }
+      };
+      function projectAnchor(u, v, vw){
+        return { x:.5 + vw.zoom * (u - vw.fx), y:.5 + vw.zoom * (v - vw.fy) };
+      }
+      /* Estados epistêmicos coexistem por lugar: documentado não apaga a
+         lacuna, simbólico não finge ser dado. Fonte e verificação são
+         dimensões distintas do selo. */
+      var EPISTEMIC = {
+        territorio:{ selos:[["parcial",""]],
+          nota:"registros territoriais existem no DigItap, com cobertura incompleta — o que falta aparece como lacuna, não como ausência no mundo." },
+        digitap:{ selos:[["simbolico","simbolico"],["em construção",""]],
+          nota:"o arco é símbolo da rede; o produto está em construção, beta experimental por convite." },
+        matriz:{ selos:[["documentado",""]],
+          nota:"registro territorial do DigItap (igreja) com fonte catalogada; a história completa do lugar não está reunida aqui." },
+        cristo:{ selos:[["documentado",""]],
+          nota:"registro territorial do DigItap com fonte catalogada; visão macro do território, não o território inteiro." },
+        semente:{ selos:[["simbolico","simbolico"]],
+          nota:"identidade e expressão artística do TxAI — não é registro factual nem dado territorial." },
+        rio:{ selos:[["documentado",""],["lacuna","lacuna"]],
+          nota:"documentado neste recorte: o Rio Muriaé atravessa a área urbana (fonte municipal S16 no registro do DigItap). Enchentes, biodiversidade e clima ainda não foram reunidos aqui — lacuna a investigar, não dado disponível." }
+      };
       var sceneName = "territorio";
+      var userSelection = null;   // seleção explícita da pessoa; passeio não rouba
       var view = { zoom:1, fx:.5, fy:.52 };       // current (lerped)
       var viewTarget = { zoom:1, fx:.5, fy:.52 };
       var seedAlpha = 0, seedTarget = 0;
@@ -539,6 +588,56 @@
         var nodes = stage.querySelectorAll(".node");
         for(var i=0;i<nodes.length;i++)
           nodes[i].classList.toggle("active", nodes[i].getAttribute("data-scene") === name);
+        var idx = document.querySelectorAll("[data-index-scene]");
+        for(var j=0;j<idx.length;j++)
+          idx[j].setAttribute("aria-pressed",
+            String(idx[j].getAttribute("data-index-scene") === name));
+        renderEpistemic(name);
+        positionNodes();
+      }
+      function renderEpistemic(name){
+        var el = document.getElementById("epistemic");
+        var e = EPISTEMIC[name];
+        if(!el || !e) return;
+        el.innerHTML = "";
+        e.selos.forEach(function(s){
+          var chip = document.createElement("span");
+          chip.className = "selo" + (s[1] ? " " + s[1] : "");
+          chip.textContent = "[" + s[0] + "]";
+          el.appendChild(chip);
+        });
+        var nota = document.createElement("span");
+        nota.textContent = e.nota;
+        el.appendChild(nota);
+      }
+      /* Marcos acompanham a projeção: fora do enquadramento, a âncora sai
+         de cena (sem virar botão fantasma sobre outra arte) e o índice
+         persistente continua sendo o caminho até ela. */
+      function positionNodes(){
+        var nodes = stage.querySelectorAll(".node");
+        for(var i=0;i<nodes.length;i++){
+          var a = LANDMARKS[nodes[i].getAttribute("data-scene")];
+          if(!a) continue;
+          var pr = projectAnchor(a.u, a.v, view);
+          nodes[i].style.left = (pr.x * 100) + "%";
+          nodes[i].style.top = (pr.y * 100) + "%";
+          var fora = pr.x < .02 || pr.x > .98 || pr.y < .02 || pr.y > .98;
+          nodes[i].classList.toggle("fora", fora);
+          nodes[i].tabIndex = fora ? -1 : 0;
+          if(fora) nodes[i].setAttribute("aria-hidden", "true");
+          else nodes[i].removeAttribute("aria-hidden");
+        }
+      }
+      /* Seleção explícita: destino imediato, sem depender do TxAI terminar
+         de andar. Ele acompanha, não porteiro. */
+      function selectScene(name, via){
+        userSelection = name;
+        tx.lastInteract = performance.now();
+        setScene(name);
+        if(via === "indice" && LANDMARKS[name]){
+          var pr = projectAnchor(LANDMARKS[name].u, LANDMARKS[name].v, viewTarget);
+          walkTo(clamp(pr.x * W, 56, W - 56));
+        }
       }
 
       /* ---------------- TxAI state ---------------- */
@@ -575,9 +674,13 @@
         setTimeout(function(){ tecla(1300, .05, .035); }, 130);
       }
       function walkTouchNode(name, onDone){
-        var node = stage.querySelector('.node[data-scene="' + name + '"]');
-        var nx = node ? node.offsetLeft : W/2;
-        var ny = node ? node.offsetTop : H * .3;
+        userSelection = name;
+        var a = LANDMARKS[name];
+        var pr = a ? projectAnchor(a.u, a.v, view) : { x:.5, y:.3 };
+        // âncora fora do quadro: a mão pousa na borda, em direção ao marco;
+        // o caminho direto continua sendo o índice persistente
+        var nx = clamp(pr.x, .04, .96) * W;
+        var ny = clamp(pr.y, .06, .94) * H;
         var dir = nx >= tx.x ? 1 : -1;
         walkTo(clamp(nx - dir * 64, 56, W - 56), function(){
           tx.facing = dir;
@@ -1060,7 +1163,7 @@
           viewTarget.zoom = clamp(viewTarget.zoom * 1.35, 1, 2.6);
           doTouch(); sayBubble("Zoom no detalhe.", 3);
         } else if(act === "back"){
-          setScene("territorio"); sayBubble("Panorama de volta.", 3);
+          selectScene("territorio", "indice"); sayBubble("Panorama de volta.", 3);
         } else if(act === "wave"){
           tx.mode = "wave"; tx.modeT = 0; setExpr("happy", 2.4);
         } else if(act === "celebrate"){
@@ -1198,6 +1301,16 @@
           });
         });
       }
+      var idxBtns = document.querySelectorAll("[data-index-scene]");
+      for(var q=0;q<idxBtns.length;q++)
+        idxBtns[q].addEventListener("click", function(){
+          var name = this.getAttribute("data-index-scene");
+          if(film.playing) stopFilm(false);
+          tecla(1500,.05,.04);
+          selectScene(name, "indice");
+          sayBubble(name === "territorio" ? "Panorama de volta — índice sempre à mão."
+            : SCENES[name].label + ". Chegou direto pelo índice; eu acompanho.", 4.4);
+        });
       var actBtns = document.querySelectorAll("[data-act]");
       for(var a=0;a<actBtns.length;a++)
         actBtns[a].addEventListener("click", function(){
@@ -1755,6 +1868,7 @@
         view.fx = lerp(view.fx, viewTarget.fx, k);
         view.fy = lerp(view.fy, viewTarget.fy, k);
         seedAlpha = lerp(seedAlpha, seedTarget, k);
+        positionNodes();
 
         // piscar
         tx.blinkT -= dt;
@@ -1797,14 +1911,10 @@
             tx.idleT -= dt;
             var quiet = now - tx.lastInteract > 9000;
             if(tx.idleT <= 0){
-              if(quiet && Math.random() < .42){
-                // passeio autônomo: vai tocar num nó e muda a cena
-                var names = ["matriz","rio","cristo","semente","digitap"];
-                var name = names[(Math.random()*names.length)|0];
-                walkTouchNode(name);
-              } else {
-                walkTo(80 + Math.random() * (W - 160));
-              }
+              // passeio autônomo NUNCA muda a cena nem rouba o foco de quem
+              // lê: só anda pela frente da tela. Mudar de lugar é seleção
+              // explícita da pessoa ou visita guiada opt-in (filme/chat).
+              walkTo(80 + Math.random() * (W - 160));
               tx.idleT = 6 + Math.random()*4;
             }
           }
@@ -1858,6 +1968,19 @@
         if(statusClone) statusClone.textContent = "";
         var ativos = clone.querySelectorAll(".node.active");
         for(var i=0;i<ativos.length;i++) ativos[i].classList.remove("active");
+        var nosClone = clone.querySelectorAll(".node");
+        for(var n2=0;n2<nosClone.length;n2++){
+          nosClone[n2].removeAttribute("style");
+          nosClone[n2].classList.remove("fora");
+          nosClone[n2].removeAttribute("aria-hidden");
+          nosClone[n2].removeAttribute("tabindex");
+        }
+        var idxClone = clone.querySelectorAll("[data-index-scene]");
+        for(var q2=0;q2<idxClone.length;q2++)
+          idxClone[q2].setAttribute("aria-pressed",
+            String(idxClone[q2].getAttribute("data-index-scene") === "territorio"));
+        var epiClone = clone.querySelector("#epistemic");
+        if(epiClone) epiClone.innerHTML = "";
         var botoes = clone.querySelectorAll("#soundBtn,#pauseBtn");
         for(var j=0;j<botoes.length;j++) botoes[j].setAttribute("aria-pressed", "false");
         return "<!doctype html>\n" + clone.outerHTML + "\n";
