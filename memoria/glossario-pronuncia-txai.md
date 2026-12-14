@@ -21,6 +21,6 @@ Regra: não inventar transcrição fonética nem confiar cegamente no sintetizad
 ## Interpretação vocal
 Descoberta: curiosa e contemplativa. Ancestral: respeitosa, admiração natural. Colonização/escravização: séria, pausada, sem dramatização. Café 1920: surpresa genuína. Contradições: reflexiva. DigItap: energia e esperança. Encerramento: próximo, convidativo, pergunta no ar. Sotaque interior fluminense + Zona da Mata, sem caricatura. Nunca acelerar para caber; refinar texto e montagem à interpretação. Ensaios curtos de voz antes do render completo.
 
-## TxAI — pronúncia decidida por Marcos (2026-12-12)
-- Falado: "Chai" (como Txai indígena, fonema aprovado em teste-pronuncia-txai.mp3); variante "Téx-Ai" para marcar a escrita.
-- Etimologia dupla: Txai (parentesco/aliança, tradição Huni Kuin, sem reivindicar identidade) + Tx de transaction e AI de Artificial Intelligence. Escrito TxAI, falado Chai.
+## TxAI — pronúncia corrigida por Marcos (2026-12-14)
+- Falado: "Tchai", não "Chai". Esta correção supera a orientação anterior de 2026-12-12 para toda locução e documentação vigente; variante "Téx-Ai" apenas para marcar a escrita quando necessário.
+- Etimologia dupla: Txai (parentesco/aliança, tradição Huni Kuin, sem reivindicar identidade) + Tx de transaction e AI de Artificial Intelligence. Escrito TxAI, falado Tchai.
