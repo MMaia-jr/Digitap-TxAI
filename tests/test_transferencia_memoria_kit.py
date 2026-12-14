@@ -1,4 +1,4 @@
-import json, os, unittest
+import json, os, re, unittest
 ROOT = os.path.join(os.path.dirname(__file__), "..")
 class TestTransferencia(unittest.TestCase):
     @classmethod
@@ -13,6 +13,11 @@ class TestTransferencia(unittest.TestCase):
     def test_sem_caminho_absoluto_local(self):
         for i in self.m["items"]:
             self.assertNotIn("/home/hatch", open(os.path.join(ROOT, i["path"]), errors="ignore").read())
+    def test_sem_identificador_drive(self):
+        for i in self.m["items"]:
+            txt = open(os.path.join(ROOT, i["path"]), errors="ignore").read()
+            self.assertIsNone(re.search(r"Drive[^\n]{0,40}\bid [A-Za-z0-9_-]{20,}", txt), i["path"])
+            self.assertNotIn("drive.google.com/file/d/", txt, i["path"])
     def test_sem_estrategia_financeira(self):
         for i in self.m["items"]:
             self.assertNotIn("sistema-viral", i["path"])

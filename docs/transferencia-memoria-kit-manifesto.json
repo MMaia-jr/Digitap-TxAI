@@ -1,7 +1,7 @@
 {
  "schema": "txai-transferencia-memoria-kit/v1",
  "generated": "2026-12-13",
- "note": "Memoria e kit de producao textuais transferidos a pedido de Marcos. Fora do repo publico por decisao: estrategia/financiamento/collabs/planos pessoais, segredos, binarios (Drive). Caminhos absolutos locais sanitizados nas copias de codigo.",
+ "note": "Memoria e kit de producao textuais transferidos a pedido de Marcos. Fora do repo publico por decisao: estrategia/financiamento/collabs/planos pessoais, segredos, binarios (Drive). Caminhos absolutos locais sanitizados nas copias de codigo. Fechamento 2026-12-13: identificador de arquivo do Drive removido da copia publica; contribuicoes do ChatGPT dos comentarios da PR #7 incorporadas em docs/formacao/rodada-pesquisa-originaria-2026-12-13.md.",
  "sanitized": [
   "producao/transmissao001/codigo/build_ajuste_cta.py",
   "producao/transmissao001/codigo/build_cine_final.py",
@@ -320,8 +320,8 @@
   },
   {
    "path": "producao/transmissao001/README.md",
-   "bytes": 4302,
-   "sha256": "e9967f89387928a4e3676322cc95744b3e34a031f69c898890873e1f521aa69a",
+   "bytes": 4306,
+   "sha256": "22b988057c792d2d3afdf9bdea5182a99531f1988bd0da907a4a4a59bb08c3d9",
    "rights": "autoria Marcos/TxAI/ChatGPT; licenca do TxAI pendente de decisao de Marcos; fontes de terceiros citadas nos documentos",
    "state": "produzido",
    "destination": "repo"
@@ -539,6 +539,14 @@
    "bytes": 3710,
    "sha256": "dd024437553d81b7f1d2a05dc4e011392cc9e6642bffa2e6d325806508f3ab3e",
    "rights": "autoria Marcos/TxAI/ChatGPT; licenca do TxAI pendente de decisao de Marcos; fontes de terceiros citadas nos documentos",
+   "state": "produzido",
+   "destination": "repo"
+  },
+  {
+   "path": "docs/formacao/rodada-pesquisa-originaria-2026-12-13.md",
+   "bytes": 24918,
+   "sha256": "f1a501ef5e25568f3ee12aa16d0053af5cfab5254be53eb88f0c21dc3abadd52",
+   "rights": "contribuicao ChatGPT/TxAI a pedido de Marcos; fontes publicas citadas; sem autorizacao de uso cultural; licenca do TxAI pendente",
    "state": "produzido",
    "destination": "repo"
   }
