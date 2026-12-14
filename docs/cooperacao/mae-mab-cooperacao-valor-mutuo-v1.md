@@ -1,6 +1,12 @@
 # MÃE × MAB × TxAI × DigItap — cooperação de valor mútuo (v1)
 **14/12/2026 — estudo para deliberação, não proposta aceita pelo MAB.**
 
+## Decisão humana mais recente — autonomia e continuidade do MÃE
+
+**O trabalho do MÃE não fica condicionado a interesse, validação, resposta, parceria ou participação do MAB.** O Caderno Vivo deve ser desenvolvido e avaliado pela utilidade concreta aos moradores e à organização de Itaperuna, mesmo que não venha a ser utilizado pelo MAB. A consulta ao MAB é uma **trilha paralela, facultativa e independente** para troca de práticas e possível benefício recíproco, nunca um portão para o desenvolvimento do MÃE.
+
+Critério de decisão: se o Caderno Vivo ajudar o MÃE, ele continua; se não ajudar o MÃE, será corrigido ou descartado **por avaliação própria**. Se o MAB não tiver interesse, isso apenas encerra ou redireciona a hipótese de adoção **pelo MAB**. Preservar o JUR-01, participação, capacidade de moderação e aprovação de atividades externas, que são salvaguardas próprias e não dependência do MAB.
+
 ## Pergunta central
 Qual problema real de organização e acompanhamento dos atingidos pode ser enfrentado pelos dois movimentos, com autonomia, sem impor tecnologia e sem duplicar práticas que o MAB já desenvolve?
 
@@ -28,14 +34,14 @@ Qual problema real de organização e acompanhamento dos atingidos pode ser enfr
 
 **Etapa comunitária, somente com autorização separada:** convidar 6–10 voluntários pelo grupo existente do MÃE, incluindo distritos, para testar compreensão, propor fontes/perguntas, escolher **uma prioridade** e, se possível, uma tarefa coletiva com responsável e data. Grupo serve para mobilização e síntese agregada; contribuições individuais em canal protegido ou escuta guiada. Moderador indicado Marcos; suplente Mekya a confirmar; faltam guardião e condições operacionais de proteção/consentimento. Resposta em até 7 dias **por contribuição**. Teste de compreensão não representa a população de Itaperuna.
 
-**Etapa MAB, somente após escuta autorizada e interesse demonstrado:** apresentar **o método e resultados despersonalizados** e pedir que interlocutores do MAB apontem um trabalho concreto próprio para comparar, adaptar ou recusar. O MAB não deve adotar ferramenta pronta por presunção nem entregar seus dados ao DigItap/TxAI. MAB define escopo e guarda dos próprios registros, caso aceite.
+**Trilha independente MAB, sem bloquear o MÃE, somente após escuta autorizada e interesse demonstrado:** apresentar **o método e resultados despersonalizados** e pedir que interlocutores do MAB apontem um trabalho concreto próprio para comparar, adaptar ou recusar. O MAB não deve adotar ferramenta pronta por presunção nem entregar seus dados ao DigItap/TxAI. MAB define escopo e guarda dos próprios registros, caso aceite.
 
 ## Testes de valor / critérios de parada
 
 - MÃE: moradores entendem a ficha, escolhem ao menos uma prioridade, uma pergunta/documento evolui, devolutiva cumpre prazo e ninguém precisa expor dados privados.
-- MAB: **interesse e utilidade declarados pelo próprio movimento**, economia de trabalho ou melhoria comprovável em atividade que já realiza; se tiver método melhor, **não implementar**.
+- MAB: **interesse e utilidade declarados pelo próprio movimento**, economia de trabalho ou melhoria comprovável em atividade que já realiza; se tiver método melhor ou não quiser adotar, **não implementar no MAB**. **Isso não interrompe a ferramenta do MÃE.**
 - TxAI/DigItap: apoio técnico e documental voluntário e exportável, sem captura de dados, marca ou governança. A ferramenta deve continuar utilizável sem esses projetos.
-- Parar se piorar a carga de moderação, colocar atingidos em risco, criar falsa representação, repetir estrutura existente ou exigir hospedagem/desenvolvimento antes de demonstrar utilidade.
+- **No MÃE**, corrigir ou parar se não entregar valor real aos moradores, piorar a carga de moderação, colocar atingidos em risco ou criar falsa representação; manter o trabalho independente do interesse externo. **Na cooperação com o MAB**, não duplicar estrutura existente nem impor hospedagem/desenvolvimento antes de demonstrar utilidade a ele.
 
 ## Perguntas para uma futura escuta com MAB (contato ainda não autorizado)
 
@@ -48,4 +54,4 @@ Qual problema real de organização e acompanhamento dos atingidos pode ser enfr
 ## JUR-01 e status
 Este estudo cita posições institucionais como **relatos do MAB**, não prova independente de todos os resultados. **Não** chama o MAB de parceiro, não o representa, não anuncia lançamento nem autoriza uso de logotipo. PNAB não se estende automaticamente à enchente urbana. Nada de pessoas identificáveis, fotos, histórico interno integral, protocolos individuais ou contatos em GitHub público. Necessárias autorizações específicas do MÃE antes de qualquer convite, contato com MAB, teste, publicação ou transferência de acervo. A revisão jurídica preventiva de materiais destinados ao público é etapa separada.
 
-**Proposta ao TxAI para crítica:** identificar **um único** uso potencial realmente útil ao MAB que não duplique suas práticas e o experimento mais barato para testar isso, com evidência e critérios de recusa.
+**Direção atual para TxAI:** apoiar o avanço do Caderno Vivo **para o MÃE** com foco em utilidade aos moradores; em paralelo, identificar **um único** uso potencial útil ao MAB, sem duplicar práticas. A segunda trilha é opcional e não suspende a primeira.
