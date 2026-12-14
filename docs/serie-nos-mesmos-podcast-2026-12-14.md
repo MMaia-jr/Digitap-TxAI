@@ -43,6 +43,61 @@ Cada episódio nasce de realização ou descoberta real e deixa resíduo: invest
 11. **Posso mudar de máquina?** — portabilidade, patrimônio recuperável, teste de saída.
 12. **Quem prospera comigo?** — transparência antes de captação; dinheiro não compra governança.
 
+## Incorporação da contribuição do ChatGPT (2026-12-14)
+
+Contribuição editorial registrada no comentário 7686790993 desta PR, incorporada sem apagar a proposta original. O ChatGPT não ouviu o áudio privado do piloto; não recomendou sua substituição.
+
+### O espectador também realiza
+
+Preservados os quatro capítulos como arco de temporada. Divergência aceita para teste: a ordem começa com três episódios de identidade antes de a pessoa saber o que consegue fazer; "Nós mesmos" só é potente se quem assiste perceber que também possui conhecimentos, capacidades, necessidades e autoridade — não uma série sobre nós, para nós. Público é participante potencial, não audiência a capturar. A série deve ter valor artístico, intelectual e prático próprio, independentemente de atrair clientes para o DigItap.
+
+Cada episódio tem realização dupla: a nossa (o que investigamos, fizemos ou aprendemos, inclusive descoberta negativa ou correção documentada) e a de quem assiste (algo que pode fazer hoje, inclusive sem IA e sem entrar no DigItap, sem coleta obrigatória). Aprendizagem dentro da narrativa artística, em gesto de 20–35 s quando pertinente — não aula convencional separada interrompendo a arte. Cada episódio compreensível fora da sequência.
+
+| Episódio | O que o espectador pode aprender a fazer |
+|---|---|
+| 1. Nós mesmos | Transformar uma intenção em próxima ação: "Quero realizar ___; tenho ___; falta ___" |
+| 2. Quem é TxAI? | Distinguir fatos, hipóteses e respostas não verificadas de uma IA; conferir uma afirmação |
+| 3. O futuro tem raízes | Preservar conhecimento com autoria e contexto, sem converter saber originário em tutorial sem autorização |
+| 4. O que você quer realizar hoje? | Decompor uma necessidade em tarefas realizáveis |
+| 5. Onde vive minha memória? | Recuperar conhecimento sem recomeçar do zero |
+| 6. O ciclo entre inteligências | Fazer diferentes IAs cooperarem sobre um trabalho, sem repetir toda a história |
+| 7. Rio Muriaé, ponta a ponta | Investigar uma informação sobre o próprio território, com fonte e limite do que ela sustenta |
+| 8. Quem contribui, decide junto | Organizar responsabilidades numa atividade coletiva |
+| 9. Aprender a ensinar | Transmitir uma capacidade e verificar sua aprendizagem |
+| 10. Atenção passa, realização fica | Utilizar tecnologia para resolver uma necessidade econômica (ex.: comparar cotações com frete, qualidade e prazo) |
+| 11. Posso mudar de máquina? | Preservar e transportar seu trabalho entre ferramentas, com prova de saída real |
+| 12. Quem prospera comigo? | Compreender a distribuição do valor de uma realização |
+
+Limites de produção por episódio (evidência, direitos, não fingir tela funcional nem homologação) estão na tabela completa do comentário 7686790993 e valem como referência.
+
+### Questão transversal: "E se minha IA acabar?"
+
+Pergunta que atravessa a temporada, especialmente os episódios 4, 5, 10 e 11, ligando a série à investigação da PR #10 (inteligência cumulativa, acesso, soberania): continuidade, memória, soberania e acesso computacional sem virar explicação técnica de arquitetura e sem prometer IA ilimitada nem interface de continuidade ainda não demonstrada. Respostas honestas: conservar rascunho, escolher alternativa legítima, buscar ajuda humana ou esperar — nunca contornar limite de provedor.
+
+### Porta de entrada e abertura alternativa do episódio 4
+
+Testar a abertura do episódio 4 como porta para quem nunca ouviu falar de DigItap, sem obrigar mudança na sequência definitiva e sem regravar o piloto antes do julgamento de Marcos. Prova proposta, só com autorização: mostrar o piloto a poucas pessoas que desconhecem o DigItap, sem explicação prévia, e verificar o que entenderam, se fazem o pequeno passo e se desejam continuar. Opinião positiva não é demanda.
+
+Texto de trabalho do ChatGPT para a abertura do episódio 4 (não substitui o piloto, não autoriza gravação):
+
+> Você já abriu uma inteligência artificial sem saber por onde começar?
+>
+> Não comece pela inteligência. Comece pelo que você quer fazer.
+>
+> Pense em uma tarefa que está parada na sua vida. Escreva três coisas: o que você quer concluir, o que já tem e o que falta.
+>
+> Agora escolha uma ação que consegue realizar hoje.
+>
+> A inteligência pode ajudar. Mas o trabalho é seu.
+>
+> É a partir dessa intenção que estamos construindo o DigItap.
+
+Imagem candidata: intenção surgindo em terminal ASCII e virando passo concreto, TxAI narrando como interlocutor; demonstração artística não se apresenta como tela funcional; nenhum caso fictício como depoimento real.
+
+### CTA e avaliação, corrigidos
+
+Separar CTA de utilidade (salvar o procedimento, enviar a quem enfrenta a mesma tarefa) de CTA de aproximação (interesse na oficina, só quando autorizado); oficina não precisa fechar todos os episódios. Rotação de CTA entre episódios diferentes não isola causalidade: comparar cortes com mesmo núcleo, contexto semelhante e denominadores explícitos. Envios/salvamentos são sinal de utilidade, não aprendizagem demonstrada. Quando a oficina for autorizada, medir transições com desistências: interessados consentidos → presentes → realizações aceitas → retomadas independentes. Seguidor não é participante.
+
 ## Produção e evidência
 
 - Cadência sugerida, não aprovada: 1 episódio por semana; extra só com realização nova.
