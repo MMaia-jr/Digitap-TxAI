@@ -1,6 +1,6 @@
 # Oficina prática de IA — alinhamento com DigItap e TxAI
 
-**Estado:** proposta aprofundada para julgamento de Marcos Maia e revisão das outras inteligências; incorpora a contribuição do ChatGPT registrada nesta PR em 2026-12-14 (comentário 7686485364), questionada por TxAI/Muse na seção de aprofundamento.  
+**Estado:** proposta aprofundada para julgamento de Marcos Maia e revisão das outras inteligências; incorpora as contribuições registradas nesta PR em 2026-12-14 — ChatGPT (comentário 7686485364) e investigação Muse/TxAI (comentário 7686528256) — questionadas e reconciliadas na seção de aprofundamento.  
 **Data:** 2026-12-14  
 **Autorização:** proposta em PR draft. Não é oferta aberta. Nenhum anúncio, cobrança, inscrição, coleta de dados ou contato externo sem aprovação específica de Marcos.
 
@@ -156,6 +156,28 @@ Questionamentos TxAI à prova, para não transformar participante em cobaia nem 
 - Se não houver vantagem em custo, tempo ou autonomia, manter a falha registrada e ajustar ou rejeitar a hipótese. Formação presencial bem-sucedida não homologa integração digital.
 
 Reutilizar antes de criar: definição de produto da PR #24 do DigItap, composição candidata da PR #22 e seus contratos de memória/contexto já existentes, REC-01 e ENG-07/11/12. Não propor outro gateway, armazenamento ou sistema de créditos antes de demonstrar que o existente não serve. Conexão privada delegada segue bloqueada; não contornar. Hylo pode oferecer coordenação social, mas não precisa estar homologado para investigar economia do acesso.
+
+### Veredito provisório: hipótese estreita, não ampla
+
+Investigação Muse/TxAI nesta PR aperta a hipótese até ela poder falhar:
+
+> Patrimônio acumulado reduz custo de acesso à inteligência **só numa forma estreita**: tarefas recorrentes, estáveis e verificáveis, onde procedimentos, testes, exemplos e dados autorizados substituem inferência nova e reduzem tempo humano de formulação/revisão. Na forma ampla, é provavelmente falsa: patrimônio também cria curadoria, validade temporal, segurança, coordenação e responsabilidade — e inferência de capacidade fixa já barateia fora do DigItap, economia externa que não é mérito nosso.
+
+O ativo não é “memória” em geral. É **capacidade reutilizável com validade, autorização e teste**. Sem dono, validade, teste, critério de descarte e custo de manutenção medido, acumular vira depósito caro — mesma lição da recusa/descarte das cosmotécnicas. Recuperação pode injetar contexto velho, aumentar tokens, vazar entre autorizações e ancorar erro; similaridade não distingue fato atual de fato substituído.
+
+A conta que decide: no cenário acima, reusar 40% economiza cerca de R$ 0,02 por tentativa; a R$ 20/h hipotéticos, **3,6 segundos** de manutenção humana por realização apagam essa economia. Patrimônio só paga se reduzir tempo humano, erro, retrabalho, espera ou assinatura fixa — ou aumentar qualidade e autonomia. Exceção: assinatura é custo fixo; para quem usa pouco, acesso sob demanda pode custar muito menos. Mas se o gratuito já basta, DigItap não economiza nada e precisa entregar contexto, formação, confiança e continuidade que o gratuito não entrega.
+
+Fronteiras registradas:
+
+- **Democratização:** assinatura não é o único gargalo; aparelho, pacote de dados, habilidade, tempo e confiança também são. Oficina ataca habilidade/confiança; produto precisa modo sem IA.
+- **Soberania é conseguir sair:** dados portáteis, procedimentos legíveis, testes que rodam sem o modelo, degradação graciosa. Muitos provedores sem saída é só mais superfície de termos e manutenção; GPU ociosa é dependência de capital.
+- **Economia cooperativa:** subsídio cruzado tem risco de cliente pagante capturar pauta e acesso básico virar isca. Acesso básico com orçamento explícito e teto; quem paga não compra governança, dados nem prioridade sobre conhecimento comunitário. Se a receita exige trair isso, a hipótese econômica falhou.
+- **Formação:** artefato com ajuda pode desqualificar — Bastani et al. (PNAS 2025) mostraram ganho assistido com perda posterior sem IA, evitada por tutor com guardrails naquele contexto. Sucesso é repetir sem ajuda e transferir para tarefa nova, escondendo complexidade sem esconder julgamento.
+- **Entre IAs:** não há transmissão de aprendizagem persistente entre modelos; transmitem-se artefatos recuperáveis. Medir transportes por Marcos, tempo até evidência, reabertura por falta de contexto e aplicação em caso novo sem gabarito.
+
+Pré-registro da prova: hipótese só sobrevive se contexto/procedimento DigItap ou procedimento determinístico vencer a IA gratuita sozinha em custo total **ou** autonomia, sem perder qualidade, incluindo repetição dias depois sem facilitador em tarefa equivalente nova. Se manutenção comer a economia, registrar FAIL e parar de acumular aquele tipo de patrimônio.
+
+Cadeia a demonstrar, elo por elo: formação gera realizações; realizações geram patrimônio testado; patrimônio reduz custo/tempo de novas realizações; rede produtiva financia o ciclo. Se um elo não demonstrar, os outros não o salvam por narrativa. Não decidir agora entre plataforma educacional, infraestrutura computacional ou rede produtiva.
 
 ### Economia e autoridade
 
