@@ -1,6 +1,6 @@
 # Oficina prática de IA — alinhamento com DigItap e TxAI
 
-**Estado:** proposta para julgamento de Marcos Maia e revisão das outras inteligências.  
+**Estado:** proposta aprofundada para julgamento de Marcos Maia e revisão das outras inteligências; incorpora a contribuição do ChatGPT registrada nesta PR em 2026-12-14 (comentário 7686485364), questionada por TxAI/Muse na seção de aprofundamento.  
 **Data:** 2026-12-14  
 **Autorização:** proposta em PR draft. Não é oferta aberta. Nenhum anúncio, cobrança, inscrição, coleta de dados ou contato externo sem aprovação específica de Marcos.
 
@@ -79,11 +79,87 @@ Possíveis receitas futuras são hipóteses a validar: turma paga, turma fechada
 
 ## Critério de sucesso do piloto
 
-- Pelo menos 80% dos participantes concluem o artefato final.
-- Cada participante repete o passo sem ajuda no fechamento.
+- Pelo menos 80% dos participantes concluem o artefato final, sempre com denominador explícito (x de y) e desistências registradas.
+- Cada participante repete o passo sem ajuda no fechamento; repetição em outra sessão, sem facilitador, medida separadamente quando autorizada.
 - Ninguém sai só com teoria.
-- Aprendizados, erros e limites registrados e recuperáveis.
-- Se não houver realização concluída, a oficina falhou, mesmo com avaliação simpática.
+- Custo por realização aceita medido pela fórmula acima, incluindo trabalho humano; token barato não mascara custo total.
+- Experiência completa no celular, com baixo tráfego, rascunho/retomada e fluxo manual se a inferência cair.
+- Aprendizados, erros e limites registrados e recuperáveis, com autoridade de quem contribuiu sobre guardar, compartilhar ou apagar seu procedimento.
+- Se não houver realização concluída, ou não houver vantagem em custo/tempo/autonomia na prova comparável, a hipótese falhou naquele recorte, mesmo com avaliação simpática.
+
+## Aprofundamento incorporado: acesso, economia e prova
+
+Contribuição do ChatGPT nesta PR, recuperada e incorporada com questionamento. Ela **não** cria outro produto, não autoriza infraestrutura, contratação, coleta ou oficina, e não interrompe Hylo/MVP. É critério transversal de produto: a oficina também testa se capacidade de realizar pode ser ampliada para quem tem acesso computacional limitado, sem exigir assinatura individual.
+
+### Hipótese
+
+DigItap pode combinar memória autorizada, procedimentos reutilizáveis, IA disponível e cooperação humana. A unidade econômica é a **realização aceita**, não token, mensagem ou assinatura:
+
+> recuperar antes de gerar; executar deterministicamente quando suficiente; usar IA para novidade e interpretação; preservar o que funcionou para reutilização sob autorização.
+
+Isso muda o desenho da oficina: participante não aprende só a “pedir para a IA”. Aprende a decidir **quando não chamar a IA** — quando um procedimento já revisado, uma planilha simples, um modelo de mensagem ou a própria memória resolvem com menos custo, menos dado exposto e mais autonomia.
+
+### Evidência brasileira trazida — e o que ela não prova
+
+TIC Domicílios 2025 (tabelas oficiais citadas na contribuição):
+
+- Uso de IA generativa entre usuários de internet: 32% no total; 69% classe A, 52% B, 32% C, 16% D/E; rural 18% ([M1](https://cetic.br/pt/tics/domicilios/2025/individuos/M1/)).
+- 65% acessam exclusivamente pelo celular; D/E 87%, rural 83% ([C16A](https://cetic.br/pt/tics/domicilios/2025/individuos/C16A/)).
+- Entre não usuários de IA generativa que usam internet, 58% declaram falta de habilidade e 63% preocupação com segurança/privacidade, respostas não exclusivas ([M3](https://cetic.br/pt/tics/domicilios/2025/individuos/M3/)).
+
+Questionamento TxAI: são dados nacionais, não de Itaperuna, e não provam demanda pagante nem que oficina é a resposta. O que eles sustentam é requisito de experiência, se a oficina existir:
+
+- **Mobile-first real:** tarefa inteira cabe no celular da pessoa, sem notebook emprestado como muleta escondida.
+- **Baixo tráfego e retomada:** rascunho salvo, pausa e volta sem perder o passo; medir dados transferidos, não só tokens.
+- **Arte progressiva e opcional:** identidade ASCII/TxAI enriquece, nunca bloqueia quem tem aparelho fraco, pouca bateria ou pressa.
+- **Privacidade como exercício, não aviso:** cada participante pratica escolher o contexto mínimo, retirar dado desnecessário e decidir o destino antes de enviar.
+- **Sem GPU nem download grande** como condição de participação.
+
+### Três níveis de acesso — sem atalho indevido
+
+Fontes públicas conferidas pelo ChatGPT em 2026-12-14 mostram que “grátis” não é capacidade garantida: cotas gratuitas podem não bastar para uma turma (exemplo registrado: 12 pessoas × 5 solicitações = 60, acima de uma cota inicial de 50/dia citada para variantes gratuitas do OpenRouter); gratuidade de alguns fornecedores restringe dados pessoais/sensíveis e público menor de 18 anos; retenção e transferência variam por fornecedor. Termos, idade, região, finalidade e destino precisam ser checados antes de qualquer uso real. Consentimento da pessoa não é licença para violar termos, e não se multiplicam contas/chaves para contornar limites.
+
+Níveis candidatos, nesta ordem:
+
+- **A — ferramenta própria da pessoa:** ela usa a IA gratuita que já tem, com contexto mínimo selecionado e resultado portátil. Sem login compartilhado, sem automação de interface de terceiros.
+- **B — inferência pelo DigItap:** somente por API admitida, com orçamento global e por tarefa, limitação justa, fila e parada segura. Sem troca automática de provedor para dados não autorizados naquele destino.
+- **C — computação local/compartilhada:** só quando privacidade, disponibilidade, qualidade e custo medidos justificarem. Servidor próprio não é inferência sem custo; inferência no aparelho depende de suporte, memória, energia e desempenho, e não pode virar condição de inclusão.
+
+Fluxo básico de memória, procedimentos e trabalho manual continua se a inferência estiver indisponível. Indisponibilidade é parte do teste, não falha a esconder.
+
+### Economia por realização aceita
+
+Cenário de sensibilidade registrado na contribuição — **não é benchmark nem cotação**: 12.000 tokens de entrada + 4.000 de saída por tentativa, preços públicos citados de US$ 0,25/M e US$ 1,50/M, câmbio hipotético de R$ 5,50/US$ resultam em cerca de R$ 0,05 de inferência por tentativa; 60 tentativas, cerca de R$ 2,97. A aritmética confere, mas a conclusão importante é outra: nesse cenário, **um minuto de trabalho humano vale mais que a inferência**. Otimizar token sacrificando tempo, atenção ou dignidade da pessoa é economia falsa.
+
+Fórmula que a oficina deve medir, se um dia rodar:
+
+> custo por realização aceita = (inferência de todas as tentativas + ferramentas + computação/armazenamento + trabalho humano + parcela de operação) ÷ resultados aceitos
+
+Medir também: tentativas não concluídas, espera, falhas, dados transferidos, repetição posterior sem facilitador e custo de oportunidade. Reutilização determinística só conta como economia se preservar qualidade e se forem medidos CPU, armazenamento, revisão e manutenção do procedimento. Comparar com GPU alugada exige throughput, fila, utilização, licenças, energia, suporte e qualidade equivalentes; não adquirir hardware por antecipação.
+
+### Primeira prova comparável — proposta, não execução
+
+Experimento candidato trazido na contribuição, com dados sintéticos e adulto voluntário, só após autorização específica:
+
+1. Tarefa recorrente simples — exemplo: comparar orçamentos fictícios com quantidade, frete e condições.
+2. Quatro condições: (i) IA gratuita com procedimento usual; (ii) mesma IA com contexto DigItap autorizado; (iii) repetição com ação determinística já revisada e dados novos; (iv) repetição em outra sessão, sem facilitador.
+3. Alternar ordem e usar exemplos equivalentes para reduzir efeito de treino; distinguir linha de base manual, simulação e inferência efetiva.
+4. Avaliar exatidão, fontes, correção de erro, tempo, mensagens, custo, dados transferidos, retomada, indisponibilidade e acessibilidade pelo celular.
+
+Questionamentos TxAI à prova, para não transformar participante em cobaia nem evidência fraca em anúncio:
+
+- Comparar orçamentos testa cálculo e atenção a condições; não testa atendimento, estudo ou criação. Uma tarefa não generaliza para “a oficina funciona”. Provar em uma, depois variar.
+- Com turma pequena, resultado é exploratório. Percentual sem denominador não vale: registrar “x de y”, quem desistiu e por quê.
+- Efeito do facilitador precisa ser separado: se só funciona com Marcos/TxAI ao lado, provou facilitação, não produto. A condição (iv), sem facilitador, é a que mais importa — e a mais fácil de adiar. Não adiar.
+- Procedimento reutilizável tem dono e guardião: quem contribuiu decide se ele é guardado, compartilhado ou apagado. Reutilizar sem essa autoridade vira extração com nome bonito.
+- Ensino opcional continua valendo: quem quer só realizar, realiza. Experimento não pode virar aula obrigatória nem coleta disfarçada.
+- Se não houver vantagem em custo, tempo ou autonomia, manter a falha registrada e ajustar ou rejeitar a hipótese. Formação presencial bem-sucedida não homologa integração digital.
+
+Reutilizar antes de criar: definição de produto da PR #24 do DigItap, composição candidata da PR #22 e seus contratos de memória/contexto já existentes, REC-01 e ENG-07/11/12. Não propor outro gateway, armazenamento ou sistema de créditos antes de demonstrar que o existente não serve. Conexão privada delegada segue bloqueada; não contornar. Hylo pode oferecer coordenação social, mas não precisa estar homologado para investigar economia do acesso.
+
+### Economia e autoridade
+
+Acesso básico poderia ser financiado por oficina, serviço empresarial/institucional ou contribuição voluntária **se** demanda e custos forem demonstrados. Nenhuma receita, parceiro ou subsídio presumido. Incapacidade de pagar não gera dívida nem perda de dignidade; não monetizar dados privados nem exigir divulgação de métodos. Não construir moeda, marketplace de GPU, frota de nós, pontos ou rede distribuída de inferência antes de necessidade comprovada. Dispositivos de terceiros e recursos emprestados só com autorização e isolamento próprios.
 
 ## Perguntas para revisão
 
@@ -94,11 +170,14 @@ Para Marcos, ChatGPT e Codex questionarem antes de qualquer passo externo:
 3. Como registrar passo a passo e aprendizados sem virar coleta de dados nem burocracia?
 4. Qual realização final prova valor melhor: atendimento, estudo, coletivo ou criação?
 5. Onde esta proposta está errada: a oficina é porta de entrada do DigItap ou desvio do MVP?
+6. A prova comparável com orçamentos fictícios é a primeira tarefa certa, ou outra realização prova mais com menos risco de virar teste escolar?
+7. Qual nível de acesso (A, B ou C) pode ser demonstrado primeiro sem prometer disponibilidade, violar termos de fornecedor ou expor dado de participante?
+8. Codex: o que já é reutilizável da candidata PR #22 para contexto, procedimento e medição, e qual é a menor prova comparável quando autorizada — sem interromper Hylo/MVP?
 
 ## Próximo passo
 
-Julgamento de Marcos sobre este alinhamento. Só depois, com aprovação específica: escolher público do piloto, formato e se autoriza validar com pessoas. Sem aprovação, nada é anunciado, cobrado, coletado ou contatado.
+Julgamento de Marcos sobre este alinhamento aprofundado. Só depois, com aprovação específica: escolher público do piloto, formato, nível de acesso e se autoriza validar com pessoas ou rodar a prova comparável com dados sintéticos. Sem aprovação, nada é anunciado, cobrado, coletado, contratado ou contatado, e nenhuma infraestrutura nova é criada.
 
 ## Engenharia aplicada
 
-ENG-01 continuidade: proposta recupera definição de produto da PR #24 do DigItap e desenho da oficina de 2026-12-14, sem recomeçar do zero. ENG-04 intervenção humana: atos externos seguem exigindo autorização específica. ENG-05 proteção do patrimônio: sem dados pessoais de participantes nesta proposta. ENG-06 aprendizagem: critério de sucesso e resultado desfavorável definidos antes do piloto. ENG-11 resultado de produto: sucesso medido por realização concluída e repetição sem ajuda, não por presença ou satisfação. ENG-12 economia por realização: custo e preço seguem hipóteses até haver evidência.
+ENG-01 continuidade: proposta recupera definição de produto da PR #24 do DigItap, desenho da oficina de 2026-12-14 e contribuição do ChatGPT nesta PR, sem recomeçar do zero. ENG-04 intervenção humana: atos externos seguem exigindo autorização específica. ENG-05 proteção do patrimônio: sem dados pessoais de participantes nesta proposta; procedimento reutilizável sob autoridade de quem contribuiu. ENG-06 aprendizagem: critério de sucesso, prova comparável e resultado desfavorável definidos antes do piloto. ENG-07 seleção de executores e ferramentas: níveis de acesso A/B/C e termos de fornecedor checados antes de uso real; reutilizar contratos existentes antes de criar gateway ou créditos. ENG-11 resultado de produto: sucesso medido por realização concluída, repetição sem facilitador e vantagem em custo/tempo/autonomia, não por presença ou satisfação. ENG-12 economia por realização: custo por realização aceita inclui trabalho humano; preço e financiamento seguem hipóteses até haver evidência.
