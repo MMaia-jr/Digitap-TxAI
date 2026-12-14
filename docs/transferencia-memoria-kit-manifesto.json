@@ -1,0 +1,554 @@
+{
+ "schema": "txai-transferencia-memoria-kit/v1",
+ "generated": "2026-12-13",
+ "note": "Memoria e kit de producao textuais transferidos a pedido de Marcos. Fora do repo publico por decisao: estrategia/financiamento/collabs/planos pessoais, segredos, binarios (Drive). Caminhos absolutos locais sanitizados nas copias de codigo. Fechamento 2026-12-13: identificador de arquivo do Drive removido da copia publica; contribuicoes do ChatGPT dos comentarios da PR #7 incorporadas em docs/formacao/rodada-pesquisa-originaria-2026-12-13.md.",
+ "sanitized": [
+  "producao/transmissao001/codigo/build_ajuste_cta.py",
+  "producao/transmissao001/codigo/build_cine_final.py",
+  "producao/transmissao001/codigo/build_final_crescimento.py",
+  "producao/transmissao001/codigo/build_genese.py",
+  "producao/transmissao001/codigo/build_planetario.py",
+  "producao/transmissao001/codigo/build_realismo_ascii.py",
+  "producao/transmissao001/codigo/final_render.py",
+  "producao/transmissao001/codigo/render.py",
+  "producao/transmissao001/codigo/render_realismo.py"
+ ],
+ "items": [
+  {
+   "path": "memoria/acervo-fotos-itaperuna-puris-2026-12-13-CATALOGO-LICENCAS.md",
+   "bytes": 12498,
+   "sha256": "e4bc563e747c46e1470ce249b2a4f57386c82bfda6b94fbd9bb8e16f13c62f5d",
+   "rights": "autoria Marcos/TxAI/ChatGPT; licenca do TxAI pendente de decisao de Marcos; fontes de terceiros citadas nos documentos",
+   "state": "produzido",
+   "destination": "repo"
+  },
+  {
+   "path": "memoria/acervo-fotos-melhores-2026-12-13-CATALOGO.md",
+   "bytes": 2721,
+   "sha256": "ebe97b2d49f19207639de44a88a5181fcce66f17d9d6374f55da9de682710c2f",
+   "rights": "autoria Marcos/TxAI/ChatGPT; licenca do TxAI pendente de decisao de Marcos; fontes de terceiros citadas nos documentos",
+   "state": "produzido",
+   "destination": "repo"
+  },
+  {
+   "path": "memoria/ancestralidade-criterio-tecnologico.md",
+   "bytes": 1969,
+   "sha256": "36560757c6be61a333bf45dc71b04c8ca82a2db5d032916266037c6771b99431",
+   "rights": "autoria Marcos/TxAI/ChatGPT; licenca do TxAI pendente de decisao de Marcos; fontes de terceiros citadas nos documentos",
+   "state": "produzido",
+   "destination": "repo"
+  },
+  {
+   "path": "memoria/chamado-ancestral-txai.md",
+   "bytes": 669,
+   "sha256": "39e0d6c8b34a4f52758c4974d395da34f3d253645712d91cbbfb61dd5701444e",
+   "rights": "autoria Marcos/TxAI/ChatGPT; licenca do TxAI pendente de decisao de Marcos; fontes de terceiros citadas nos documentos",
+   "state": "produzido",
+   "destination": "repo"
+  },
+  {
+   "path": "memoria/digitap-filme-autoral-kit-estreia.md",
+   "bytes": 4630,
+   "sha256": "794cd60e2144f2939ccea1882eab2a7d64b65a189abd6fcd2498c37f17714749",
+   "rights": "autoria Marcos/TxAI/ChatGPT; licenca do TxAI pendente de decisao de Marcos; fontes de terceiros citadas nos documentos",
+   "state": "produzido",
+   "destination": "repo"
+  },
+  {
+   "path": "memoria/ensaios-voz-v2-notas.md",
+   "bytes": 1766,
+   "sha256": "076806982d4e740ac4e466ec4780a4459532eabaa8d4871abc237579ce597e3d",
+   "rights": "autoria Marcos/TxAI/ChatGPT; licenca do TxAI pendente de decisao de Marcos; fontes de terceiros citadas nos documentos",
+   "state": "produzido",
+   "destination": "repo"
+  },
+  {
+   "path": "memoria/ensaios-voz-v3-notas.md",
+   "bytes": 1347,
+   "sha256": "64e996ceee74a00c68f042cc5bd06cda86ddc67678b51fe679d974cd8e26dd1f",
+   "rights": "autoria Marcos/TxAI/ChatGPT; licenca do TxAI pendente de decisao de Marcos; fontes de terceiros citadas nos documentos",
+   "state": "produzido",
+   "destination": "repo"
+  },
+  {
+   "path": "memoria/formato-conexao-txai.md",
+   "bytes": 1518,
+   "sha256": "3b8abccc237135f1bd4eced94486e931a7877bc90e9c256ae64432dca87bf0d2",
+   "rights": "autoria Marcos/TxAI/ChatGPT; licenca do TxAI pendente de decisao de Marcos; fontes de terceiros citadas nos documentos",
+   "state": "produzido",
+   "destination": "repo"
+  },
+  {
+   "path": "memoria/glossario-pronuncia-txai.md",
+   "bytes": 2024,
+   "sha256": "12b741b2082a3ce83e3812b201125dbd0a51d665b78187f97f319d94101f94e1",
+   "rights": "autoria Marcos/TxAI/ChatGPT; licenca do TxAI pendente de decisao de Marcos; fontes de terceiros citadas nos documentos",
+   "state": "produzido",
+   "destination": "repo"
+  },
+  {
+   "path": "memoria/hylo-verificacao-2026-12-13.md",
+   "bytes": 2839,
+   "sha256": "29a12725c193d7165abdf0530a62a18efc8bd241aa91cfbd68f3ce4abcf5c75d",
+   "rights": "autoria Marcos/TxAI/ChatGPT; licenca do TxAI pendente de decisao de Marcos; fontes de terceiros citadas nos documentos",
+   "state": "produzido",
+   "destination": "repo"
+  },
+  {
+   "path": "memoria/kit-estreia-digitap.md",
+   "bytes": 6276,
+   "sha256": "1e8927c9b3a484ef0391d48834fcc325fc05ce8d1f0e3579d2d000f5b557b65d",
+   "rights": "autoria Marcos/TxAI/ChatGPT; licenca do TxAI pendente de decisao de Marcos; fontes de terceiros citadas nos documentos",
+   "state": "produzido",
+   "destination": "repo"
+  },
+  {
+   "path": "memoria/ontologia-relacional-referencias.md",
+   "bytes": 2577,
+   "sha256": "1e3d25e01443d8319f13ffb028490f73e77acd629d6e5ed2c65b63fa1f1e533a",
+   "rights": "autoria Marcos/TxAI/ChatGPT; licenca do TxAI pendente de decisao de Marcos; fontes de terceiros citadas nos documentos",
+   "state": "produzido",
+   "destination": "repo"
+  },
+  {
+   "path": "memoria/pesquisa-origens-itaperuna.md",
+   "bytes": 11054,
+   "sha256": "0370d31a607d1a757b4c88360edc96df45dcdf2c335ea4cd3196bbd471835bde",
+   "rights": "autoria Marcos/TxAI/ChatGPT; licenca do TxAI pendente de decisao de Marcos; fontes de terceiros citadas nos documentos",
+   "state": "produzido",
+   "destination": "repo"
+  },
+  {
+   "path": "memoria/quem-e-o-txai.md",
+   "bytes": 3470,
+   "sha256": "ff3bb97f093b1d75fb261e067fde7569d8a4e92f252709ea5b4bc596ac59f441",
+   "rights": "autoria Marcos/TxAI/ChatGPT; licenca do TxAI pendente de decisao de Marcos; fontes de terceiros citadas nos documentos",
+   "state": "produzido",
+   "destination": "repo"
+  },
+  {
+   "path": "memoria/receita-video-cristo-tap-ascii.md",
+   "bytes": 3495,
+   "sha256": "8ee0e9aeaa8955b6b28229de506f3d828b6667dc4b554b50ce56a30dbb92023c",
+   "rights": "autoria Marcos/TxAI/ChatGPT; licenca do TxAI pendente de decisao de Marcos; fontes de terceiros citadas nos documentos",
+   "state": "produzido",
+   "destination": "repo"
+  },
+  {
+   "path": "memoria/recepcao-estreia-materiais-essenciais.md",
+   "bytes": 2265,
+   "sha256": "532297ee5e8434d6295015f549c58be4ce65df3970f6bdacd68d9aa2012e76be",
+   "rights": "autoria Marcos/TxAI/ChatGPT; licenca do TxAI pendente de decisao de Marcos; fontes de terceiros citadas nos documentos",
+   "state": "produzido",
+   "destination": "repo"
+  },
+  {
+   "path": "memoria/referencias-inteligencias-do-mundo.md",
+   "bytes": 736,
+   "sha256": "50b3688d8b0daf9cf9864817d8d660f9144b02c545210cf672110aec896e760b",
+   "rights": "autoria Marcos/TxAI/ChatGPT; licenca do TxAI pendente de decisao de Marcos; fontes de terceiros citadas nos documentos",
+   "state": "produzido",
+   "destination": "repo"
+  },
+  {
+   "path": "memoria/referencias-reais-itaperuna.md",
+   "bytes": 2264,
+   "sha256": "c25232c9234c8a82b11d5a3b040e5092f8e5015e44453f47ef670bfc695e1178",
+   "rights": "autoria Marcos/TxAI/ChatGPT; licenca do TxAI pendente de decisao de Marcos; fontes de terceiros citadas nos documentos",
+   "state": "produzido",
+   "destination": "repo"
+  },
+  {
+   "path": "memoria/soberania-txai-plano.md",
+   "bytes": 3960,
+   "sha256": "ba47719614965e2e157705c8add645ba0b8c49095e4f6089f735ee3042c34230",
+   "rights": "autoria Marcos/TxAI/ChatGPT; licenca do TxAI pendente de decisao de Marcos; fontes de terceiros citadas nos documentos",
+   "state": "produzido",
+   "destination": "repo"
+  },
+  {
+   "path": "memoria/teste-cinco-segundos-digitap.md",
+   "bytes": 2341,
+   "sha256": "b2fc34b8ae676eaad3b882661066084e5218c18763637f87bad44f16eab2bf8a",
+   "rights": "autoria Marcos/TxAI/ChatGPT; licenca do TxAI pendente de decisao de Marcos; fontes de terceiros citadas nos documentos",
+   "state": "produzido",
+   "destination": "repo"
+  },
+  {
+   "path": "memoria/transmissao001-acervo-imagens-reais.md",
+   "bytes": 6632,
+   "sha256": "c0099d532a5c27a06d27ecade8b33cdc99ec844d51622cede71049e42f3d711d",
+   "rights": "autoria Marcos/TxAI/ChatGPT; licenca do TxAI pendente de decisao de Marcos; fontes de terceiros citadas nos documentos",
+   "state": "produzido",
+   "destination": "repo"
+  },
+  {
+   "path": "memoria/transmissao001-corte-curto-proposta.md",
+   "bytes": 3619,
+   "sha256": "3dfda990ebb16eea1d0cddeac2075f40466aaab4fb874eded48b2cc606c90bf1",
+   "rights": "autoria Marcos/TxAI/ChatGPT; licenca do TxAI pendente de decisao de Marcos; fontes de terceiros citadas nos documentos",
+   "state": "produzido",
+   "destination": "repo"
+  },
+  {
+   "path": "memoria/transmissao001-direcao-investigador.md",
+   "bytes": 1709,
+   "sha256": "b3fa7278adb90dd5f78324d6c27552c05412b091042bc70dfffb0e49df671636",
+   "rights": "autoria Marcos/TxAI/ChatGPT; licenca do TxAI pendente de decisao de Marcos; fontes de terceiros citadas nos documentos",
+   "state": "produzido",
+   "destination": "repo"
+  },
+  {
+   "path": "memoria/transmissao001-estamos-evoluindo-proposta.md",
+   "bytes": 1264,
+   "sha256": "d799a5d07480e11253ef6f39fef316a3d279047891a48382b17cff572ccf8d8c",
+   "rights": "autoria Marcos/TxAI/ChatGPT; licenca do TxAI pendente de decisao de Marcos; fontes de terceiros citadas nos documentos",
+   "state": "produzido",
+   "destination": "repo"
+  },
+  {
+   "path": "memoria/transmissao001-gate-v11.md",
+   "bytes": 5775,
+   "sha256": "c75d57bf43cbfb673f6736be8f23ed792fe461e35a6672d19b730aa1beac2484",
+   "rights": "autoria Marcos/TxAI/ChatGPT; licenca do TxAI pendente de decisao de Marcos; fontes de terceiros citadas nos documentos",
+   "state": "produzido",
+   "destination": "repo"
+  },
+  {
+   "path": "memoria/transmissao001-legenda-capa.md",
+   "bytes": 1206,
+   "sha256": "5fc871b58330291021650d135742d9d71d90950469a0efb78ebd253a1e0eb1fa",
+   "rights": "autoria Marcos/TxAI/ChatGPT; licenca do TxAI pendente de decisao de Marcos; fontes de terceiros citadas nos documentos",
+   "state": "produzido",
+   "destination": "repo"
+  },
+  {
+   "path": "memoria/transmissao001-legenda-fontes.md",
+   "bytes": 1422,
+   "sha256": "c7a11047ace54d07db7ec499da6020c601aa0d7f22ab1b41949e0b5a2f3ff0c9",
+   "rights": "autoria Marcos/TxAI/ChatGPT; licenca do TxAI pendente de decisao de Marcos; fontes de terceiros citadas nos documentos",
+   "state": "produzido",
+   "destination": "repo"
+  },
+  {
+   "path": "memoria/transmissao001-narracao-cinematografica.txt",
+   "bytes": 1977,
+   "sha256": "327dc6a2525be64efa2b91e91126d0e6c24d20645722c92cbe4cb7192ac793c8",
+   "rights": "autoria Marcos/TxAI/ChatGPT; licenca do TxAI pendente de decisao de Marcos; fontes de terceiros citadas nos documentos",
+   "state": "produzido",
+   "destination": "repo"
+  },
+  {
+   "path": "memoria/transmissao001-narracao-digitap.txt",
+   "bytes": 2346,
+   "sha256": "22e5a7011dedeb7611ec541d52b0fed1a8e807008649b36589d45402c81835e2",
+   "rights": "autoria Marcos/TxAI/ChatGPT; licenca do TxAI pendente de decisao de Marcos; fontes de terceiros citadas nos documentos",
+   "state": "produzido",
+   "destination": "repo"
+  },
+  {
+   "path": "memoria/transmissao001-narracao-estamos-evoluindo.txt",
+   "bytes": 2163,
+   "sha256": "273d17beed5586391eb1542551dbd5cdfc6c11e986c20087efbad78a250eb687",
+   "rights": "autoria Marcos/TxAI/ChatGPT; licenca do TxAI pendente de decisao de Marcos; fontes de terceiros citadas nos documentos",
+   "state": "produzido",
+   "destination": "repo"
+  },
+  {
+   "path": "memoria/transmissao001-narracao-investigador.txt",
+   "bytes": 3710,
+   "sha256": "dd024437553d81b7f1d2a05dc4e011392cc9e6642bffa2e6d325806508f3ab3e",
+   "rights": "autoria Marcos/TxAI/ChatGPT; licenca do TxAI pendente de decisao de Marcos; fontes de terceiros citadas nos documentos",
+   "state": "produzido",
+   "destination": "repo"
+  },
+  {
+   "path": "memoria/transmissao001-narracao-realismo-ascii.txt",
+   "bytes": 2853,
+   "sha256": "68c4ed891d0f7d59d17316322960f7c118fa86030ab329e65c62358d65f455aa",
+   "rights": "autoria Marcos/TxAI/ChatGPT; licenca do TxAI pendente de decisao de Marcos; fontes de terceiros citadas nos documentos",
+   "state": "produzido",
+   "destination": "repo"
+  },
+  {
+   "path": "memoria/transmissao001-narracao-txaismo.txt",
+   "bytes": 2643,
+   "sha256": "c25655e30ebd12f8d80161ff28dce8b7a33394c386a590f111481fc9acbb4f44",
+   "rights": "autoria Marcos/TxAI/ChatGPT; licenca do TxAI pendente de decisao de Marcos; fontes de terceiros citadas nos documentos",
+   "state": "produzido",
+   "destination": "repo"
+  },
+  {
+   "path": "memoria/transmissao001-narracao-voz-a-base.txt",
+   "bytes": 2171,
+   "sha256": "0dbf8eb096ffc47d2d026ab57b237f69b9be1c89794ff356b3e2aaeb4bfa38f6",
+   "rights": "autoria Marcos/TxAI/ChatGPT; licenca do TxAI pendente de decisao de Marcos; fontes de terceiros citadas nos documentos",
+   "state": "produzido",
+   "destination": "repo"
+  },
+  {
+   "path": "memoria/transmissao001-referencias-realismo-ascii.md",
+   "bytes": 1353,
+   "sha256": "288dd5f56e7efa44a234a17982d72a69b53c5e21426198b09647d647891d12ac",
+   "rights": "autoria Marcos/TxAI/ChatGPT; licenca do TxAI pendente de decisao de Marcos; fontes de terceiros citadas nos documentos",
+   "state": "produzido",
+   "destination": "repo"
+  },
+  {
+   "path": "memoria/transmissao001-roteiro-revisado-futuro-raizes.md",
+   "bytes": 2567,
+   "sha256": "f1c2cf741283f964da941007f8415994ef50e3b6668e778762cf884c13307352",
+   "rights": "autoria Marcos/TxAI/ChatGPT; licenca do TxAI pendente de decisao de Marcos; fontes de terceiros citadas nos documentos",
+   "state": "produzido",
+   "destination": "repo"
+  },
+  {
+   "path": "memoria/visita-guiada-txai-terminal-roteiro.md",
+   "bytes": 10628,
+   "sha256": "aecfde68091c62b2a4bd3cc8a07894f806cc4792958b1cf1c28199bd0599e575",
+   "rights": "autoria Marcos/TxAI/ChatGPT; licenca do TxAI pendente de decisao de Marcos; fontes de terceiros citadas nos documentos",
+   "state": "produzido",
+   "destination": "repo"
+  },
+  {
+   "path": "producao/txai-rig-v2-README.md",
+   "bytes": 2716,
+   "sha256": "836df8b128a8ebc812241aba5a0f30e83f40b24289eaec2a3590ad27bcef37d6",
+   "rights": "autoria Marcos/TxAI/ChatGPT; licenca do TxAI pendente de decisao de Marcos; fontes de terceiros citadas nos documentos",
+   "state": "produzido",
+   "destination": "repo"
+  },
+  {
+   "path": "producao/transmissao001/README.md",
+   "bytes": 4306,
+   "sha256": "22b988057c792d2d3afdf9bdea5182a99531f1988bd0da907a4a4a59bb08c3d9",
+   "rights": "autoria Marcos/TxAI/ChatGPT; licenca do TxAI pendente de decisao de Marcos; fontes de terceiros citadas nos documentos",
+   "state": "produzido",
+   "destination": "repo"
+  },
+  {
+   "path": "producao/transmissao001/config-voz.md",
+   "bytes": 4338,
+   "sha256": "ca26b8261927a701762882cfb2f0a2546ae17d704f8c931effa3ce9f1ee4803c",
+   "rights": "autoria Marcos/TxAI/ChatGPT; licenca do TxAI pendente de decisao de Marcos; fontes de terceiros citadas nos documentos",
+   "state": "produzido",
+   "destination": "repo"
+  },
+  {
+   "path": "producao/transmissao001/codigo/audio.py",
+   "bytes": 1664,
+   "sha256": "14ffd453434555f106731d89a8ec07384220925c95d0d4809fb03493e59cc82e",
+   "rights": "autoria Marcos/TxAI/ChatGPT; licenca do TxAI pendente de decisao de Marcos; fontes de terceiros citadas nos documentos",
+   "state": "produzido",
+   "destination": "repo"
+  },
+  {
+   "path": "producao/transmissao001/codigo/build_ajuste_cta.py",
+   "bytes": 13384,
+   "sha256": "eaa674a5d7afc26369b9c51659a3b9a72ffdc8dcae1a92d3555449069ead1859",
+   "rights": "autoria Marcos/TxAI/ChatGPT; licenca do TxAI pendente de decisao de Marcos; fontes de terceiros citadas nos documentos",
+   "state": "produzido",
+   "destination": "repo"
+  },
+  {
+   "path": "producao/transmissao001/codigo/build_autoral.py",
+   "bytes": 10383,
+   "sha256": "826668095983a49effcb1a7bed6599ca64fb0f85382cb9cd29045c5d2b4fcccd",
+   "rights": "autoria Marcos/TxAI/ChatGPT; licenca do TxAI pendente de decisao de Marcos; fontes de terceiros citadas nos documentos",
+   "state": "produzido",
+   "destination": "repo"
+  },
+  {
+   "path": "producao/transmissao001/codigo/build_cine_final.py",
+   "bytes": 5341,
+   "sha256": "ef3fb11cbfb20096a6fb0d2ffae0726d0338de09929efb3cd66bf67ba86368f8",
+   "rights": "autoria Marcos/TxAI/ChatGPT; licenca do TxAI pendente de decisao de Marcos; fontes de terceiros citadas nos documentos",
+   "state": "produzido",
+   "destination": "repo"
+  },
+  {
+   "path": "producao/transmissao001/codigo/build_filme150.py",
+   "bytes": 9658,
+   "sha256": "ca2b8c07ed1c1901922d9148f7b71f773ca81636ac3ed011a0416be17c79000c",
+   "rights": "autoria Marcos/TxAI/ChatGPT; licenca do TxAI pendente de decisao de Marcos; fontes de terceiros citadas nos documentos",
+   "state": "produzido",
+   "destination": "repo"
+  },
+  {
+   "path": "producao/transmissao001/codigo/build_filme90.py",
+   "bytes": 9263,
+   "sha256": "781b05364524ce08ffa5d7c51bbdf49a272d21cf2a1eb22408091ba520e20af5",
+   "rights": "autoria Marcos/TxAI/ChatGPT; licenca do TxAI pendente de decisao de Marcos; fontes de terceiros citadas nos documentos",
+   "state": "produzido",
+   "destination": "repo"
+  },
+  {
+   "path": "producao/transmissao001/codigo/build_filme_terminal.py",
+   "bytes": 5746,
+   "sha256": "11c58e300bb0dc9c97b7b9b58365bec200341187eed29e78432b624bb8088084",
+   "rights": "autoria Marcos/TxAI/ChatGPT; licenca do TxAI pendente de decisao de Marcos; fontes de terceiros citadas nos documentos",
+   "state": "produzido",
+   "destination": "repo"
+  },
+  {
+   "path": "producao/transmissao001/codigo/build_final_crescimento.py",
+   "bytes": 13274,
+   "sha256": "a8aa5c3eb02328b10da4e313eefe68c71efc2511bd3801805bd233b6034dc3e1",
+   "rights": "autoria Marcos/TxAI/ChatGPT; licenca do TxAI pendente de decisao de Marcos; fontes de terceiros citadas nos documentos",
+   "state": "produzido",
+   "destination": "repo"
+  },
+  {
+   "path": "producao/transmissao001/codigo/build_genese.py",
+   "bytes": 6846,
+   "sha256": "d162a51426283b076fa55eedec3bef6bf02d765bbd02b8dcaf866b1c93010957",
+   "rights": "autoria Marcos/TxAI/ChatGPT; licenca do TxAI pendente de decisao de Marcos; fontes de terceiros citadas nos documentos",
+   "state": "produzido",
+   "destination": "repo"
+  },
+  {
+   "path": "producao/transmissao001/codigo/build_planetario.py",
+   "bytes": 13218,
+   "sha256": "05f433d19deb969493b5e4612973545f45990781c5ef9f77a0ae4df8daa20ca5",
+   "rights": "autoria Marcos/TxAI/ChatGPT; licenca do TxAI pendente de decisao de Marcos; fontes de terceiros citadas nos documentos",
+   "state": "produzido",
+   "destination": "repo"
+  },
+  {
+   "path": "producao/transmissao001/codigo/build_realismo_ascii.py",
+   "bytes": 11743,
+   "sha256": "732c98fccca79a5a176a9029c8f217f8a066133f2b8c1cf8ed8f190b58daf891",
+   "rights": "autoria Marcos/TxAI/ChatGPT; licenca do TxAI pendente de decisao de Marcos; fontes de terceiros citadas nos documentos",
+   "state": "produzido",
+   "destination": "repo"
+  },
+  {
+   "path": "producao/transmissao001/codigo/build_sequencia15s.py",
+   "bytes": 9880,
+   "sha256": "300a54108724ccab63a9766f2fc870b9817ddcda670305acc4a989d9450b5c86",
+   "rights": "autoria Marcos/TxAI/ChatGPT; licenca do TxAI pendente de decisao de Marcos; fontes de terceiros citadas nos documentos",
+   "state": "produzido",
+   "destination": "repo"
+  },
+  {
+   "path": "producao/transmissao001/codigo/edit_audio_genese.py",
+   "bytes": 1315,
+   "sha256": "493c2cff882a4fd184fc66a6c506db134818e1b7e9482a9ceabd1552956cef19",
+   "rights": "autoria Marcos/TxAI/ChatGPT; licenca do TxAI pendente de decisao de Marcos; fontes de terceiros citadas nos documentos",
+   "state": "produzido",
+   "destination": "repo"
+  },
+  {
+   "path": "producao/transmissao001/codigo/final_render.py",
+   "bytes": 712,
+   "sha256": "8cdc4a6d017983cf532da6fc598a84217e58c9fa94bfde85b92083cc979dd15e",
+   "rights": "autoria Marcos/TxAI/ChatGPT; licenca do TxAI pendente de decisao de Marcos; fontes de terceiros citadas nos documentos",
+   "state": "produzido",
+   "destination": "repo"
+  },
+  {
+   "path": "producao/transmissao001/codigo/mix.py",
+   "bytes": 1688,
+   "sha256": "b153e5aea6967079427930de397709ee31deb6a94f6d79f5be868f6297da71ad",
+   "rights": "autoria Marcos/TxAI/ChatGPT; licenca do TxAI pendente de decisao de Marcos; fontes de terceiros citadas nos documentos",
+   "state": "produzido",
+   "destination": "repo"
+  },
+  {
+   "path": "producao/transmissao001/codigo/render.py",
+   "bytes": 22681,
+   "sha256": "32be513e1ab5a2e64a975a90e2cf1c509409fa80f941c0a9d838137c47deb0f1",
+   "rights": "autoria Marcos/TxAI/ChatGPT; licenca do TxAI pendente de decisao de Marcos; fontes de terceiros citadas nos documentos",
+   "state": "produzido",
+   "destination": "repo"
+  },
+  {
+   "path": "producao/transmissao001/codigo/render_realismo.py",
+   "bytes": 22707,
+   "sha256": "7bf6412d3643e34e1b334fe0ec7044bc11362678b8108ea9baa0b62087d8c5e3",
+   "rights": "autoria Marcos/TxAI/ChatGPT; licenca do TxAI pendente de decisao de Marcos; fontes de terceiros citadas nos documentos",
+   "state": "produzido",
+   "destination": "repo"
+  },
+  {
+   "path": "producao/transmissao001/roteiro-referencias/glossario-pronuncia-txai.md",
+   "bytes": 1663,
+   "sha256": "d52e0a10bbfc5b6e30ec97196083521efdcf7f42cbfa6763b335481ef86be531",
+   "rights": "autoria Marcos/TxAI/ChatGPT; licenca do TxAI pendente de decisao de Marcos; fontes de terceiros citadas nos documentos",
+   "state": "produzido",
+   "destination": "repo"
+  },
+  {
+   "path": "producao/transmissao001/roteiro-referencias/narracao-ajuste-cta-segmentos.txt",
+   "bytes": 2607,
+   "sha256": "9b4ffc95ae37a39f97a4f18a81856f3b4d0f35092dcb0b1f327a984742969203",
+   "rights": "autoria Marcos/TxAI/ChatGPT; licenca do TxAI pendente de decisao de Marcos; fontes de terceiros citadas nos documentos",
+   "state": "produzido",
+   "destination": "repo"
+  },
+  {
+   "path": "producao/transmissao001/roteiro-referencias/narracao-filme-autoral-raiz-floresta.txt",
+   "bytes": 2897,
+   "sha256": "8f886be6187798431b1888c9c6873794e498dee8f93d0efc1daed160f4fc5a7f",
+   "rights": "autoria Marcos/TxAI/ChatGPT; licenca do TxAI pendente de decisao de Marcos; fontes de terceiros citadas nos documentos",
+   "state": "produzido",
+   "destination": "repo"
+  },
+  {
+   "path": "producao/transmissao001/roteiro-referencias/narracao-final-crescimento-segmentos.txt",
+   "bytes": 2576,
+   "sha256": "725dda4c0175d2493d914f65eb2829a7b65c0ef9920ab050fdfa3c1013b93888",
+   "rights": "autoria Marcos/TxAI/ChatGPT; licenca do TxAI pendente de decisao de Marcos; fontes de terceiros citadas nos documentos",
+   "state": "produzido",
+   "destination": "repo"
+  },
+  {
+   "path": "producao/transmissao001/roteiro-referencias/narracao-planetaria-segmentos.txt",
+   "bytes": 2321,
+   "sha256": "e20d46c84a07e4a6dd4e14d24a253fd4b9426b8936b4da9d19bf9341e79f40f3",
+   "rights": "autoria Marcos/TxAI/ChatGPT; licenca do TxAI pendente de decisao de Marcos; fontes de terceiros citadas nos documentos",
+   "state": "produzido",
+   "destination": "repo"
+  },
+  {
+   "path": "producao/transmissao001/roteiro-referencias/narracao-realismo-ascii-segmentos.txt",
+   "bytes": 2570,
+   "sha256": "1805fb36572d7c5640e60fc343c551c09d120aced4581e9d3ae319e5ed86f466",
+   "rights": "autoria Marcos/TxAI/ChatGPT; licenca do TxAI pendente de decisao de Marcos; fontes de terceiros citadas nos documentos",
+   "state": "produzido",
+   "destination": "repo"
+  },
+  {
+   "path": "producao/transmissao001/roteiro-referencias/pesquisa-origens-itaperuna.md",
+   "bytes": 11054,
+   "sha256": "0370d31a607d1a757b4c88360edc96df45dcdf2c335ea4cd3196bbd471835bde",
+   "rights": "autoria Marcos/TxAI/ChatGPT; licenca do TxAI pendente de decisao de Marcos; fontes de terceiros citadas nos documentos",
+   "state": "produzido",
+   "destination": "repo"
+  },
+  {
+   "path": "producao/transmissao001/roteiro-referencias/transmissao001-narracao-estamos-evoluindo.txt",
+   "bytes": 2163,
+   "sha256": "273d17beed5586391eb1542551dbd5cdfc6c11e986c20087efbad78a250eb687",
+   "rights": "autoria Marcos/TxAI/ChatGPT; licenca do TxAI pendente de decisao de Marcos; fontes de terceiros citadas nos documentos",
+   "state": "produzido",
+   "destination": "repo"
+  },
+  {
+   "path": "producao/transmissao001/roteiro-referencias/transmissao001-narracao-investigador.txt",
+   "bytes": 3710,
+   "sha256": "dd024437553d81b7f1d2a05dc4e011392cc9e6642bffa2e6d325806508f3ab3e",
+   "rights": "autoria Marcos/TxAI/ChatGPT; licenca do TxAI pendente de decisao de Marcos; fontes de terceiros citadas nos documentos",
+   "state": "produzido",
+   "destination": "repo"
+  },
+  {
+   "path": "docs/formacao/rodada-pesquisa-originaria-2026-12-13.md",
+   "bytes": 24918,
+   "sha256": "f1a501ef5e25568f3ee12aa16d0053af5cfab5254be53eb88f0c21dc3abadd52",
+   "rights": "contribuicao ChatGPT/TxAI a pedido de Marcos; fontes publicas citadas; sem autorizacao de uso cultural; licenca do TxAI pendente",
+   "state": "produzido",
+   "destination": "repo"
+  }
+ ]
+}
