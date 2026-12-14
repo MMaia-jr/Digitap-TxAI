@@ -1,0 +1,167 @@
+{
+  "character": "TxAI A (companheiro neon) — arte aprovada, nao redesenhada",
+  "matter": {
+    "matrix_cols": 150,
+    "matrix_rows": 136,
+    "glyphs_used": 7424,
+    "regions": [
+      "antenna",
+      "arm_l",
+      "arm_r",
+      "head",
+      "leaf",
+      "leg_l",
+      "leg_r",
+      "seed",
+      "torso"
+    ]
+  },
+  "anchors_normalized": {
+    "neck": [
+      0.5,
+      0.5
+    ],
+    "shoulder_l": [
+      0.315,
+      0.575
+    ],
+    "shoulder_r": [
+      0.685,
+      0.575
+    ],
+    "hand_l0": [
+      0.245,
+      0.775
+    ],
+    "hand_r0": [
+      0.755,
+      0.775
+    ],
+    "hip_l": [
+      0.385,
+      0.8
+    ],
+    "hip_r": [
+      0.615,
+      0.8
+    ],
+    "foot_l0": [
+      0.325,
+      0.985
+    ],
+    "foot_r0": [
+      0.675,
+      0.985
+    ],
+    "leaf_base": [
+      0.365,
+      0.125
+    ],
+    "antenna_base": [
+      0.575,
+      0.12
+    ],
+    "eye_l": [
+      0.31,
+      0.363
+    ],
+    "eye_r": [
+      0.63,
+      0.363
+    ],
+    "mouth": [
+      0.47,
+      0.51
+    ],
+    "seed0": [
+      0.505,
+      0.725
+    ]
+  },
+  "bones": [
+    "root",
+    "neck",
+    "head",
+    "leaf",
+    "antenna",
+    "shoulder_l",
+    "elbow_l",
+    "hand_l",
+    "shoulder_r",
+    "elbow_r",
+    "hand_r",
+    "hip_l",
+    "knee_l",
+    "foot_l",
+    "hip_r",
+    "knee_r",
+    "foot_r",
+    "seed(object)"
+  ],
+  "ik_chains": [
+    {
+      "chain": [
+        "shoulder_r",
+        "elbow_r",
+        "hand_r"
+      ],
+      "lengths_px": [
+        215,
+        215
+      ],
+      "use": "desenhar/apontar"
+    },
+    {
+      "chain": [
+        "shoulder_l",
+        "elbow_l",
+        "hand_l"
+      ],
+      "lengths_px": [
+        168,
+        168
+      ],
+      "use": "segurar semente"
+    },
+    {
+      "chain": [
+        "hip_l",
+        "knee_l",
+        "foot_l"
+      ],
+      "lengths_px": [
+        150,
+        150
+      ],
+      "use": "passo/apoio"
+    },
+    {
+      "chain": [
+        "hip_r",
+        "knee_r",
+        "foot_r"
+      ],
+      "lengths_px": [
+        150,
+        150
+      ],
+      "use": "passo/apoio"
+    }
+  ],
+  "secondary_motion": {
+    "leaf": "mola k=42 c=5.2",
+    "antenna": "mola k=70 c=6.5"
+  },
+  "rhubarb_viseme_map": {
+    "A": "fechada",
+    "B": "leve",
+    "C": "aberta",
+    "D": "muito aberta",
+    "E": "redonda",
+    "F": "biquinho",
+    "G": "dente-labio",
+    "H": "lingua",
+    "X": "repouso/sorriso"
+  },
+  "interchange_note": "Esqueleto/IK/visemas exportados p/ teste Rigby2D/Godot/Rive sem reconstruir a arte; render ASCII permanece neste motor."
+}
