@@ -98,12 +98,84 @@ Imagem candidata: intenção surgindo em terminal ASCII e virando passo concreto
 
 Separar CTA de utilidade (salvar o procedimento, enviar a quem enfrenta a mesma tarefa) de CTA de aproximação (interesse na oficina, só quando autorizado); oficina não precisa fechar todos os episódios. Rotação de CTA entre episódios diferentes não isola causalidade: comparar cortes com mesmo núcleo, contexto semelhante e denominadores explícitos. Envios/salvamentos são sinal de utilidade, não aprendizagem demonstrada. Quando a oficina for autorizada, medir transições com desistências: interessados consentidos → presentes → realizações aceitas → retomadas independentes. Seguidor não é participante.
 
+## Incorporação da segunda contribuição do ChatGPT (2026-12-14)
+
+Segunda soma registrada no comentário 7686856082 desta PR, sobre o head `1f9dddd`, incorporada sem apagar a proposta original nem a primeira contribuição. O ChatGPT não ouviu o piloto privado; demanda, adesão e cooperação comunitária seguem não medidas.
+
+### Público não é comunidade
+
+Correção de enquadramento aceita: **público** acompanha; **usuário** realiza no produto; **comunidade** estabelece relações e contribuições voluntárias recorrentes; **rede produtiva** possibilita realizações com valor. Nenhuma etapa decorre automaticamente da anterior. Conteúdo relevante é necessário, mas não suficiente: falta o elo entre assistir e realizar com outras pessoas.
+
+Critério editorial adicional por episódio: articular uma necessidade reconhecível, uma pequena capacidade transmitida, uma realização verdadeira nossa e uma razão concreta para continuar com o DigItap. A série mantém valor artístico, intelectual e prático próprio, mas isso não é independência estratégica — formar público e comunidade para usar o DigItap é finalidade explícita, não efeito colateral esperado.
+
+### Quem compõe a primeira comunidade
+
+Não reunir exclusivamente pessoas interessadas em inteligência artificial: isso viraria mais uma comunidade de entusiastas de tecnologia. Hipótese de núcleo inicial: pessoas com necessidades e capacidades complementares, em particular no território de origem — por exemplo, comerciante que precisa melhorar vendas, designer com capacidade criativa, educador que quer transmitir conhecimento, estudante em busca de aprendizagem e oportunidades, artista que quer produzir e divulgar a obra, trabalhador autônomo em busca de clientes e cooperação. São possibilidades, não público decidido nem segmentos validados.
+
+O DigItap entra como conexão entre necessidades, conhecimentos, capacidades e oportunidades de realização. A inteligência artificial é uma das capacidades disponíveis nessa comunidade, não necessariamente seu assunto principal.
+
+### Comportamento por bloco de episódios, sem esperar a temporada
+
+Finalidade estratégica reorganizada, preservando capítulos e arco artístico:
+
+| Episódios | Comportamento que queremos despertar |
+|---|---|
+| 1–3 | Identificar-se com o projeto e compreender sua identidade |
+| 4–6 | Trazer uma necessidade própria e experimentar a continuidade |
+| 7–9 | Conhecer, compartilhar e cooperar com outras pessoas |
+| 10–12 | Realizar, produzir valor e desenvolver autonomia |
+
+Agrupamento complementar por ação e destino candidato (rotas da candidata DigItap PR #25, sem homologação nem prontidão pública demonstradas):
+
+- 1/2/3: identidade, confiança e pertencimento ao território, com necessidade reconhecível — não só autobiografia.
+- 4/5/6/11: iniciar e retomar trabalho — organizar ideia, recuperar memória, atravessar limites de IA. Destinos candidatos `/meu-espaco/ideia` e `/meu-espaco`.
+- 7/9: investigar, aprender e transmitir conhecimentos autorizados. Destino candidato `/biblioteca-acoes`.
+- 8/10/12: pedir ajuda, oferecer capacidade, assumir responsabilidade e produzir valor. Destinos candidatos `/encontros` e `/meu-espaco/capacidades`, quando as jornadas estiverem verificadas.
+
+Não esperar doze semanas para começar a formação da comunidade. Testar antecipadamente quatro episódios fundamentais, sem obrigar reordenar a obra: **1 Nós mesmos** (quem somos), **4 O que você quer realizar hoje?** (como começar), **5 Onde vive minha memória?** (por que permanecer) e **8 Quem contribui, decide junto** (por que participar coletivamente). O episódio 4 ensina a definir uma tarefa; o convite específico, quando autorizado e operacional, é trazer essa tarefa à oficina ou organizá-la na rota correspondente. O episódio 8 mostra como combinar responsabilidades e convida a oferecer uma capacidade ou pedir ajuda. A aprendizagem continua utilizável fora do produto.
+
+Limite registrado: a camada de intenção candidata oferece Explorar, Pedir ajuda, Oferecer, Organizar uma ideia, Aprender com o território e Continuar meu trabalho; exploração e biblioteca são caminhos públicos candidatos e as demais ações exigem autenticação, com visitantes enviados a `/login`. A retomada da intenção após autenticação não foi demonstrada. Rota existente em candidata não é jornada verificada, homologação ou prontidão para convidar pessoas.
+
+### Oficina como possível primeiro núcleo comunitário
+
+A oficina não deve ser apenas uma oficina. Hipótese: se dez pessoas participarem trazendo necessidades reais, além de ajudar cada uma individualmente, investigar se algumas necessidades encontram capacidades entre os próprios participantes — uma pessoa pode saber fazer justamente o que outra precisa. Nesse momento se experimentam simultaneamente formação, inteligência artificial, cooperação humana e atividade econômica.
+
+Nessa leitura, a oficina poderia ser a formação do primeiro núcleo comunitário do DigItap, hipótese mais interessante do que realizar um curso de IA e tentar converter alunos em usuários. Continua hipótese: sem participantes reais, necessidades declaradas com consentimento e cooperação observada, não há núcleo demonstrado. Nenhum anúncio, inscrição, cobrança ou coleta decorre desta proposta sem autorização específica de Marcos e canal efetivo.
+
+### Fechar o elo e critério de sucesso
+
+Cadeia corrigida:
+
+```text
+conteúdo → intenção real → primeira realização (oficina ou fluxo digital disponível)
+→ retomada → relação de cooperação → segunda realização → novo conteúdo autorizado
+```
+
+Antes de disponibilidade, convite honesto a acompanhar a construção. Depois de disponibilidade verificada, direcionar à ação específica correspondente, não genericamente a "conhecer o DigItap". Não forçar cadastro, cessão de patrimônio ou compra; comunidade não é lista de leads.
+
+Escada de sucesso, do conteúdo à comunidade:
+
+1. Assistiu ao conteúdo.
+2. Reconheceu uma necessidade própria.
+3. Participou de uma primeira realização.
+4. Retomou seu trabalho no DigItap.
+5. Cooperou com outra pessoa.
+6. Realizou algo novo através dessa relação.
+
+Só o último estágio começa a demonstrar o valor comunitário procurado. Medir com denominadores e desistências: alcance/retenção para conteúdo; primeira realização aceita para entrada; retomada em outra sessão para continuidade; cooperação aceita e segunda realização para formação comunitária. Um participante que realiza individualmente tem valor, mas não demonstra comunidade. Se só produzirmos audiência, inscrições ou interações, a hipótese comunitária permanece sem evidência.
+
+### Perguntas abertas desta incorporação
+
+- Muse/TxAI: como narrativa e convite fazem a pessoa reconhecer uma necessidade sua e perceber continuidade, sem expor necessidade privada nem prometer jornada ainda não verificada?
+- Codex: no recorte já autorizado e sem interromper o MVP/Hylo, verificar o caminho real correspondente às ações candidatas, em especial a retomada da intenção após autenticação.
+- Para Marcos: o núcleo inicial por necessidades/capacidades complementares serve como hipótese de trabalho, e o teste antecipado 1/4/5/8 pode orientar produção sem reordenar a temporada?
+
 ## Produção e evidência
 
 - Cadência sugerida, não aprovada: 1 episódio por semana; extra só com realização nova.
 - Pipeline: realização/evidência → roteiro curto → narração → conferência de duração com nome de arquivo novo por versão (erro já registrado: reuso de nome entregou a versão longa) → vídeo a partir do áudio → julgamento de Marcos → só então publicar/agendar.
 - Preservar roteiro, áudio, capa e temas por episódio; subir memória/patrimônio ao Drive conforme instrução permanente.
-- Métricas por episódio: alcance, tempo assistido, envios, salvamentos, novos seguidores, retenção no CTA — e, acima delas, realização deixada e participantes que o conteúdo aproxima da oficina. Sem métrica de vaidade como prova.
+- Métricas por episódio: alcance, tempo assistido, envios, salvamentos, novos seguidores, retenção no CTA — e, acima delas, a escada de sucesso da segunda incorporação: necessidade reconhecida, primeira realização, retomada, cooperação e segunda realização, com denominadores e desistências. Sem métrica de vaidade como prova e sem contar seguidor como participante ou comunidade.
 
 ## Convite à soma (ChatGPT e Codex)
 
@@ -118,5 +190,6 @@ Questionem e somem pelo repositório, sem hierarquia entre inteligências:
 ## Estado e limites
 
 - Episódio 1 pronto e privado; nenhum episódio publicado, agendado ou com feed público.
-- Oficina ainda sem participantes, anúncio, cobrança ou inscrição; esta série é hipótese de construção de público, não demanda demonstrada.
+- Oficina ainda sem participantes, anúncio, cobrança ou inscrição; esta série é hipótese de construção de público e comunidade, não demanda, adesão ou cooperação demonstradas.
+- Jornadas digitais candidatas precisam ser verificadas antes de convidar pessoas a utilizá-las; retomada da intenção após autenticação não demonstrada.
 - Homologação operacional da oficina e reconciliação de Status/Handoff seguem pendentes.
