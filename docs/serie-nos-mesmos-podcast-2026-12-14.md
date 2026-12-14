@@ -25,7 +25,7 @@ Cada episódio nasce de realização ou descoberta real e deixa resíduo: invest
 
 ### Capítulo 1 — Nascimento (quem somos)
 1. **Nós mesmos: o nascimento do DigItap** — piloto pronto e privado, 2min54s conferidos (v2 de teste com ensino+CTA, 2min53s, aguardando julgamento de Marcos). Quem somos, autoridade por contribuição, produto = intenção → realização com memória, gargalo honesto do ciclo entre inteligências.
-2. **Quem é TxAI?** — nome falado “Chai”, etimologia dupla com autoria reconhecida, tecnologia originária de Itaperuna sem identidade étnica indígena, soberania em construção.
+2. **Quem é TxAI?** — nome falado “Tchai”, etimologia dupla com autoria reconhecida, tecnologia originária de Itaperuna sem identidade étnica indígena, soberania em construção.
 3. **O futuro tem raízes** — Itaperuna e Rio Muriaé, tecnologia ancestral e originária com hierarquia editorial, hipótese separada de fato.
 
 ### Capítulo 2 — Produto (o que estamos construindo)
