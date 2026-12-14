@@ -1,0 +1,127 @@
+{
+  "data": "2026-12-13",
+  "regra": "produzido != admitido != integrado != aceito; repo público só com direitos verificados",
+  "itens": [
+    {
+      "id": "filme-rico-v1",
+      "path_local": "proposta-inspiracao-rica/transmissao001-inspiracao-rica-revisao.mp4",
+      "sha256": "b38c00086ac53bcbee585909f6c2c5c6a84f98c91a79a1b1c28c536e0c861898",
+      "bytes": 137739545,
+      "origem": "arte original gerada p/ DigItap; inspirações de Marcos como referência, não copiadas",
+      "direitos": "pendente-licenca-projeto",
+      "destino": "drive-03-conteudos",
+      "estado": "produzido",
+      "publicar_repo_publico": false
+    },
+    {
+      "id": "filme-rico-otimizado",
+      "path_local": "proposta-inspiracao-rica/transmissao001-inspiracao-rica-otimizado-revisao.mp4",
+      "sha256": "1b8be3be0531a190b8022fe43de36a85b83d4b331f5c4f2fb18607eeb2b586d3",
+      "bytes": 95682608,
+      "origem": "idem v1 + otimização imagem/fluxo/narrativa",
+      "direitos": "pendente-licenca-projeto",
+      "destino": "drive-03-conteudos",
+      "estado": "produzido-aguardando-julgamento",
+      "publicar_repo_publico": false
+    },
+    {
+      "id": "codigo-filme-rico",
+      "path_local": "proposta-inspiracao-rica/build_filme_rico.py",
+      "sha256": "38e995b21cf05702b7759e03cbc67601ce5de5bca9c27107f862efec22e0c951",
+      "bytes": 11249,
+      "origem": "código nosso",
+      "direitos": "pendente-licenca-projeto",
+      "destino": "repo-candidato",
+      "estado": "produzido",
+      "publicar_repo_publico": false
+    },
+    {
+      "id": "codigo-filme-otimizado",
+      "path_local": "proposta-inspiracao-rica/build_filme_rico_otimizado.py",
+      "sha256": "f4d791720ed1f39ad71082a6af3de1d5c54e85d9cdc0476e49052980d8fb6bd0",
+      "bytes": 12292,
+      "origem": "código nosso",
+      "direitos": "pendente-licenca-projeto",
+      "destino": "repo-candidato",
+      "estado": "produzido",
+      "publicar_repo_publico": false
+    },
+    {
+      "id": "nota-otimizacao",
+      "path_local": "proposta-inspiracao-rica/OTIMIZACAO-2026-12-13.md",
+      "sha256": "6835a55c85ec755045b397b85947fcad16b90f8bd17c4ee40a4ede1123b0098a",
+      "bytes": 1559,
+      "origem": "documento nosso",
+      "direitos": "pendente-licenca-projeto",
+      "destino": "repo-candidato",
+      "estado": "produzido",
+      "publicar_repo_publico": false
+    },
+    {
+      "id": "folha-modelo-txai",
+      "path_local": "txai-ascii-articulado/folha-modelo-txai.png",
+      "sha256": "7977fc382c1dfcc108e4531e3a5fac0b81b619c523f6e077fce55ab3fdcfbea4",
+      "bytes": 2638234,
+      "origem": "arte derivada avatar A aprovado",
+      "direitos": "pendente-licenca-projeto",
+      "destino": "drive-txai-rig-v2",
+      "estado": "produzido",
+      "publicar_repo_publico": false
+    },
+    {
+      "id": "desenho-meio-codigo",
+      "path_local": "proposta-desenho-meio/build_meio_termo.py",
+      "sha256": "360eb94b5337dabbc989033b3896cbd38eaf08847da40f446408fa864bcf8a84",
+      "bytes": 9474,
+      "origem": "código nosso; fotos CC BY-SA citadas nos catálogos",
+      "direitos": "codigo-pendente;fotos-cc-by-sa",
+      "destino": "repo-candidato-codigo",
+      "estado": "produzido",
+      "publicar_repo_publico": false
+    },
+    {
+      "id": "acervo-fotos-melhores-catalogo",
+      "path_local": "acervo-fotos-melhores-2026-12-13/CATALOGO.md",
+      "sha256": "ebe97b2d49f19207639de44a88a5181fcce66f17d9d6374f55da9de682710c2f",
+      "bytes": 2721,
+      "origem": "Wikimedia Commons, licenças por arquivo",
+      "direitos": "cc-by-sa-e-dominio-publico-por-item",
+      "destino": "drive-06-referencias",
+      "estado": "produzido",
+      "publicar_repo_publico": false
+    },
+    {
+      "id": "acervo-itaperuna-puris-catalogo",
+      "path_local": "acervo-fotos-itaperuna-puris-2026-12-13/CATALOGO-LICENCAS.md",
+      "sha256": "e4bc563e747c46e1470ce249b2a4f57386c82bfda6b94fbd9bb8e16f13c62f5d",
+      "bytes": 12498,
+      "origem": "Wikimedia Commons; gravuras séc.XIX domínio público, olhar europeu",
+      "direitos": "cc-by-sa-e-dominio-publico-por-item",
+      "destino": "drive-06-referencias",
+      "estado": "produzido",
+      "publicar_repo_publico": false
+    },
+    {
+      "id": "rig-v2-readme",
+      "path_local": "txai-rig-v2/README.md",
+      "sha256": "836df8b128a8ebc812241aba5a0f30e83f40b24289eaec2a3590ad27bcef37d6",
+      "bytes": 2716,
+      "origem": "documento nosso; Rigby2D só auditoria, código não executado",
+      "direitos": "pendente-licenca-projeto",
+      "destino": "drive-txai-rig-v2",
+      "estado": "produzido",
+      "publicar_repo_publico": false
+    },
+    {
+      "id": "inspiracoes-enviadas-marcos",
+      "path_local": "workspace/user/files/*photo*.jpg",
+      "quantidade": 12,
+      "sha256": null,
+      "origem": "enviadas por Marcos em 2026-12-13; autoria/licença não verificadas",
+      "direitos": "nao-verificado-nao-publicar",
+      "destino": "drive-referencia-restrita-ou-local",
+      "estado": "referencia",
+      "publicar_repo_publico": false
+    }
+  ]
+}
