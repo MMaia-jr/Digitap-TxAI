@@ -10,7 +10,7 @@ produzido ≠ admitido ≠ reproduzido ≠ integrado ≠ aceito. Nenhum item aba
 | Item | Estado |
 | --- | --- |
 | Fundação documental (PR #1, draft) | produzido; aguardando revisão humana |
-| Identidade canônica (Chai, voz A, limites) | produzido nesta proposta |
+| Identidade canônica (Tchai, voz A, limites) | produzido nesta proposta |
 | Manifesto de admissão + hashes | produzido nesta proposta; admissão depende de revisão |
 | Avatar A, matriz ASCII, folha modelo | produzido fora do repo; destino Drive |
 | Rig v1 expressões/loops, guia | produzido fora do repo; não reproduzido sob contrato |
