@@ -1,0 +1,183 @@
+<!doctype html>
+<html lang="pt-BR">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>DigItap — seguir o Rio Muriaé</title>
+<meta name="description" content="Protótipo de território digital navegável: da paisagem ao conhecimento e à ação, seguindo o Rio Muriaé.">
+<style>
+:root{--bg:#040814;--ink:#e8f6ff;--mut:#9db8cc;--cyan:#35e0ff;--mag:#ff3ea5;--gold:#ffd166;--green:#5df2a6;--line:#1d3a52}
+*{box-sizing:border-box}html{scroll-behavior:smooth}body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.55 ui-monospace,SFMono-Regular,Menlo,Consolas,monospace}
+a{color:var(--cyan)}button{font:inherit;cursor:pointer}
+:focus-visible{outline:3px solid var(--gold);outline-offset:3px}
+header{position:fixed;inset:0 0 auto;z-index:5;display:flex;justify-content:space-between;gap:1rem;padding:.8rem 1rem;background:linear-gradient(#040814ee,#04081400)}
+header b span{color:var(--mag)}header nav{display:flex;gap:1rem;flex-wrap:wrap}header a{color:var(--mut);text-decoration:none}
+.hero{min-height:100svh;display:grid;align-content:end;padding:6rem clamp(1rem,5vw,4rem) 3rem;position:relative;overflow:hidden}
+#rio{position:absolute;inset:0;width:100%;height:100%}
+#ancora-rio{position:absolute;z-index:2;transform:translate(-50%,-50%);border:1px solid var(--cyan);border-radius:999px;padding:.15rem .6rem;background:#040814cc;color:var(--cyan);font-size:.78rem;pointer-events:none}
+.hero .copy{position:relative;max-width:42rem;text-shadow:0 2px 18px #000}
+.kicker{color:var(--cyan);letter-spacing:.12em;text-transform:uppercase;font-size:.8rem}
+h1{font-size:clamp(2.2rem,7vw,5rem);line-height:1.02;margin:.4rem 0}h1 em{color:var(--cyan);font-style:normal}
+.lead{color:#d6ecfa;font-size:clamp(1rem,2.4vw,1.25rem);max-width:34rem}
+.cta{display:flex;gap:.8rem;flex-wrap:wrap;margin-top:1.4rem}
+.cta a,.cta button{border:1px solid var(--cyan);border-radius:999px;padding:.75rem 1.1rem;background:#06283acc;color:var(--ink);text-decoration:none}
+.cta .primary{background:var(--mag);border-color:var(--mag);color:#fff;font-weight:700}
+.selo{display:inline-block;border:1px solid var(--line);border-radius:999px;padding:.1rem .55rem;color:var(--mut);font-size:.78rem}
+main{position:relative}
+/* A margem de leitura: o texto nasce da margem do rio, não de cartões. */
+.margem{max-width:46rem;margin:0 auto;padding:5rem clamp(1rem,5vw,2rem);border-left:2px solid transparent;
+ background:linear-gradient(var(--bg),var(--bg)) padding-box,linear-gradient(180deg,var(--cyan),var(--mag),var(--gold)) border-box}
+.margem h2{font-size:clamp(1.6rem,4vw,2.6rem);line-height:1.15}
+.margem p{color:#cfe6f5}.doc{border-left:3px solid var(--gold);padding-left:1rem}
+.arte{border-left:3px solid var(--mag);padding-left:1rem;color:var(--mut)}
+/* Fontes como afluentes: linhas que deságuam no texto. */
+.afluente{display:block;margin:1.2rem 0;padding:.4rem 0 .4rem 1rem;border-left:2px solid var(--cyan);text-decoration:none}
+.afluente small{color:var(--mut);display:block}
+.lacuna{border:1px dashed var(--gold);border-radius:1rem;padding:1rem;color:#ffe9b8}
+/* Ação como travessia: caminhos, não grade de cartões. */
+.travessia{display:grid;gap:0;margin-top:2rem}
+.travessia a{display:flex;justify-content:space-between;gap:1rem;padding:1.1rem .2rem;border-top:1px solid var(--line);text-decoration:none;color:var(--ink)}
+.travessia a:hover,.travessia a:focus-visible{background:#0a1d31}
+.travessia small{color:var(--mut);display:block}.travessia .seta{color:var(--mag);font-size:1.4rem}
+#txai{position:fixed;right:1rem;bottom:1rem;z-index:6;max-width:min(20rem,calc(100vw - 2rem));background:#071426ee;border:1px solid var(--line);border-radius:1rem;padding:.8rem}
+#txai[hidden]{display:none}#txai p{margin:.3rem 0;color:#d6ecfa;font-size:.92rem}
+#txai button{background:none;border:1px solid var(--line);color:var(--mut);border-radius:999px;padding:.2rem .6rem}
+footer{padding:3rem clamp(1rem,5vw,4rem);color:var(--mut);border-top:1px solid var(--line)}
+@media (prefers-reduced-motion:reduce){html{scroll-behavior:auto}}
+</style>
+</head>
+<body>
+<header><b>Dig<span>Itap</span></b><nav aria-label="Território">
+<a href="#panorama">Panorama</a><a href="#conhecimento">Conhecimento</a><a href="#acao">Travessia</a>
+</nav></header>
+
+<section class="hero" id="panorama" aria-label="Paisagem de Itaperuna com o Rio Muriaé">
+<canvas id="rio" aria-hidden="true"></canvas>
+<span id="ancora-rio" aria-hidden="true">◎ Rio Muriaé</span>
+<div class="copy">
+<p class="kicker">Território digital navegável · protótipo</p>
+<h1>Siga o <em>Rio Muriaé</em>.</h1>
+<p class="lead">Explorar o lugar conduz ao conhecimento. Conhecimento conduz a quem pode agir junto.</p>
+<div class="cta">
+<a class="primary" href="#conhecimento" id="seguir">Seguir a correnteza ↓</a>
+<button type="button" id="sem-txai" aria-pressed="false">Explorar sem o TxAI</button>
+</div>
+<p><span class="selo">[arte] paisagem em caracteres, não é mapa</span></p>
+</div>
+</section>
+
+<main>
+<section class="margem" id="conhecimento" tabindex="-1" aria-label="Conhecimento sobre o Rio Muriaé">
+<p class="kicker">Na margem · conhecimento</p>
+<h2>A vida já está conectada</h2>
+<div class="doc">
+<p><span class="selo">natureza: fato documentado</span> <span class="selo">cobertura: documentado neste recorte</span></p>
+<p>O Rio Muriaé atravessa a área urbana de Itaperuna. <span class="selo">natureza: interpretação</span> Ele inspira continuidade entre lugares, tempos e pessoas, sem transformar esta paisagem em mapa georreferenciado.</p>
+</div>
+<p class="arte"><span class="selo">natureza: expressão artística</span> <span class="selo">cobertura: não se aplica</span> A correnteza de caracteres acima é interpretação nossa do território — ponte baixa, casas na margem, arco de conexões. Arte mostra; documento afirma. Não confundimos os dois.</p>
+
+<a class="afluente" href="https://www.itaperuna.rj.gov.br/pmi/uploads/arquivos/secretaria-meio-ambiente/2024/P3_CM_Itaperuna_rev02.pdf" rel="noopener">
+Fonte S16 — Prefeitura de Itaperuna, Caracterização municipal (2023)
+<small>fonte oficial catalogada no DigItap · consultada em 2026-12-10 · abrir o documento ↗</small></a>
+
+<div class="lacuna" role="note">
+<strong>Lacuna visível:</strong> a Memória Viva ainda não foi consultada por este protótipo — ausência de consulta não é busca sem resultado, e nenhuma das duas prova que o conhecimento não exista. Séries de enchentes, biodiversidade e clima também não foram reunidas neste recorte. Não inventamos uma. Quando houver registro autorizado, ele deságua aqui — com fonte, data e guardião.
+</div>
+</section>
+
+<section class="margem" id="acao" tabindex="-1" aria-label="Possibilidades de ação">
+<p class="kicker">Travessia · realização</p>
+<h2>Da margem, para onde?</h2>
+<p>Estes são caminhos existentes na candidata do DigItap, mostrados como destino de uma futura integração. <span class="selo">[em construção] rotas não integradas a este protótipo</span> Nada do que você fez aqui é enviado junto no clique.</p>
+<nav class="travessia" aria-label="Caminhos de ação">
+<a href="/biblioteca-acoes?busca=Rio%20Muria%C3%A9"><span>Aprofundar na Biblioteca de Ações<small>busca textual por “Rio Muriaé” — sem promessa de resultado</small></span><span class="seta">→</span></a>
+<a href="/encontros"><span>Ver necessidades e capacidades em Encontros<small>quem precisa, quem sabe fazer, perto da água ou não</small></span><span class="seta">→</span></a>
+<a href="/meu-espaco"><span>Retomar meu trabalho<small>suas ideias privadas continuam privadas</small></span><span class="seta">→</span></a>
+</nav>
+<p style="margin-top:2rem"><a href="#panorama">↑ Voltar ao panorama</a></p>
+</section>
+</main>
+
+<aside id="txai" aria-label="TxAI, companheiro de visita">
+<strong>TxAI <span style="color:var(--cyan)">· Chai</span></strong>
+<p id="txai-fala">Eu acompanho, mas quem navega é você. Toca em “seguir a correnteza” — ou explora sem mim, o rio não depende de mim.</p>
+<button type="button" id="txai-fechar">silenciar</button>
+</aside>
+
+<footer>
+<p>Protótipo experimental do DigItap — não é o site oficial, não coleta dados, não dispara inferência. Registro e fonte extraídos de <code>src/lib/territory/ascii-public-scene.json</code> da candidata integrada (PR #22 do DigItap), sem revalidação externa nesta passagem. Licença pendente de decisão de Marcos.</p>
+</footer>
+
+<script>
+"use strict";
+const reduzido = matchMedia("(prefers-reduced-motion: reduce)").matches;
+const cv = document.getElementById("rio"), ctx = cv.getContext("2d");
+let W,H,t=0,mergulho=0,alvoMergulho=0,frameAgendado=false;
+const ancora=document.getElementById("ancora-rio");
+/* Âncora explícita do Rio na arte (coordenadas normalizadas da composição),
+   projetada pela câmera corrente. Honestidade geométrica: desenha() ainda
+   rasteriza em coordenadas de tela e alarga a correnteza (morph artístico),
+   sem amostrar o mundo pela inversa da câmera — marcador×fórmula está
+   verificado, marcador×glifo ainda não. Não afirmar marco medido. */
+const ANCORA_RIO={u:0.62,v:0.72};
+function camera(){return{zoom:1+mergulho*1.6,fx:0.5+mergulho*0.12,fy:0.5+mergulho*0.22};}
+function projectAnchor({u,v},{zoom,fx,fy},{width,height}){
+  const x=width*(0.5+zoom*(u-fx)), y=height*(0.5+zoom*(v-fy));
+  return{x,y,visible:x>=0&&x<=width&&y>=0&&y<=height};
+}
+function posicionaAncora(){
+  const r=cv.getBoundingClientRect();
+  const p=projectAnchor(ANCORA_RIO,camera(),{width:r.width,height:r.height});
+  ancora.style.left=p.x+"px"; ancora.style.top=p.y+"px";
+  ancora.style.display=p.visible?"":"none";
+}
+function agendar(){ if(frameAgendado)return; frameAgendado=true;
+  requestAnimationFrame(()=>{frameAgendado=false;desenha();}); }
+function tamanho(){W=cv.width=cv.clientWidth*devicePixelRatio;H=cv.height=cv.clientHeight*devicePixelRatio;}
+addEventListener("resize",()=>{tamanho();posicionaAncora();agendar();});tamanho();
+/* Paisagem mínima em caracteres: céu, arco, margens e o rio fluindo.
+   Ao seguir a correnteza, a câmera mergulha no rio (mergulho 0→1):
+   a paisagem vira correnteza, e a leitura nasce na margem abaixo. */
+function desenha(){
+  t+=reduzido?0:0.016; mergulho+=(alvoMergulho-mergulho)*0.04;
+  ctx.fillStyle="#040814";ctx.fillRect(0,0,W,H);
+  const cel=Math.max(10,W/90), cols=Math.ceil(W/cel), rows=Math.ceil(H/cel);
+  ctx.font=`${cel}px ui-monospace,monospace`;ctx.textBaseline="top";
+  for(let y=0;y<rows;y++)for(let x=0;x<cols;x++){
+    const u=x/cols,v=y/rows;
+    const centro=0.72+0.10*Math.sin(u*5.2)+mergulho*0.18*Math.sin(u*9+t);
+    const d=Math.abs(v-centro), largura=0.05+mergulho*0.30;
+    let ch=null,cor=null;
+    if(d<largura){const f=Math.sin((u*40-t*6)+(v*30));ch=f>0.55?"~":(f>0?".":"-");cor=d<largura*0.4?"#35e0ff":"#1b7fa8";}
+    else if(v>centro+largura&&v<centro+largura+0.03){ch="=";cor="#5df2a6";}
+    else if(v<0.30&&Math.abs(v-(0.30-0.22*Math.sin(u*Math.PI)))<0.012){ch="+";cor="#ff3ea5";}
+    else if(v<0.55&&((x*7+y*13)%97===0)){ch=".";cor="#35506b";}
+    if(ch){ctx.fillStyle=cor;ctx.globalAlpha=0.25+0.75*(1-mergulho*0.35);ctx.fillText(ch,x*cel,y*cel);}
+  }
+  ctx.globalAlpha=1; posicionaAncora();
+  if(!reduzido||Math.abs(alvoMergulho-mergulho)>0.01)agendar();
+}
+desenha();
+const fala=document.getElementById("txai-fala"), caixa=document.getElementById("txai");
+document.getElementById("seguir").addEventListener("click",()=>{
+  alvoMergulho=1; if(reduzido){mergulho=1;} agendar();
+  fala.textContent="Mergulhando com você. Na margem: o que é documento, o que é arte, e o que ainda falta saber.";
+});
+document.getElementById("sem-txai").addEventListener("click",e=>{
+  const sem=caixa.hidden===false; caixa.hidden=sem;
+  e.currentTarget.setAttribute("aria-pressed",String(sem));
+  e.currentTarget.textContent=sem?"Chamar o TxAI de volta":"Explorar sem o TxAI";
+});
+document.getElementById("txai-fechar").addEventListener("click",()=>{caixa.hidden=true;});
+/* Retorno é gesto explícito (link ao panorama), nunca inferido da rolagem:
+   a rolagem suave da entrada não pode cancelar a intenção de mergulhar. */
+document.querySelectorAll('a[href="#panorama"]').forEach(link=>
+  link.addEventListener("click",()=>{
+    alvoMergulho=0;
+    if(reduzido){mergulho=0;}
+    agendar();
+  })
+);
+</script>
+</body>
+</html>

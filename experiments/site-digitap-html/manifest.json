@@ -1,0 +1,16 @@
+{
+  "proposta": "Site DigItap — TxAI Terminal (chatbot de pré-lançamento)",
+  "origem": "Espaço web TxAI Terminal construído no Muse em 2026-12-13, exportado como HTML único a pedido de Marcos Maia",
+  "estado": "proposta experimental; não é o site oficial, não publicado em digitap.com.br",
+  "arquivos": {
+    "index.html": {
+      "bytes": 119563,
+      "sha256": "2644c839d302a922f750297dbe980d272169a2f14d58db54ada8dd2de0d12c01"
+    }
+  },
+  "dependencias_externas": [
+    "Google Fonts (Archivo e JetBrains Mono); sem elas, fontes do sistema"
+  ],
+  "coleta_de_dados": "nenhuma; memória da conversa só durante a visita, sem localStorage, sem envio",
+  "licenca": "pendente de decisão de Marcos; repositório público não concede licença por si só"
+}

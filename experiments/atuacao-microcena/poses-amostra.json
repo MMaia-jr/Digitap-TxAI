@@ -1,0 +1,2454 @@
+{
+  "manifest": {
+    "scene_id": "itaperuna-rio-muriae-matriz-cristo",
+    "narration_id": "transmissao001-seg-01-voz-a-primeiros-12s",
+    "duration_s": 12.0,
+    "fps": 12,
+    "resolution": [
+      1080,
+      1920
+    ],
+    "camera_track": "identica-nas-tres-variantes",
+    "caption": "identica-nas-tres-variantes",
+    "variants": {
+      "a-arte-sozinha": {
+        "presence": "none",
+        "acts_on_scene": false
+      },
+      "b-txai-em-evidencia": {
+        "presence": "evidence",
+        "acts_on_scene": false
+      },
+      "c-txai-atuando": {
+        "presence": "acting",
+        "acts_on_scene": true
+      }
+    },
+    "only_variable": "presenca-e-atuacao-do-txai",
+    "judgment": {
+      "first_judge": "Marcos Maia",
+      "blind_to_hypothesis": true,
+      "criteria_defined_before_showing": [
+        "reconhecimento-do-lugar",
+        "compreensao-da-ideia-central",
+        "desejo-de-continuar-assistindo",
+        "lembranca-do-conteudo-apos-intervalo"
+      ],
+      "volunteers": "somente-com-autorizacao-explicita",
+      "publication": "nao-autorizada-neste-ensaio"
+    },
+    "motion_core_interface": {
+      "path_reserved_to_chatgpt": "txai/motion.py",
+      "status": "interface-esperada-nao-integrada",
+      "expected": "resolver alcance de duas articulacoes e verificar movimento/contato a partir de intencao+alvo"
+    }
+  },
+  "poses": {
+    "a-arte-sozinha": [
+      {
+        "t": 0.0,
+        "variant": "a-arte-sozinha",
+        "presence": "none",
+        "intention": "caminhar-e-observar",
+        "expression": "curiosidade",
+        "root_x": 0.26,
+        "walking": false,
+        "foot_contact": {
+          "left": true,
+          "right": true
+        },
+        "gaze_target": "camera",
+        "gaze_xy": [
+          0.5,
+          0.5
+        ],
+        "hand_r_xy": [
+          0.42,
+          0.78
+        ],
+        "touch": false,
+        "draw_progress": 0.0,
+        "seed_held": true,
+        "camera": {
+          "zoom": 1.0,
+          "focus": [
+            0.5,
+            0.42
+          ]
+        }
+      },
+      {
+        "t": 0.5,
+        "variant": "a-arte-sozinha",
+        "presence": "none",
+        "intention": "caminhar-e-observar",
+        "expression": "curiosidade",
+        "root_x": 0.26,
+        "walking": false,
+        "foot_contact": {
+          "left": true,
+          "right": true
+        },
+        "gaze_target": "camera",
+        "gaze_xy": [
+          0.5,
+          0.5
+        ],
+        "hand_r_xy": [
+          0.42,
+          0.78
+        ],
+        "touch": false,
+        "draw_progress": 0.0,
+        "seed_held": true,
+        "camera": {
+          "zoom": 1.0,
+          "focus": [
+            0.5,
+            0.42
+          ]
+        }
+      },
+      {
+        "t": 1.0,
+        "variant": "a-arte-sozinha",
+        "presence": "none",
+        "intention": "caminhar-e-observar",
+        "expression": "curiosidade",
+        "root_x": 0.26,
+        "walking": false,
+        "foot_contact": {
+          "left": true,
+          "right": true
+        },
+        "gaze_target": "camera",
+        "gaze_xy": [
+          0.5,
+          0.5
+        ],
+        "hand_r_xy": [
+          0.42,
+          0.78
+        ],
+        "touch": false,
+        "draw_progress": 0.0,
+        "seed_held": true,
+        "camera": {
+          "zoom": 1.0,
+          "focus": [
+            0.5,
+            0.42
+          ]
+        }
+      },
+      {
+        "t": 1.5,
+        "variant": "a-arte-sozinha",
+        "presence": "none",
+        "intention": "caminhar-e-observar",
+        "expression": "curiosidade",
+        "root_x": 0.26,
+        "walking": false,
+        "foot_contact": {
+          "left": true,
+          "right": true
+        },
+        "gaze_target": "camera",
+        "gaze_xy": [
+          0.5,
+          0.5
+        ],
+        "hand_r_xy": [
+          0.42,
+          0.78
+        ],
+        "touch": false,
+        "draw_progress": 0.0,
+        "seed_held": true,
+        "camera": {
+          "zoom": 1.0,
+          "focus": [
+            0.5,
+            0.42
+          ]
+        }
+      },
+      {
+        "t": 2.0,
+        "variant": "a-arte-sozinha",
+        "presence": "none",
+        "intention": "caminhar-e-observar",
+        "expression": "curiosidade",
+        "root_x": 0.26,
+        "walking": false,
+        "foot_contact": {
+          "left": true,
+          "right": true
+        },
+        "gaze_target": "camera",
+        "gaze_xy": [
+          0.5,
+          0.5
+        ],
+        "hand_r_xy": [
+          0.42,
+          0.78
+        ],
+        "touch": false,
+        "draw_progress": 0.0,
+        "seed_held": true,
+        "camera": {
+          "zoom": 1.0,
+          "focus": [
+            0.5,
+            0.42
+          ]
+        }
+      },
+      {
+        "t": 2.5,
+        "variant": "a-arte-sozinha",
+        "presence": "none",
+        "intention": "caminhar-e-observar",
+        "expression": "curiosidade",
+        "root_x": 0.26,
+        "walking": false,
+        "foot_contact": {
+          "left": true,
+          "right": true
+        },
+        "gaze_target": "camera",
+        "gaze_xy": [
+          0.5,
+          0.5
+        ],
+        "hand_r_xy": [
+          0.42,
+          0.78
+        ],
+        "touch": false,
+        "draw_progress": 0.0,
+        "seed_held": true,
+        "camera": {
+          "zoom": 1.0,
+          "focus": [
+            0.5,
+            0.42
+          ]
+        }
+      },
+      {
+        "t": 3.0,
+        "variant": "a-arte-sozinha",
+        "presence": "none",
+        "intention": "parar-e-olhar",
+        "expression": "curiosidade",
+        "root_x": 0.26,
+        "walking": false,
+        "foot_contact": {
+          "left": true,
+          "right": true
+        },
+        "gaze_target": "camera",
+        "gaze_xy": [
+          0.5,
+          0.5
+        ],
+        "hand_r_xy": [
+          0.42,
+          0.78
+        ],
+        "touch": false,
+        "draw_progress": 0.0,
+        "seed_held": true,
+        "camera": {
+          "zoom": 1.0,
+          "focus": [
+            0.5,
+            0.42
+          ]
+        }
+      },
+      {
+        "t": 3.5,
+        "variant": "a-arte-sozinha",
+        "presence": "none",
+        "intention": "parar-e-olhar",
+        "expression": "curiosidade",
+        "root_x": 0.26,
+        "walking": false,
+        "foot_contact": {
+          "left": true,
+          "right": true
+        },
+        "gaze_target": "camera",
+        "gaze_xy": [
+          0.5,
+          0.5
+        ],
+        "hand_r_xy": [
+          0.42,
+          0.78
+        ],
+        "touch": false,
+        "draw_progress": 0.0,
+        "seed_held": true,
+        "camera": {
+          "zoom": 1.0,
+          "focus": [
+            0.5,
+            0.42
+          ]
+        }
+      },
+      {
+        "t": 4.0,
+        "variant": "a-arte-sozinha",
+        "presence": "none",
+        "intention": "parar-e-olhar",
+        "expression": "curiosidade",
+        "root_x": 0.26,
+        "walking": false,
+        "foot_contact": {
+          "left": true,
+          "right": true
+        },
+        "gaze_target": "camera",
+        "gaze_xy": [
+          0.5,
+          0.5
+        ],
+        "hand_r_xy": [
+          0.42,
+          0.78
+        ],
+        "touch": false,
+        "draw_progress": 0.0,
+        "seed_held": true,
+        "camera": {
+          "zoom": 1.0,
+          "focus": [
+            0.5,
+            0.42
+          ]
+        }
+      },
+      {
+        "t": 4.5,
+        "variant": "a-arte-sozinha",
+        "presence": "none",
+        "intention": "apontar-e-tocar",
+        "expression": "surpresa",
+        "root_x": 0.26,
+        "walking": false,
+        "foot_contact": {
+          "left": true,
+          "right": true
+        },
+        "gaze_target": "camera",
+        "gaze_xy": [
+          0.5,
+          0.5
+        ],
+        "hand_r_xy": [
+          0.42,
+          0.78
+        ],
+        "touch": false,
+        "draw_progress": 0.0,
+        "seed_held": true,
+        "camera": {
+          "zoom": 1.0,
+          "focus": [
+            0.5,
+            0.42
+          ]
+        }
+      },
+      {
+        "t": 5.0,
+        "variant": "a-arte-sozinha",
+        "presence": "none",
+        "intention": "apontar-e-tocar",
+        "expression": "surpresa",
+        "root_x": 0.26,
+        "walking": false,
+        "foot_contact": {
+          "left": true,
+          "right": true
+        },
+        "gaze_target": "camera",
+        "gaze_xy": [
+          0.5,
+          0.5
+        ],
+        "hand_r_xy": [
+          0.42,
+          0.78
+        ],
+        "touch": false,
+        "draw_progress": 0.0,
+        "seed_held": true,
+        "camera": {
+          "zoom": 1.1944,
+          "focus": [
+            0.5311,
+            0.4148
+          ]
+        }
+      },
+      {
+        "t": 5.5,
+        "variant": "a-arte-sozinha",
+        "presence": "none",
+        "intention": "apontar-e-tocar",
+        "expression": "surpresa",
+        "root_x": 0.26,
+        "walking": false,
+        "foot_contact": {
+          "left": true,
+          "right": true
+        },
+        "gaze_target": "camera",
+        "gaze_xy": [
+          0.5,
+          0.5
+        ],
+        "hand_r_xy": [
+          0.42,
+          0.78
+        ],
+        "touch": false,
+        "draw_progress": 0.0,
+        "seed_held": true,
+        "camera": {
+          "zoom": 1.5556,
+          "focus": [
+            0.5889,
+            0.4052
+          ]
+        }
+      },
+      {
+        "t": 6.0,
+        "variant": "a-arte-sozinha",
+        "presence": "none",
+        "intention": "desenhar-o-rio",
+        "expression": "concentracao",
+        "root_x": 0.26,
+        "walking": false,
+        "foot_contact": {
+          "left": true,
+          "right": true
+        },
+        "gaze_target": "camera",
+        "gaze_xy": [
+          0.5,
+          0.5
+        ],
+        "hand_r_xy": [
+          0.42,
+          0.78
+        ],
+        "touch": false,
+        "draw_progress": 0.0,
+        "seed_held": true,
+        "camera": {
+          "zoom": 1.75,
+          "focus": [
+            0.62,
+            0.4
+          ]
+        }
+      },
+      {
+        "t": 6.5,
+        "variant": "a-arte-sozinha",
+        "presence": "none",
+        "intention": "desenhar-o-rio",
+        "expression": "concentracao",
+        "root_x": 0.26,
+        "walking": false,
+        "foot_contact": {
+          "left": true,
+          "right": true
+        },
+        "gaze_target": "camera",
+        "gaze_xy": [
+          0.5,
+          0.5
+        ],
+        "hand_r_xy": [
+          0.42,
+          0.78
+        ],
+        "touch": false,
+        "draw_progress": 0.0,
+        "seed_held": true,
+        "camera": {
+          "zoom": 1.698,
+          "focus": [
+            0.6023,
+            0.427
+          ]
+        }
+      },
+      {
+        "t": 7.0,
+        "variant": "a-arte-sozinha",
+        "presence": "none",
+        "intention": "desenhar-o-rio",
+        "expression": "concentracao",
+        "root_x": 0.26,
+        "walking": false,
+        "foot_contact": {
+          "left": true,
+          "right": true
+        },
+        "gaze_target": "camera",
+        "gaze_xy": [
+          0.5,
+          0.5
+        ],
+        "hand_r_xy": [
+          0.42,
+          0.78
+        ],
+        "touch": false,
+        "draw_progress": 0.0,
+        "seed_held": true,
+        "camera": {
+          "zoom": 1.574,
+          "focus": [
+            0.5602,
+            0.4915
+          ]
+        }
+      },
+      {
+        "t": 7.5,
+        "variant": "a-arte-sozinha",
+        "presence": "none",
+        "intention": "desenhar-o-rio",
+        "expression": "concentracao",
+        "root_x": 0.26,
+        "walking": false,
+        "foot_contact": {
+          "left": true,
+          "right": true
+        },
+        "gaze_target": "camera",
+        "gaze_xy": [
+          0.5,
+          0.5
+        ],
+        "hand_r_xy": [
+          0.42,
+          0.78
+        ],
+        "touch": false,
+        "draw_progress": 0.0,
+        "seed_held": true,
+        "camera": {
+          "zoom": 1.426,
+          "focus": [
+            0.5098,
+            0.5685
+          ]
+        }
+      },
+      {
+        "t": 8.0,
+        "variant": "a-arte-sozinha",
+        "presence": "none",
+        "intention": "desenhar-o-rio",
+        "expression": "concentracao",
+        "root_x": 0.26,
+        "walking": false,
+        "foot_contact": {
+          "left": true,
+          "right": true
+        },
+        "gaze_target": "camera",
+        "gaze_xy": [
+          0.5,
+          0.5
+        ],
+        "hand_r_xy": [
+          0.42,
+          0.78
+        ],
+        "touch": false,
+        "draw_progress": 0.0,
+        "seed_held": true,
+        "camera": {
+          "zoom": 1.302,
+          "focus": [
+            0.4677,
+            0.633
+          ]
+        }
+      },
+      {
+        "t": 8.5,
+        "variant": "a-arte-sozinha",
+        "presence": "none",
+        "intention": "voltar-a-escuta",
+        "expression": "carinho",
+        "root_x": 0.26,
+        "walking": false,
+        "foot_contact": {
+          "left": true,
+          "right": true
+        },
+        "gaze_target": "camera",
+        "gaze_xy": [
+          0.5,
+          0.5
+        ],
+        "hand_r_xy": [
+          0.42,
+          0.78
+        ],
+        "touch": false,
+        "draw_progress": 0.0,
+        "seed_held": true,
+        "camera": {
+          "zoom": 1.25,
+          "focus": [
+            0.45,
+            0.66
+          ]
+        }
+      },
+      {
+        "t": 9.0,
+        "variant": "a-arte-sozinha",
+        "presence": "none",
+        "intention": "voltar-a-escuta",
+        "expression": "carinho",
+        "root_x": 0.26,
+        "walking": false,
+        "foot_contact": {
+          "left": true,
+          "right": true
+        },
+        "gaze_target": "camera",
+        "gaze_xy": [
+          0.5,
+          0.5
+        ],
+        "hand_r_xy": [
+          0.42,
+          0.78
+        ],
+        "touch": false,
+        "draw_progress": 0.0,
+        "seed_held": true,
+        "camera": {
+          "zoom": 1.2389,
+          "focus": [
+            0.4528,
+            0.6489
+          ]
+        }
+      },
+      {
+        "t": 9.5,
+        "variant": "a-arte-sozinha",
+        "presence": "none",
+        "intention": "voltar-a-escuta",
+        "expression": "carinho",
+        "root_x": 0.26,
+        "walking": false,
+        "foot_contact": {
+          "left": true,
+          "right": true
+        },
+        "gaze_target": "camera",
+        "gaze_xy": [
+          0.5,
+          0.5
+        ],
+        "hand_r_xy": [
+          0.42,
+          0.78
+        ],
+        "touch": false,
+        "draw_progress": 0.0,
+        "seed_held": true,
+        "camera": {
+          "zoom": 1.2103,
+          "focus": [
+            0.4599,
+            0.6203
+          ]
+        }
+      },
+      {
+        "t": 10.0,
+        "variant": "a-arte-sozinha",
+        "presence": "none",
+        "intention": "voltar-a-escuta",
+        "expression": "carinho",
+        "root_x": 0.26,
+        "walking": false,
+        "foot_contact": {
+          "left": true,
+          "right": true
+        },
+        "gaze_target": "camera",
+        "gaze_xy": [
+          0.5,
+          0.5
+        ],
+        "hand_r_xy": [
+          0.42,
+          0.78
+        ],
+        "touch": false,
+        "draw_progress": 0.0,
+        "seed_held": true,
+        "camera": {
+          "zoom": 1.1713,
+          "focus": [
+            0.4697,
+            0.5813
+          ]
+        }
+      },
+      {
+        "t": 10.5,
+        "variant": "a-arte-sozinha",
+        "presence": "none",
+        "intention": "convidar",
+        "expression": "alegria",
+        "root_x": 0.26,
+        "walking": false,
+        "foot_contact": {
+          "left": true,
+          "right": true
+        },
+        "gaze_target": "camera",
+        "gaze_xy": [
+          0.5,
+          0.5
+        ],
+        "hand_r_xy": [
+          0.42,
+          0.78
+        ],
+        "touch": false,
+        "draw_progress": 0.0,
+        "seed_held": true,
+        "camera": {
+          "zoom": 1.1287,
+          "focus": [
+            0.4803,
+            0.5387
+          ]
+        }
+      },
+      {
+        "t": 11.0,
+        "variant": "a-arte-sozinha",
+        "presence": "none",
+        "intention": "convidar",
+        "expression": "alegria",
+        "root_x": 0.26,
+        "walking": false,
+        "foot_contact": {
+          "left": true,
+          "right": true
+        },
+        "gaze_target": "camera",
+        "gaze_xy": [
+          0.5,
+          0.5
+        ],
+        "hand_r_xy": [
+          0.42,
+          0.78
+        ],
+        "touch": false,
+        "draw_progress": 0.0,
+        "seed_held": true,
+        "camera": {
+          "zoom": 1.0897,
+          "focus": [
+            0.4901,
+            0.4997
+          ]
+        }
+      },
+      {
+        "t": 11.5,
+        "variant": "a-arte-sozinha",
+        "presence": "none",
+        "intention": "convidar",
+        "expression": "alegria",
+        "root_x": 0.26,
+        "walking": false,
+        "foot_contact": {
+          "left": true,
+          "right": true
+        },
+        "gaze_target": "camera",
+        "gaze_xy": [
+          0.5,
+          0.5
+        ],
+        "hand_r_xy": [
+          0.42,
+          0.78
+        ],
+        "touch": false,
+        "draw_progress": 0.0,
+        "seed_held": true,
+        "camera": {
+          "zoom": 1.0611,
+          "focus": [
+            0.4972,
+            0.4711
+          ]
+        }
+      },
+      {
+        "t": 12.0,
+        "variant": "a-arte-sozinha",
+        "presence": "none",
+        "intention": "convidar",
+        "expression": "alegria",
+        "root_x": 0.26,
+        "walking": false,
+        "foot_contact": {
+          "left": true,
+          "right": true
+        },
+        "gaze_target": "camera",
+        "gaze_xy": [
+          0.5,
+          0.5
+        ],
+        "hand_r_xy": [
+          0.42,
+          0.78
+        ],
+        "touch": false,
+        "draw_progress": 0.0,
+        "seed_held": true,
+        "camera": {
+          "zoom": 1.05,
+          "focus": [
+            0.5,
+            0.46
+          ]
+        }
+      }
+    ],
+    "b-txai-em-evidencia": [
+      {
+        "t": 0.0,
+        "variant": "b-txai-em-evidencia",
+        "presence": "evidence",
+        "intention": "caminhar-e-observar",
+        "expression": "curiosidade",
+        "root_x": 0.26,
+        "walking": false,
+        "foot_contact": {
+          "left": true,
+          "right": true
+        },
+        "gaze_target": "camera",
+        "gaze_xy": [
+          0.5,
+          0.5
+        ],
+        "hand_r_xy": [
+          0.42,
+          0.78
+        ],
+        "touch": false,
+        "draw_progress": 0.0,
+        "seed_held": true,
+        "camera": {
+          "zoom": 1.0,
+          "focus": [
+            0.5,
+            0.42
+          ]
+        }
+      },
+      {
+        "t": 0.5,
+        "variant": "b-txai-em-evidencia",
+        "presence": "evidence",
+        "intention": "caminhar-e-observar",
+        "expression": "curiosidade",
+        "root_x": 0.26,
+        "walking": false,
+        "foot_contact": {
+          "left": true,
+          "right": true
+        },
+        "gaze_target": "camera",
+        "gaze_xy": [
+          0.5,
+          0.5
+        ],
+        "hand_r_xy": [
+          0.42,
+          0.78
+        ],
+        "touch": false,
+        "draw_progress": 0.0,
+        "seed_held": true,
+        "camera": {
+          "zoom": 1.0,
+          "focus": [
+            0.5,
+            0.42
+          ]
+        }
+      },
+      {
+        "t": 1.0,
+        "variant": "b-txai-em-evidencia",
+        "presence": "evidence",
+        "intention": "caminhar-e-observar",
+        "expression": "curiosidade",
+        "root_x": 0.26,
+        "walking": false,
+        "foot_contact": {
+          "left": true,
+          "right": true
+        },
+        "gaze_target": "camera",
+        "gaze_xy": [
+          0.5,
+          0.5
+        ],
+        "hand_r_xy": [
+          0.42,
+          0.78
+        ],
+        "touch": false,
+        "draw_progress": 0.0,
+        "seed_held": true,
+        "camera": {
+          "zoom": 1.0,
+          "focus": [
+            0.5,
+            0.42
+          ]
+        }
+      },
+      {
+        "t": 1.5,
+        "variant": "b-txai-em-evidencia",
+        "presence": "evidence",
+        "intention": "caminhar-e-observar",
+        "expression": "curiosidade",
+        "root_x": 0.26,
+        "walking": false,
+        "foot_contact": {
+          "left": true,
+          "right": true
+        },
+        "gaze_target": "camera",
+        "gaze_xy": [
+          0.5,
+          0.5
+        ],
+        "hand_r_xy": [
+          0.42,
+          0.78
+        ],
+        "touch": false,
+        "draw_progress": 0.0,
+        "seed_held": true,
+        "camera": {
+          "zoom": 1.0,
+          "focus": [
+            0.5,
+            0.42
+          ]
+        }
+      },
+      {
+        "t": 2.0,
+        "variant": "b-txai-em-evidencia",
+        "presence": "evidence",
+        "intention": "caminhar-e-observar",
+        "expression": "curiosidade",
+        "root_x": 0.26,
+        "walking": false,
+        "foot_contact": {
+          "left": true,
+          "right": true
+        },
+        "gaze_target": "camera",
+        "gaze_xy": [
+          0.5,
+          0.5
+        ],
+        "hand_r_xy": [
+          0.42,
+          0.78
+        ],
+        "touch": false,
+        "draw_progress": 0.0,
+        "seed_held": true,
+        "camera": {
+          "zoom": 1.0,
+          "focus": [
+            0.5,
+            0.42
+          ]
+        }
+      },
+      {
+        "t": 2.5,
+        "variant": "b-txai-em-evidencia",
+        "presence": "evidence",
+        "intention": "caminhar-e-observar",
+        "expression": "curiosidade",
+        "root_x": 0.26,
+        "walking": false,
+        "foot_contact": {
+          "left": true,
+          "right": true
+        },
+        "gaze_target": "camera",
+        "gaze_xy": [
+          0.5,
+          0.5
+        ],
+        "hand_r_xy": [
+          0.42,
+          0.78
+        ],
+        "touch": false,
+        "draw_progress": 0.0,
+        "seed_held": true,
+        "camera": {
+          "zoom": 1.0,
+          "focus": [
+            0.5,
+            0.42
+          ]
+        }
+      },
+      {
+        "t": 3.0,
+        "variant": "b-txai-em-evidencia",
+        "presence": "evidence",
+        "intention": "parar-e-olhar",
+        "expression": "curiosidade",
+        "root_x": 0.26,
+        "walking": false,
+        "foot_contact": {
+          "left": true,
+          "right": true
+        },
+        "gaze_target": "camera",
+        "gaze_xy": [
+          0.5,
+          0.5
+        ],
+        "hand_r_xy": [
+          0.42,
+          0.78
+        ],
+        "touch": false,
+        "draw_progress": 0.0,
+        "seed_held": true,
+        "camera": {
+          "zoom": 1.0,
+          "focus": [
+            0.5,
+            0.42
+          ]
+        }
+      },
+      {
+        "t": 3.5,
+        "variant": "b-txai-em-evidencia",
+        "presence": "evidence",
+        "intention": "parar-e-olhar",
+        "expression": "curiosidade",
+        "root_x": 0.26,
+        "walking": false,
+        "foot_contact": {
+          "left": true,
+          "right": true
+        },
+        "gaze_target": "camera",
+        "gaze_xy": [
+          0.5,
+          0.5
+        ],
+        "hand_r_xy": [
+          0.42,
+          0.78
+        ],
+        "touch": false,
+        "draw_progress": 0.0,
+        "seed_held": true,
+        "camera": {
+          "zoom": 1.0,
+          "focus": [
+            0.5,
+            0.42
+          ]
+        }
+      },
+      {
+        "t": 4.0,
+        "variant": "b-txai-em-evidencia",
+        "presence": "evidence",
+        "intention": "parar-e-olhar",
+        "expression": "curiosidade",
+        "root_x": 0.26,
+        "walking": false,
+        "foot_contact": {
+          "left": true,
+          "right": true
+        },
+        "gaze_target": "camera",
+        "gaze_xy": [
+          0.5,
+          0.5
+        ],
+        "hand_r_xy": [
+          0.42,
+          0.78
+        ],
+        "touch": false,
+        "draw_progress": 0.0,
+        "seed_held": true,
+        "camera": {
+          "zoom": 1.0,
+          "focus": [
+            0.5,
+            0.42
+          ]
+        }
+      },
+      {
+        "t": 4.5,
+        "variant": "b-txai-em-evidencia",
+        "presence": "evidence",
+        "intention": "apontar-e-tocar",
+        "expression": "surpresa",
+        "root_x": 0.26,
+        "walking": false,
+        "foot_contact": {
+          "left": true,
+          "right": true
+        },
+        "gaze_target": "camera",
+        "gaze_xy": [
+          0.5,
+          0.5
+        ],
+        "hand_r_xy": [
+          0.42,
+          0.78
+        ],
+        "touch": false,
+        "draw_progress": 0.0,
+        "seed_held": true,
+        "camera": {
+          "zoom": 1.0,
+          "focus": [
+            0.5,
+            0.42
+          ]
+        }
+      },
+      {
+        "t": 5.0,
+        "variant": "b-txai-em-evidencia",
+        "presence": "evidence",
+        "intention": "apontar-e-tocar",
+        "expression": "surpresa",
+        "root_x": 0.26,
+        "walking": false,
+        "foot_contact": {
+          "left": true,
+          "right": true
+        },
+        "gaze_target": "camera",
+        "gaze_xy": [
+          0.5,
+          0.5
+        ],
+        "hand_r_xy": [
+          0.42,
+          0.78
+        ],
+        "touch": false,
+        "draw_progress": 0.0,
+        "seed_held": true,
+        "camera": {
+          "zoom": 1.1944,
+          "focus": [
+            0.5311,
+            0.4148
+          ]
+        }
+      },
+      {
+        "t": 5.5,
+        "variant": "b-txai-em-evidencia",
+        "presence": "evidence",
+        "intention": "apontar-e-tocar",
+        "expression": "surpresa",
+        "root_x": 0.26,
+        "walking": false,
+        "foot_contact": {
+          "left": true,
+          "right": true
+        },
+        "gaze_target": "camera",
+        "gaze_xy": [
+          0.5,
+          0.5
+        ],
+        "hand_r_xy": [
+          0.42,
+          0.78
+        ],
+        "touch": false,
+        "draw_progress": 0.0,
+        "seed_held": true,
+        "camera": {
+          "zoom": 1.5556,
+          "focus": [
+            0.5889,
+            0.4052
+          ]
+        }
+      },
+      {
+        "t": 6.0,
+        "variant": "b-txai-em-evidencia",
+        "presence": "evidence",
+        "intention": "desenhar-o-rio",
+        "expression": "concentracao",
+        "root_x": 0.26,
+        "walking": false,
+        "foot_contact": {
+          "left": true,
+          "right": true
+        },
+        "gaze_target": "camera",
+        "gaze_xy": [
+          0.5,
+          0.5
+        ],
+        "hand_r_xy": [
+          0.42,
+          0.78
+        ],
+        "touch": false,
+        "draw_progress": 0.0,
+        "seed_held": true,
+        "camera": {
+          "zoom": 1.75,
+          "focus": [
+            0.62,
+            0.4
+          ]
+        }
+      },
+      {
+        "t": 6.5,
+        "variant": "b-txai-em-evidencia",
+        "presence": "evidence",
+        "intention": "desenhar-o-rio",
+        "expression": "concentracao",
+        "root_x": 0.26,
+        "walking": false,
+        "foot_contact": {
+          "left": true,
+          "right": true
+        },
+        "gaze_target": "camera",
+        "gaze_xy": [
+          0.5,
+          0.5
+        ],
+        "hand_r_xy": [
+          0.42,
+          0.78
+        ],
+        "touch": false,
+        "draw_progress": 0.0,
+        "seed_held": true,
+        "camera": {
+          "zoom": 1.698,
+          "focus": [
+            0.6023,
+            0.427
+          ]
+        }
+      },
+      {
+        "t": 7.0,
+        "variant": "b-txai-em-evidencia",
+        "presence": "evidence",
+        "intention": "desenhar-o-rio",
+        "expression": "concentracao",
+        "root_x": 0.26,
+        "walking": false,
+        "foot_contact": {
+          "left": true,
+          "right": true
+        },
+        "gaze_target": "camera",
+        "gaze_xy": [
+          0.5,
+          0.5
+        ],
+        "hand_r_xy": [
+          0.42,
+          0.78
+        ],
+        "touch": false,
+        "draw_progress": 0.0,
+        "seed_held": true,
+        "camera": {
+          "zoom": 1.574,
+          "focus": [
+            0.5602,
+            0.4915
+          ]
+        }
+      },
+      {
+        "t": 7.5,
+        "variant": "b-txai-em-evidencia",
+        "presence": "evidence",
+        "intention": "desenhar-o-rio",
+        "expression": "concentracao",
+        "root_x": 0.26,
+        "walking": false,
+        "foot_contact": {
+          "left": true,
+          "right": true
+        },
+        "gaze_target": "camera",
+        "gaze_xy": [
+          0.5,
+          0.5
+        ],
+        "hand_r_xy": [
+          0.42,
+          0.78
+        ],
+        "touch": false,
+        "draw_progress": 0.0,
+        "seed_held": true,
+        "camera": {
+          "zoom": 1.426,
+          "focus": [
+            0.5098,
+            0.5685
+          ]
+        }
+      },
+      {
+        "t": 8.0,
+        "variant": "b-txai-em-evidencia",
+        "presence": "evidence",
+        "intention": "desenhar-o-rio",
+        "expression": "concentracao",
+        "root_x": 0.26,
+        "walking": false,
+        "foot_contact": {
+          "left": true,
+          "right": true
+        },
+        "gaze_target": "camera",
+        "gaze_xy": [
+          0.5,
+          0.5
+        ],
+        "hand_r_xy": [
+          0.42,
+          0.78
+        ],
+        "touch": false,
+        "draw_progress": 0.0,
+        "seed_held": true,
+        "camera": {
+          "zoom": 1.302,
+          "focus": [
+            0.4677,
+            0.633
+          ]
+        }
+      },
+      {
+        "t": 8.5,
+        "variant": "b-txai-em-evidencia",
+        "presence": "evidence",
+        "intention": "voltar-a-escuta",
+        "expression": "carinho",
+        "root_x": 0.26,
+        "walking": false,
+        "foot_contact": {
+          "left": true,
+          "right": true
+        },
+        "gaze_target": "camera",
+        "gaze_xy": [
+          0.5,
+          0.5
+        ],
+        "hand_r_xy": [
+          0.42,
+          0.78
+        ],
+        "touch": false,
+        "draw_progress": 0.0,
+        "seed_held": true,
+        "camera": {
+          "zoom": 1.25,
+          "focus": [
+            0.45,
+            0.66
+          ]
+        }
+      },
+      {
+        "t": 9.0,
+        "variant": "b-txai-em-evidencia",
+        "presence": "evidence",
+        "intention": "voltar-a-escuta",
+        "expression": "carinho",
+        "root_x": 0.26,
+        "walking": false,
+        "foot_contact": {
+          "left": true,
+          "right": true
+        },
+        "gaze_target": "camera",
+        "gaze_xy": [
+          0.5,
+          0.5
+        ],
+        "hand_r_xy": [
+          0.42,
+          0.78
+        ],
+        "touch": false,
+        "draw_progress": 0.0,
+        "seed_held": true,
+        "camera": {
+          "zoom": 1.2389,
+          "focus": [
+            0.4528,
+            0.6489
+          ]
+        }
+      },
+      {
+        "t": 9.5,
+        "variant": "b-txai-em-evidencia",
+        "presence": "evidence",
+        "intention": "voltar-a-escuta",
+        "expression": "carinho",
+        "root_x": 0.26,
+        "walking": false,
+        "foot_contact": {
+          "left": true,
+          "right": true
+        },
+        "gaze_target": "camera",
+        "gaze_xy": [
+          0.5,
+          0.5
+        ],
+        "hand_r_xy": [
+          0.42,
+          0.78
+        ],
+        "touch": false,
+        "draw_progress": 0.0,
+        "seed_held": true,
+        "camera": {
+          "zoom": 1.2103,
+          "focus": [
+            0.4599,
+            0.6203
+          ]
+        }
+      },
+      {
+        "t": 10.0,
+        "variant": "b-txai-em-evidencia",
+        "presence": "evidence",
+        "intention": "voltar-a-escuta",
+        "expression": "carinho",
+        "root_x": 0.26,
+        "walking": false,
+        "foot_contact": {
+          "left": true,
+          "right": true
+        },
+        "gaze_target": "camera",
+        "gaze_xy": [
+          0.5,
+          0.5
+        ],
+        "hand_r_xy": [
+          0.42,
+          0.78
+        ],
+        "touch": false,
+        "draw_progress": 0.0,
+        "seed_held": true,
+        "camera": {
+          "zoom": 1.1713,
+          "focus": [
+            0.4697,
+            0.5813
+          ]
+        }
+      },
+      {
+        "t": 10.5,
+        "variant": "b-txai-em-evidencia",
+        "presence": "evidence",
+        "intention": "convidar",
+        "expression": "alegria",
+        "root_x": 0.26,
+        "walking": false,
+        "foot_contact": {
+          "left": true,
+          "right": true
+        },
+        "gaze_target": "camera",
+        "gaze_xy": [
+          0.5,
+          0.5
+        ],
+        "hand_r_xy": [
+          0.42,
+          0.78
+        ],
+        "touch": false,
+        "draw_progress": 0.0,
+        "seed_held": true,
+        "camera": {
+          "zoom": 1.1287,
+          "focus": [
+            0.4803,
+            0.5387
+          ]
+        }
+      },
+      {
+        "t": 11.0,
+        "variant": "b-txai-em-evidencia",
+        "presence": "evidence",
+        "intention": "convidar",
+        "expression": "alegria",
+        "root_x": 0.26,
+        "walking": false,
+        "foot_contact": {
+          "left": true,
+          "right": true
+        },
+        "gaze_target": "camera",
+        "gaze_xy": [
+          0.5,
+          0.5
+        ],
+        "hand_r_xy": [
+          0.42,
+          0.78
+        ],
+        "touch": false,
+        "draw_progress": 0.0,
+        "seed_held": true,
+        "camera": {
+          "zoom": 1.0897,
+          "focus": [
+            0.4901,
+            0.4997
+          ]
+        }
+      },
+      {
+        "t": 11.5,
+        "variant": "b-txai-em-evidencia",
+        "presence": "evidence",
+        "intention": "convidar",
+        "expression": "alegria",
+        "root_x": 0.26,
+        "walking": false,
+        "foot_contact": {
+          "left": true,
+          "right": true
+        },
+        "gaze_target": "camera",
+        "gaze_xy": [
+          0.5,
+          0.5
+        ],
+        "hand_r_xy": [
+          0.42,
+          0.78
+        ],
+        "touch": false,
+        "draw_progress": 0.0,
+        "seed_held": true,
+        "camera": {
+          "zoom": 1.0611,
+          "focus": [
+            0.4972,
+            0.4711
+          ]
+        }
+      },
+      {
+        "t": 12.0,
+        "variant": "b-txai-em-evidencia",
+        "presence": "evidence",
+        "intention": "convidar",
+        "expression": "alegria",
+        "root_x": 0.26,
+        "walking": false,
+        "foot_contact": {
+          "left": true,
+          "right": true
+        },
+        "gaze_target": "camera",
+        "gaze_xy": [
+          0.5,
+          0.5
+        ],
+        "hand_r_xy": [
+          0.42,
+          0.78
+        ],
+        "touch": false,
+        "draw_progress": 0.0,
+        "seed_held": true,
+        "camera": {
+          "zoom": 1.05,
+          "focus": [
+            0.5,
+            0.46
+          ]
+        }
+      }
+    ],
+    "c-txai-atuando": [
+      {
+        "t": 0.0,
+        "variant": "c-txai-atuando",
+        "presence": "acting",
+        "intention": "caminhar-e-observar",
+        "expression": "curiosidade",
+        "root_x": 0.08,
+        "walking": true,
+        "foot_contact": {
+          "left": true,
+          "right": false
+        },
+        "gaze_target": "territorio",
+        "gaze_xy": [
+          0.5,
+          0.42
+        ],
+        "hand_r_xy": [
+          0.24,
+          0.78
+        ],
+        "touch": false,
+        "draw_progress": 0.0,
+        "seed_held": true,
+        "camera": {
+          "zoom": 1.0,
+          "focus": [
+            0.5,
+            0.42
+          ]
+        }
+      },
+      {
+        "t": 0.5,
+        "variant": "c-txai-atuando",
+        "presence": "acting",
+        "intention": "caminhar-e-observar",
+        "expression": "curiosidade",
+        "root_x": 0.0993,
+        "walking": true,
+        "foot_contact": {
+          "left": false,
+          "right": true
+        },
+        "gaze_target": "territorio",
+        "gaze_xy": [
+          0.5,
+          0.42
+        ],
+        "hand_r_xy": [
+          0.2593,
+          0.78
+        ],
+        "touch": false,
+        "draw_progress": 0.0,
+        "seed_held": true,
+        "camera": {
+          "zoom": 1.0,
+          "focus": [
+            0.5,
+            0.42
+          ]
+        }
+      },
+      {
+        "t": 1.0,
+        "variant": "c-txai-atuando",
+        "presence": "acting",
+        "intention": "caminhar-e-observar",
+        "expression": "curiosidade",
+        "root_x": 0.1474,
+        "walking": true,
+        "foot_contact": {
+          "left": true,
+          "right": false
+        },
+        "gaze_target": "territorio",
+        "gaze_xy": [
+          0.5,
+          0.42
+        ],
+        "hand_r_xy": [
+          0.3074,
+          0.78
+        ],
+        "touch": false,
+        "draw_progress": 0.0,
+        "seed_held": true,
+        "camera": {
+          "zoom": 1.0,
+          "focus": [
+            0.5,
+            0.42
+          ]
+        }
+      },
+      {
+        "t": 1.5,
+        "variant": "c-txai-atuando",
+        "presence": "acting",
+        "intention": "caminhar-e-observar",
+        "expression": "curiosidade",
+        "root_x": 0.21,
+        "walking": true,
+        "foot_contact": {
+          "left": false,
+          "right": true
+        },
+        "gaze_target": "territorio",
+        "gaze_xy": [
+          0.5,
+          0.42
+        ],
+        "hand_r_xy": [
+          0.37,
+          0.78
+        ],
+        "touch": false,
+        "draw_progress": 0.0,
+        "seed_held": true,
+        "camera": {
+          "zoom": 1.0,
+          "focus": [
+            0.5,
+            0.42
+          ]
+        }
+      },
+      {
+        "t": 2.0,
+        "variant": "c-txai-atuando",
+        "presence": "acting",
+        "intention": "caminhar-e-observar",
+        "expression": "curiosidade",
+        "root_x": 0.2726,
+        "walking": true,
+        "foot_contact": {
+          "left": true,
+          "right": false
+        },
+        "gaze_target": "territorio",
+        "gaze_xy": [
+          0.5,
+          0.42
+        ],
+        "hand_r_xy": [
+          0.4326,
+          0.78
+        ],
+        "touch": false,
+        "draw_progress": 0.0,
+        "seed_held": true,
+        "camera": {
+          "zoom": 1.0,
+          "focus": [
+            0.5,
+            0.42
+          ]
+        }
+      },
+      {
+        "t": 2.5,
+        "variant": "c-txai-atuando",
+        "presence": "acting",
+        "intention": "caminhar-e-observar",
+        "expression": "curiosidade",
+        "root_x": 0.3207,
+        "walking": true,
+        "foot_contact": {
+          "left": false,
+          "right": true
+        },
+        "gaze_target": "territorio",
+        "gaze_xy": [
+          0.5,
+          0.42
+        ],
+        "hand_r_xy": [
+          0.4807,
+          0.78
+        ],
+        "touch": false,
+        "draw_progress": 0.0,
+        "seed_held": true,
+        "camera": {
+          "zoom": 1.0,
+          "focus": [
+            0.5,
+            0.42
+          ]
+        }
+      },
+      {
+        "t": 3.0,
+        "variant": "c-txai-atuando",
+        "presence": "acting",
+        "intention": "parar-e-olhar",
+        "expression": "curiosidade",
+        "root_x": 0.34,
+        "walking": false,
+        "foot_contact": {
+          "left": true,
+          "right": true
+        },
+        "gaze_target": "matriz",
+        "gaze_xy": [
+          0.62,
+          0.4
+        ],
+        "hand_r_xy": [
+          0.5,
+          0.78
+        ],
+        "touch": false,
+        "draw_progress": 0.0,
+        "seed_held": true,
+        "camera": {
+          "zoom": 1.0,
+          "focus": [
+            0.5,
+            0.42
+          ]
+        }
+      },
+      {
+        "t": 3.5,
+        "variant": "c-txai-atuando",
+        "presence": "acting",
+        "intention": "parar-e-olhar",
+        "expression": "curiosidade",
+        "root_x": 0.34,
+        "walking": false,
+        "foot_contact": {
+          "left": true,
+          "right": true
+        },
+        "gaze_target": "matriz",
+        "gaze_xy": [
+          0.62,
+          0.4
+        ],
+        "hand_r_xy": [
+          0.5,
+          0.78
+        ],
+        "touch": false,
+        "draw_progress": 0.0,
+        "seed_held": true,
+        "camera": {
+          "zoom": 1.0,
+          "focus": [
+            0.5,
+            0.42
+          ]
+        }
+      },
+      {
+        "t": 4.0,
+        "variant": "c-txai-atuando",
+        "presence": "acting",
+        "intention": "parar-e-olhar",
+        "expression": "curiosidade",
+        "root_x": 0.34,
+        "walking": false,
+        "foot_contact": {
+          "left": true,
+          "right": true
+        },
+        "gaze_target": "matriz",
+        "gaze_xy": [
+          0.62,
+          0.4
+        ],
+        "hand_r_xy": [
+          0.5,
+          0.78
+        ],
+        "touch": false,
+        "draw_progress": 0.0,
+        "seed_held": true,
+        "camera": {
+          "zoom": 1.0,
+          "focus": [
+            0.5,
+            0.42
+          ]
+        }
+      },
+      {
+        "t": 4.5,
+        "variant": "c-txai-atuando",
+        "presence": "acting",
+        "intention": "apontar-e-tocar",
+        "expression": "surpresa",
+        "root_x": 0.34,
+        "walking": false,
+        "foot_contact": {
+          "left": true,
+          "right": true
+        },
+        "gaze_target": "matriz",
+        "gaze_xy": [
+          0.62,
+          0.4
+        ],
+        "hand_r_xy": [
+          0.62,
+          0.4
+        ],
+        "touch": true,
+        "draw_progress": 0.0,
+        "seed_held": true,
+        "camera": {
+          "zoom": 1.0,
+          "focus": [
+            0.5,
+            0.42
+          ]
+        }
+      },
+      {
+        "t": 5.0,
+        "variant": "c-txai-atuando",
+        "presence": "acting",
+        "intention": "apontar-e-tocar",
+        "expression": "surpresa",
+        "root_x": 0.34,
+        "walking": false,
+        "foot_contact": {
+          "left": true,
+          "right": true
+        },
+        "gaze_target": "matriz",
+        "gaze_xy": [
+          0.62,
+          0.4
+        ],
+        "hand_r_xy": [
+          0.62,
+          0.4
+        ],
+        "touch": true,
+        "draw_progress": 0.0,
+        "seed_held": true,
+        "camera": {
+          "zoom": 1.1944,
+          "focus": [
+            0.5311,
+            0.4148
+          ]
+        }
+      },
+      {
+        "t": 5.5,
+        "variant": "c-txai-atuando",
+        "presence": "acting",
+        "intention": "apontar-e-tocar",
+        "expression": "surpresa",
+        "root_x": 0.34,
+        "walking": false,
+        "foot_contact": {
+          "left": true,
+          "right": true
+        },
+        "gaze_target": "matriz",
+        "gaze_xy": [
+          0.62,
+          0.4
+        ],
+        "hand_r_xy": [
+          0.62,
+          0.4
+        ],
+        "touch": true,
+        "draw_progress": 0.0,
+        "seed_held": true,
+        "camera": {
+          "zoom": 1.5556,
+          "focus": [
+            0.5889,
+            0.4052
+          ]
+        }
+      },
+      {
+        "t": 6.0,
+        "variant": "c-txai-atuando",
+        "presence": "acting",
+        "intention": "desenhar-o-rio",
+        "expression": "concentracao",
+        "root_x": 0.34,
+        "walking": false,
+        "foot_contact": {
+          "left": true,
+          "right": true
+        },
+        "gaze_target": "rio-muriae",
+        "gaze_xy": [
+          0.45,
+          0.72
+        ],
+        "hand_r_xy": [
+          0.5,
+          0.78
+        ],
+        "touch": false,
+        "draw_progress": 0.0,
+        "seed_held": true,
+        "camera": {
+          "zoom": 1.75,
+          "focus": [
+            0.62,
+            0.4
+          ]
+        }
+      },
+      {
+        "t": 6.5,
+        "variant": "c-txai-atuando",
+        "presence": "acting",
+        "intention": "desenhar-o-rio",
+        "expression": "concentracao",
+        "root_x": 0.34,
+        "walking": false,
+        "foot_contact": {
+          "left": true,
+          "right": true
+        },
+        "gaze_target": "rio-muriae",
+        "gaze_xy": [
+          0.45,
+          0.72
+        ],
+        "hand_r_xy": [
+          0.5867,
+          0.5677
+        ],
+        "touch": false,
+        "draw_progress": 0.104,
+        "seed_held": true,
+        "camera": {
+          "zoom": 1.698,
+          "focus": [
+            0.6023,
+            0.427
+          ]
+        }
+      },
+      {
+        "t": 7.0,
+        "variant": "c-txai-atuando",
+        "presence": "acting",
+        "intention": "desenhar-o-rio",
+        "expression": "concentracao",
+        "root_x": 0.34,
+        "walking": false,
+        "foot_contact": {
+          "left": true,
+          "right": true
+        },
+        "gaze_target": "rio-muriae",
+        "gaze_xy": [
+          0.45,
+          0.72
+        ],
+        "hand_r_xy": [
+          0.5074,
+          0.6098
+        ],
+        "touch": false,
+        "draw_progress": 0.352,
+        "seed_held": true,
+        "camera": {
+          "zoom": 1.574,
+          "focus": [
+            0.5602,
+            0.4915
+          ]
+        }
+      },
+      {
+        "t": 7.5,
+        "variant": "c-txai-atuando",
+        "presence": "acting",
+        "intention": "desenhar-o-rio",
+        "expression": "concentracao",
+        "root_x": 0.34,
+        "walking": false,
+        "foot_contact": {
+          "left": true,
+          "right": true
+        },
+        "gaze_target": "rio-muriae",
+        "gaze_xy": [
+          0.45,
+          0.72
+        ],
+        "hand_r_xy": [
+          0.4126,
+          0.6602
+        ],
+        "touch": false,
+        "draw_progress": 0.648,
+        "seed_held": true,
+        "camera": {
+          "zoom": 1.426,
+          "focus": [
+            0.5098,
+            0.5685
+          ]
+        }
+      },
+      {
+        "t": 8.0,
+        "variant": "c-txai-atuando",
+        "presence": "acting",
+        "intention": "desenhar-o-rio",
+        "expression": "concentracao",
+        "root_x": 0.34,
+        "walking": false,
+        "foot_contact": {
+          "left": true,
+          "right": true
+        },
+        "gaze_target": "rio-muriae",
+        "gaze_xy": [
+          0.45,
+          0.72
+        ],
+        "hand_r_xy": [
+          0.3333,
+          0.7023
+        ],
+        "touch": false,
+        "draw_progress": 0.896,
+        "seed_held": true,
+        "camera": {
+          "zoom": 1.302,
+          "focus": [
+            0.4677,
+            0.633
+          ]
+        }
+      },
+      {
+        "t": 8.5,
+        "variant": "c-txai-atuando",
+        "presence": "acting",
+        "intention": "voltar-a-escuta",
+        "expression": "carinho",
+        "root_x": 0.34,
+        "walking": true,
+        "foot_contact": {
+          "left": true,
+          "right": false
+        },
+        "gaze_target": "camera",
+        "gaze_xy": [
+          0.5,
+          0.5
+        ],
+        "hand_r_xy": [
+          0.5,
+          0.78
+        ],
+        "touch": false,
+        "draw_progress": 0.0,
+        "seed_held": true,
+        "camera": {
+          "zoom": 1.25,
+          "focus": [
+            0.45,
+            0.66
+          ]
+        }
+      },
+      {
+        "t": 9.0,
+        "variant": "c-txai-atuando",
+        "presence": "acting",
+        "intention": "voltar-a-escuta",
+        "expression": "carinho",
+        "root_x": 0.3275,
+        "walking": true,
+        "foot_contact": {
+          "left": true,
+          "right": false
+        },
+        "gaze_target": "camera",
+        "gaze_xy": [
+          0.5,
+          0.5
+        ],
+        "hand_r_xy": [
+          0.4875,
+          0.78
+        ],
+        "touch": false,
+        "draw_progress": 0.0,
+        "seed_held": true,
+        "camera": {
+          "zoom": 1.2389,
+          "focus": [
+            0.4528,
+            0.6489
+          ]
+        }
+      },
+      {
+        "t": 9.5,
+        "variant": "c-txai-atuando",
+        "presence": "acting",
+        "intention": "voltar-a-escuta",
+        "expression": "carinho",
+        "root_x": 0.3,
+        "walking": false,
+        "foot_contact": {
+          "left": true,
+          "right": true
+        },
+        "gaze_target": "camera",
+        "gaze_xy": [
+          0.5,
+          0.5
+        ],
+        "hand_r_xy": [
+          0.46,
+          0.78
+        ],
+        "touch": false,
+        "draw_progress": 0.0,
+        "seed_held": true,
+        "camera": {
+          "zoom": 1.2103,
+          "focus": [
+            0.4599,
+            0.6203
+          ]
+        }
+      },
+      {
+        "t": 10.0,
+        "variant": "c-txai-atuando",
+        "presence": "acting",
+        "intention": "voltar-a-escuta",
+        "expression": "carinho",
+        "root_x": 0.2725,
+        "walking": false,
+        "foot_contact": {
+          "left": true,
+          "right": true
+        },
+        "gaze_target": "camera",
+        "gaze_xy": [
+          0.5,
+          0.5
+        ],
+        "hand_r_xy": [
+          0.4325,
+          0.78
+        ],
+        "touch": false,
+        "draw_progress": 0.0,
+        "seed_held": true,
+        "camera": {
+          "zoom": 1.1713,
+          "focus": [
+            0.4697,
+            0.5813
+          ]
+        }
+      },
+      {
+        "t": 10.5,
+        "variant": "c-txai-atuando",
+        "presence": "acting",
+        "intention": "convidar",
+        "expression": "alegria",
+        "root_x": 0.26,
+        "walking": false,
+        "foot_contact": {
+          "left": true,
+          "right": true
+        },
+        "gaze_target": "camera",
+        "gaze_xy": [
+          0.5,
+          0.5
+        ],
+        "hand_r_xy": [
+          0.42,
+          0.78
+        ],
+        "touch": false,
+        "draw_progress": 0.0,
+        "seed_held": true,
+        "camera": {
+          "zoom": 1.1287,
+          "focus": [
+            0.4803,
+            0.5387
+          ]
+        }
+      },
+      {
+        "t": 11.0,
+        "variant": "c-txai-atuando",
+        "presence": "acting",
+        "intention": "convidar",
+        "expression": "alegria",
+        "root_x": 0.26,
+        "walking": false,
+        "foot_contact": {
+          "left": true,
+          "right": true
+        },
+        "gaze_target": "camera",
+        "gaze_xy": [
+          0.5,
+          0.5
+        ],
+        "hand_r_xy": [
+          0.42,
+          0.78
+        ],
+        "touch": false,
+        "draw_progress": 0.0,
+        "seed_held": true,
+        "camera": {
+          "zoom": 1.0897,
+          "focus": [
+            0.4901,
+            0.4997
+          ]
+        }
+      },
+      {
+        "t": 11.5,
+        "variant": "c-txai-atuando",
+        "presence": "acting",
+        "intention": "convidar",
+        "expression": "alegria",
+        "root_x": 0.26,
+        "walking": false,
+        "foot_contact": {
+          "left": true,
+          "right": true
+        },
+        "gaze_target": "camera",
+        "gaze_xy": [
+          0.5,
+          0.5
+        ],
+        "hand_r_xy": [
+          0.42,
+          0.78
+        ],
+        "touch": false,
+        "draw_progress": 0.0,
+        "seed_held": true,
+        "camera": {
+          "zoom": 1.0611,
+          "focus": [
+            0.4972,
+            0.4711
+          ]
+        }
+      },
+      {
+        "t": 12.0,
+        "variant": "c-txai-atuando",
+        "presence": "acting",
+        "intention": "convidar",
+        "expression": "alegria",
+        "root_x": 0.26,
+        "walking": false,
+        "foot_contact": {
+          "left": true,
+          "right": true
+        },
+        "gaze_target": "camera",
+        "gaze_xy": [
+          0.5,
+          0.5
+        ],
+        "hand_r_xy": [
+          0.42,
+          0.78
+        ],
+        "touch": false,
+        "draw_progress": 0.0,
+        "seed_held": true,
+        "camera": {
+          "zoom": 1.05,
+          "focus": [
+            0.5,
+            0.46
+          ]
+        }
+      }
+    ]
+  }
+}

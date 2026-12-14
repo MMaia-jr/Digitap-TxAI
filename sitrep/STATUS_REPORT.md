@@ -3,27 +3,19 @@
 
 Data de referência: 13/12/2026.
 
-## Estado verificado na abertura da fundação
+## Estados
 
-- Repositório público `MMaia-jr/Digitap-TxAI`, branch padrão `main`.
-- Baseline remoto: [407d4de](https://github.com/MMaia-jr/Digitap-TxAI/commit/407d4de07da2baced654eee510f338d7475d95b2); apenas README inicial.
-- Referência de engenharia: [DigItap f051df0](https://github.com/MMaia-jr/digitap/commit/f051df046fe3a643d0697a164770f51ae37c6235).
-- Fundação documental candidata; revisão e integração na main não presumidas. O SHA da candidata deve ser recuperado no Git, não autodeclarado dentro do próprio commit.
-
-## Patrimônio anterior e limites
+produzido ≠ admitido ≠ reproduzido ≠ integrado ≠ aceito. Nenhum item abaixo está integrado na main nem aceito como homologado por este registro.
 
 | Item | Estado |
 | --- | --- |
-| Avatar ASCII e expressão visual | Materiais anteriores relatados; não admitidos neste repositório. |
-| Rig v1, testes, loops e guia | Entrega externa relatada (2.5D); não reproduzida neste repositório. |
-| Rig corporal v2 | Experimento a realizar; não implementado. |
-| Rigby2D/MCP | Candidato; maturidade, segurança, licença, execução local e compatibilidade não verificadas nesta missão. |
-| Memória/cognição/ação próprias | Horizonte de desenvolvimento; nenhuma homologação funcional neste repositório. |
-| Custos, tokens, tempo total, recursos computacionais | null — não coletados para esta fundação. |
-| Licença de TxAI e materiais | Pendente; não herdar automaticamente licença do DigItap. |
-
-Sem instalação, execução de código de produto, integração MCP, deploy, release ou teste de rig nesta missão. Nenhum dado privado ou mídia anterior incorporado. A validação documental e a verificação da escrita remota são distintas de homologação de produto.
-
-Próxima realização: [Handoff](HANDOFF.md). Prioridades: [Plano](PROJECT_PLAN.md).
-
+| Fundação documental (PR #1, draft) | produzido; aguardando revisão humana |
+| Identidade canônica (Chai, voz A, limites) | produzido nesta proposta |
+| Manifesto de admissão + hashes | produzido nesta proposta; admissão depende de revisão |
+| Avatar A, matriz ASCII, folha modelo | produzido fora do repo; destino Drive |
+| Rig v1 expressões/loops, guia | produzido fora do repo; não reproduzido sob contrato |
+| ASCII articulado v1/v2, esqueleto JSON | produzido fora do repo; não reproduzido sob RIG-02 |
+| Rigby2D/MCP | auditoria preliminar; execução isolada não verificada |
+| Licença TxAI | pendente |
+| Custos | null |
 <!-- txai:current:end -->

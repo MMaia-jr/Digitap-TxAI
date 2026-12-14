@@ -1,0 +1,126 @@
+{
+  "data": "2026-12-13",
+  "executor": "TxAI/Muse",
+  "licenca_txai": "pendente-decisao-humana",
+  "itens": [
+    {
+      "path": "experiments/rig-v2/motor/src/build_ascii_articulado.py",
+      "sha256": "f5dfc4948a0029576f612325a5d610f8b71ae2f29cf3e68802021f3cbb5b74f9",
+      "bytes": 22527,
+      "destino": "repo-publico-codigo-texto",
+      "direitos": "codigo/documentacao produzidos no projeto; licenca final pendente"
+    },
+    {
+      "path": "experiments/rig-v2/motor/src/build_ascii_articulado_v2.py",
+      "sha256": "f9a58c42da2f195ad790c7d23a841b8dca22e9d2cf7ff7bf8f1fc0075df0bb70",
+      "bytes": 23613,
+      "destino": "repo-publico-codigo-texto",
+      "direitos": "codigo/documentacao produzidos no projeto; licenca final pendente"
+    },
+    {
+      "path": "experiments/rig-v2/motor/src/folha_modelo_txai.py",
+      "sha256": "b7fada8b6e0f69731d42fb367a15931f5e55d06536a4546de479d9d08e446c29",
+      "bytes": 4690,
+      "destino": "repo-publico-codigo-texto",
+      "direitos": "codigo/documentacao produzidos no projeto; licenca final pendente"
+    },
+    {
+      "path": "experiments/rig-v2/motor/src/build_avatar_expressoes.py",
+      "sha256": "7cd699a69138300eda691332ce0dd67174fb8b8cfe9deec2d834ceee0dcfcfd2",
+      "bytes": 9590,
+      "destino": "repo-publico-codigo-texto",
+      "direitos": "codigo/documentacao produzidos no projeto; licenca final pendente"
+    },
+    {
+      "path": "experiments/rig-v2/motor/src/gpt_rig.py",
+      "sha256": "a474063fe367da3f8626e961e6b8d162adc95e04c0d94654988ddfc8d7e85f7f",
+      "bytes": 14981,
+      "destino": "repo-publico-codigo-texto",
+      "direitos": "codigo/documentacao produzidos no projeto; licenca final pendente"
+    },
+    {
+      "path": "experiments/rig-v2/motor/src/gpt_timeline.py",
+      "sha256": "fe7d40e47eb7da65ccc2c1fbe947fbaeea4b22a18f5f9c605edd8e549c894aac",
+      "bytes": 3074,
+      "destino": "repo-publico-codigo-texto",
+      "direitos": "codigo/documentacao produzidos no projeto; licenca final pendente"
+    },
+    {
+      "path": "experiments/rig-v2/motor/src/gpt_render.py",
+      "sha256": "8c3c5173ff9fc592d2e255df8ea807cfebeeb2086b8a7069861374167804828e",
+      "bytes": 5325,
+      "destino": "repo-publico-codigo-texto",
+      "direitos": "codigo/documentacao produzidos no projeto; licenca final pendente"
+    },
+    {
+      "path": "experiments/rig-v2/motor/data/esqueleto-txai.json",
+      "sha256": "3e3d5b0ceff12cf31b31f44b647e8478aa7ff2efc9d323f28fb73c1197001573",
+      "bytes": 2554,
+      "destino": "repo-publico-codigo-texto",
+      "direitos": "codigo/documentacao produzidos no projeto; licenca final pendente"
+    },
+    {
+      "path": "experiments/rig-v2/motor/data/avatar-txai-cyborg-ascii.txt",
+      "sha256": "e30bdd27f4280f734de69e6cb27ad016746642018b170ce5b846adda747aebf3",
+      "bytes": 20535,
+      "destino": "repo-publico-codigo-texto",
+      "direitos": "codigo/documentacao produzidos no projeto; licenca final pendente"
+    },
+    {
+      "path": "experiments/rig-v2/motor/data/expressoes-manifest.json",
+      "sha256": "f074f39d7ed1ada8e392f14a3a29465c21384f679f9c7ac904cb948ad56f44b5",
+      "bytes": 4180,
+      "destino": "repo-publico-codigo-texto",
+      "direitos": "codigo/documentacao produzidos no projeto; licenca final pendente"
+    },
+    {
+      "path": "experiments/rig-v2/motor/data/exemplo-timeline.json",
+      "sha256": "400e925cbdd0997066a690c94581dce9aafd381fb2202f1f986dd8c4f473325e",
+      "bytes": 503,
+      "destino": "repo-publico-codigo-texto",
+      "direitos": "codigo/documentacao produzidos no projeto; licenca final pendente"
+    },
+    {
+      "path": "experiments/rig-v2/motor/docs/GUIA-AVATAR-TXAI.md",
+      "sha256": "da6dbc17d6733d8f115692107fe81216bc7eb358a17306c0e96a7eea34446ce7",
+      "bytes": 4130,
+      "destino": "repo-publico-codigo-texto",
+      "direitos": "codigo/documentacao produzidos no projeto; licenca final pendente"
+    },
+    {
+      "path": "experiments/rig-v2/motor/docs/CORRECAO-V2-E-FOLHA-MODELO.md",
+      "sha256": "e5930e96bafff09f84d258158c6a23c13b7174cb1746559b2a203881a4f29a86",
+      "bytes": 1180,
+      "destino": "repo-publico-codigo-texto",
+      "direitos": "codigo/documentacao produzidos no projeto; licenca final pendente"
+    },
+    {
+      "path": "experiments/rig-v2/motor/docs/TESTE-RIGBY2D-ISOLADO.md",
+      "sha256": "5e1a96be70eba64f45e2dc99f2e24229c9fecdc112737a96fc1fa2193932ee02",
+      "bytes": 1913,
+      "destino": "repo-publico-codigo-texto",
+      "direitos": "codigo/documentacao produzidos no projeto; licenca final pendente"
+    },
+    {
+      "path": "avatar-txai-cyborg-a.png",
+      "sha256": "6c841e5c303e7bd558e08a4619c0efde0e98a34c42c7f64b9e3ccab5569041a3",
+      "bytes": 913037,
+      "destino": "Drive-03-conteudos/txai-rig-v2 (binario nao subido nesta PR)",
+      "direitos": "arte aprovada; publicacao/licenca pendente"
+    },
+    {
+      "path": "folha-modelo-txai.png",
+      "sha256": "7977fc382c1dfcc108e4531e3a5fac0b81b619c523f6e077fce55ab3fdcfbea4",
+      "bytes": 2638234,
+      "destino": "Drive-03-conteudos/txai-rig-v2 (binario nao subido nesta PR)",
+      "direitos": "arte aprovada; publicacao/licenca pendente"
+    },
+    {
+      "path": "folha-expressoes-txai.png",
+      "sha256": "7b37aeb9314539f2d06a24bd89ca854be2be7c43216f64fbc7f936084d7c7f05",
+      "bytes": 3999715,
+      "destino": "Drive-03-conteudos/txai-rig-v2 (binario nao subido nesta PR)",
+      "direitos": "arte aprovada; publicacao/licenca pendente"
+    }
+  ]
+}
