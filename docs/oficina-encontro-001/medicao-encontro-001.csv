@@ -1,0 +1,8 @@
+participante_codigo,presente,lista_5_perguntas_min,respostas_5_concluidas,kit_salvo_no_aparelho,sexta_resposta_sem_ajuda,sexta_resposta_min,intervencoes_facilitador,fora_de_escopo_registrado,resultado,observacao_sem_dado_pessoal
+P1,,,,,,,,,,
+P2,,,,,,,,,,
+P3,,,,,,,,,,
+P4,,,,,,,,,,
+P5,,,,,,,,,,
+P6,,,,,,,,,,
+RESUMO,,,,,,,,,,"PASS se >=80% presentes com 5 respostas salvas e 6a sem ajuda em <=10 min; desistencias contam no denominador"
