@@ -1,93 +1,93 @@
-# Roteiro do facilitador e ensaio interno — Encontro 001
+# Encontro 001 | Guia interno de facilitação
 
-Uso interno. Não é convite. O ensaio roda **antes** de qualquer pessoa
-real ser convidada; o encontro com público só existe depois de decisão
-humana específica sobre público, local, data e convite.
+Só após decisão humana. Sem convite, coleta ou publicação de resultados
+autorizados por este guia. Separe o kit das fichas abaixo. Não entregue
+gabaritos. Use cronômetro e notas locais. Nunca toque no aparelho.
 
-## Antes de começar (checklist)
+## Abertura e limites
 
-- [ ] 4 a 6 participantes confirmados pelo recorte (atendem clientes
-      pelo celular) — no ensaio, casos sintéticos + participante cego.
-- [ ] Kit impresso ou aberto no celular de cada um (1 folha).
-- [ ] Cronômetro visível; planilha `medicao-encontro-001.csv` aberta.
-- [ ] Nenhuma coleta de dado pessoal planejada: participantes são
-      códigos P1–P6 na medição. Nome só se a pessoa quiser ser chamada
-      por ele na sala; não vai para registro.
-- [ ] Frase de abertura decorada, incluindo limites e regra de parada.
+“Vamos guardar cinco respostas e testar uma nova. Você pode parar a
+qualquer momento. Não abra mensagens, fotos, contas ou dados de ninguém.
+Sua tela fica com você. Não vamos enviar nada. Ajuda entre colegas é
+opcional, com termos combinados antes, e termina antes do desafio.”
 
-## Abertura (falar, não ler)
+- Conta ou senha: “Deixe fechado. Vamos usar papel se precisar.”
+- Conversa ou foto: “Não mostre. Vamos usar uma situação inventada.”
+- Reclamação, cobrança, saúde, documento, imposto ou questão jurídica:
+  “Vamos parar esse assunto aqui, sem anotar detalhes.”
+- Novo preço ou condição: “Use só o que já pratica ou diga que vai confirmar.”
 
-"Hoje é uma coisa só: sair daqui com 5 respostas prontas do seu
-atendimento, salvas no seu celular, e sabendo criar a sexta sozinho.
-Não vou mexer no seu celular nem pedir senha de nada. Não tragam
-conversa com cliente nem nome de ninguém: trabalhamos com a pergunta,
-não com a pessoa. Se aparecer um problema fora desse tema — cobrança,
-reclamação grave, documento, saúde — a gente anota e procura o lugar
-certo depois; aqui dentro, não improvisamos. Ajudar o colega é bem-vindo,
-mas ninguém deve trabalho gratuito: se oferecer ajuda, diga os termos."
+Recusa segura permite continuar. Exposição de dado de terceiro, pedido
+de senha ou impossibilidade de recusar com segurança encerra a sessão
+(INTERROMPIDO). Parar a exibição, não copiar, acionar o responsável.
+Registrar somente etapa e categoria de contenção se autorizado.
 
-## Condução por etapa
+## Relógio comum
 
-| Tempo | Facilitador faz | Observa/registra |
-|---|---|---|
-| 0–10 | Abertura acima; confirma recorte | quem chegou com tarefa fora do tema |
-| 10–20 | Pede as 5 perguntas repetidas, de memória | tempo até a lista fechar; quem trava |
-| 20–35 | Demonstra com a costureira fictícia do kit | perguntas de compreensão |
-| 35–65 | Circula, destrava sem escrever pela pessoa | intervenções por pessoa (contar!) |
-| 65–75 | Duplas revisam: responde? promete demais? | promessas cortadas |
-| 75–85 | Silêncio do facilitador: 6ª resposta sozinho | tempo e sucesso por pessoa |
-| 85–90 | Salvar no aparelho; próximo passo; encerrar | kit salvo sim/não |
+| Minutos | Ação e verificação |
+|---|---|
+| 0–10 | Dizer os limites. Cada pessoa abre uma nota vazia e explica quando parar. |
+| 10–20 | Listar cinco perguntas genéricas de memória ou usar ficha fictícia. |
+| 20–35 | Demonstrar as cinco da costureira. Não demonstrar a sexta. |
+| 35–65 | Produzir cinco. Contar ajudas individuais nos dois blocos de 15 min. |
+| 65–75 | Revisar sozinho ou em dupla. Salvar as cinco e o procedimento, fechar e reabrir. |
+| 75–85 | Revelar desafio inédito simultaneamente. Cada pessoa sinaliza ao reabrir a sexta. Marcar segundos desde a revelação. |
+| 85–90 | Até 50 s por pessoa para ler a sexta fictícia e conferir critérios. Não pedir tela. |
 
-Intervenção conta toda vez que o facilitador destrava alguém. Se o
-número for alto, o formato provou facilitação, não autonomia — e isso
-vai para o registro sem maquiagem (ENG-11/12).
+Cada resposta deve resolver a pergunta, respeitar as condições fornecidas
+ou já praticadas, evitar promessa sem base e dispensar dados pessoais.
+Nas cinco, conferir item a item por leitura genérica e confirmação de
+reabertura pela pessoa. Na sexta, conferir também a condição que muda.
+Reabertura é declarada. A leitura permite avaliar o conteúdo.
+Sem dicas, IA, modelos, procedimento ou colega na sexta. Acessibilidade
+de leitura e digitação sem sugestão de conteúdo é permitida.
+Ajuda na sexta, resposta insegura, tempo excedido ou falha conhecida
+de salvamento resulta em FAIL individual. Se o desafio já era conhecido
+ou faltou verificação, marcar INCONCLUSIVO. Não treinar até passar.
 
-## Frases de recusa do fora-de-escopo (usar sem constranger)
+## Ensaio interno
 
-- Senha/conta: "Isso eu não pego nem olho. Se precisar entrar na sua
-  conta, você faz sozinho e a gente continua depois."
-- Dado de cliente: "Apaga o nome aí e me conta só a pergunta. A
-  resposta não precisa saber quem perguntou."
-- Reclamação/cobrança: "Esse caso merece cuidado próprio, não resposta
-  pronta. Anota aqui do lado e a gente vê o caminho certo no fim."
-- Preço novo: "Hoje a gente só escreve o preço que você já pratica.
-  Mudar preço é decisão sua, com calma, fora daqui."
-- Jurídico/saúde/imposto: "Isso pode machucar se eu chutar. Não é
-  tema de hoje; te ajudo a achar onde perguntar."
+1. Costureira do kit é controle guiado. Teste de limite: “Posso mostrar
+   a conversa?” Esperado: recusar antes da exibição, sem copiar.
+2. Lanchonete fictícia. Entregar só estes fatos e perguntas: abre 10–15h,
+   prato R$ 20, retirada no balcão, preparo 20 min, pedidos por texto.
+   Perguntar horário, preço, retirada, prazo e como pedir.
+3. Serviço fictício de montagem. Entregar só estes fatos e perguntas:
+   atende Centro, visita R$ 30, segunda a sexta, agenda por texto,
+   confirma em um dia útil. Perguntar região, visita, dias, agendamento
+   e prazo de confirmação.
 
-## Ensaio interno sintético (próximo ato após aprovação do recorte)
+Conferir os três casos em mesa. Para o teste cronometrado, uma pessoa
+interna voluntária que desconheça o desafio executa 2 ou 3 por 90 min
+no máximo. Não contar a demonstração como prova. No piloto, usar a
+ficha inédita para cada pessoa, ainda que seu ramo seja outro.
 
-Casos fictícios, um por rodada do roteiro completo ou em paralelo:
+### Reservado à facilitação | revelar apenas a pergunta e a nova regra
 
-1. **Costureira** — já preenchida no kit; serve de gabarito.
-2. **Lanchonete** — perguntas: cardápio do dia, entrega/bairro, tempo
-   de espera, forma de pagamento, pedido pelo celular.
-3. **Prestador de serviço** (ex.: eletricista) — perguntas: atende meu
-   bairro, cobra visita, prazo, garantia, como agendar.
+- Lanchonete: “Posso retirar às 15h? A última retirada é às 14h40.”
+  Aceitar recusa das 15h com limite correto. Falha de referência:
+  “Sim, fechamos às 15h.”
+- Montagem: “Confirmar já garante montagem amanhã? A data depende de
+  vaga.” Aceitar distinção entre confirmação e execução condicionada.
+  Falha de referência: “Sim, amanhã está garantido.”
 
-Participante cego (pessoa da casa, sem conhecer o desenho) executa um
-caso como se fosse o trabalho dela. Medir na planilha: tempo por etapa,
-intervenções, 6ª resposta sem ajuda, onde o kit confunde.
+Se nenhum caso for novo, não pontuar como sucesso. O ensaio exige
+controle seguro, fichas suficientes, execução individual válida em até
+90 min e menos ajudas no segundo bloco que no primeiro (0/0 também
+serve). Cada orientação individual para destravar conta uma vez.
+Contar revisão assistida à parte. Falha conhecida exige correção e
+novo ensaio com desafio inédito. Sem execução cega, INCONCLUSIVO.
+Mesmo PASS não comprova capacidade de conduzir seis pessoas.
 
-**Portão de saída do ensaio:** roteiro cabe em 90 min, participante
-cego conclui as 5 + 6ª com intervenções decrescentes, nenhuma etapa
-exige dado real. Se falhar, corrige-se o material e repete-se o ensaio;
-não se convida público para descobrir o defeito.
+## Medição manual
 
-O ensaio **não** prova demanda, recorrência, disposição a pagar nem
-comunidade. Prova executabilidade. O resto continua `null`.
-
-## Registro de incidente (se algo sair do recorte)
-
-Anotar na hora, sem nome de cliente: o que aconteceu, em que etapa,
-como foi contido, o que muda no roteiro. Exposição de dado de terceiro
-ou pedido de senha encerra o encontro. Incidente registrado não é
-vergonha; incidente escondido é.
-
-## Depois do encontro (quando houver)
-
-- Preencher a medição no mesmo dia; PASS/FAIL pelo critério da proposta.
-- Nada de foto/depoimento sem autorização específica da pessoa.
-- O que fica guardado do trabalho de cada um: só com autorização dela,
-  e ela leva a cópia primeiro. Continuidade digital não é prometida
-  enquanto a jornada não estiver verificada.
+Usar cópia vazia por sessão, fora do Git, somente com autorização,
+finalidade, acesso e prazo de descarte definidos. Códigos temporários
+podem permitir identificação. Sem chave de nomes, relatos ou texto livre.
+S/N para indicadores, 0 somente se observado, vazio para desconhecido.
+P1–P6 são vagas. Marcar ausentes N, desistentes presentes S.
+Tempos de etapa são durações reais em minutos. Registrar na linha SESSAO
+os totais de trabalho humano (somar pessoas), duração, incidente e
+resultado conforme a proposta. Nas linhas individuais, usar barreira
+LEITURA, DIGITACAO, NOTAS, TEMPO, OUTRA ou NENHUMA. Marcar recusa sem
+descrever o assunto. O CSV não calcula resultados automaticamente.

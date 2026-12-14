@@ -7,6 +7,17 @@ realmente acessíveis. Este handoff não concede nova autorização: merge, rele
 deploy, publicação, contato externo, instalação de dependências e alteração de
 infraestrutura exigem autorização específica do responsável humano.
 
+## PR #13 em revisão | 14/12/2026
+
+[Encontro 001](../docs/oficina-encontro-001/PROPOSTA-CONCRETA.md),
+revisão documental sobre `f641596`. Retirado o gabarito da sexta do kit.
+Separados controle guiado, desafio inédito e retenção posterior.
+Ensaio humano INCONCLUSIVO, tempos e demanda `null`. Próximo passo
+condicionado à decisão do proponente sobre o recorte. Sem autorização
+de convite, coleta, cobrança ou merge. Suíte local em f641596 e na revisão
+com 86 de 87 testes passando. Falha anterior em test_itens_existem_e_hash
+(glossário de pronúncia). Referência histórica abaixo.
+
 ## Onde estamos
 
 PRs #1–#12 integradas nesta referência (fundação/engenharia, identidade/continuidade,

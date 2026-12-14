@@ -4,6 +4,17 @@
 Data de referência: 14/12/2026 (madrugada). Main reconciliada em `a6399e2`, antes da integração desta PR #9.
 Após a integração desta PR, nenhuma PR aberta no Digitap-TxAI nesta referência.
 
+## PR #13 em revisão | 14/12/2026
+
+[Encontro 001](../docs/oficina-encontro-001/PROPOSTA-CONCRETA.md),
+revisão documental sobre `f641596`. Retirado o gabarito da sexta do kit.
+Separados controle guiado, desafio inédito e retenção posterior.
+Ensaio humano INCONCLUSIVO, tempos e demanda `null`. Próximo passo
+condicionado à decisão do proponente sobre o recorte. Sem autorização
+de convite, coleta, cobrança ou merge. Suíte local em f641596 e na revisão
+com 86 de 87 testes passando. Falha anterior em test_itens_existem_e_hash
+(glossário de pronúncia). Referência histórica abaixo.
+
 ## Estados
 
 produzido ≠ admitido ≠ reproduzido ≠ integrado ≠ aceito ≠ homologado.

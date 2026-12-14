@@ -53,7 +53,7 @@ com exemplo fictício quando houver dúvida.
   aparelho nem pede login);
 - conversa real com cliente, nome, telefone, endereço ou qualquer dado
   pessoal de terceiro;
-- reclamação grave, conflito, cobrança, negociação de dívida;
+- qualquer reclamação, conflito, cobrança, negociação de dívida;
 - saúde, jurídico, imposto, benefício, documento oficial;
 - preço novo, desconto ou promessa comercial decididos no encontro —
   a resposta usa só o que a pessoa já pratica;
@@ -62,7 +62,7 @@ com exemplo fictício quando houver dúvida.
   conteúdo só depois, se a pessoa quiser contar, com autorização própria.
 
 **Regra de parada na hora:** se uma tarefa cair fora da lista, ela é
-anotada como "precisa de outro lugar" e o encontro volta ao tema. Não se
+marcada apenas como recusa, sem descrição e o encontro volta ao tema. Não se
 improvisa ajuda fora do recorte para ser simpático — é assim que o
 aberto vira perigoso.
 
@@ -74,10 +74,7 @@ aberto vira perigoso.
 - **Duração:** 90 minutos, um encontro só. Recorrência não é prometida:
   é resultado a observar (alguém volta com outra necessidade ou oferece
   capacidade), com critério de parada abaixo.
-- **Ferramenta:** celular da própria pessoa; IA gratuita quando ajudar,
-  texto direto quando bastar. Sem contornar limite de plano gratuito
-  (regra da PR #10). Quem não tiver IA acessível faz o mesmo kit com o
-  modelo em papel — o artefato não pode depender de assinatura.
+- **Ferramenta:** celular da própria pessoa; notas locais, sem IA nesta rodada para isolar a execução individual. Papel serve para rascunho. Sem conseguir salvar, registrar a barreira e oferecer a folha, sem atribuir PASS.
 - **Preço:** nenhum neste recorte. Piloto fechado e gratuito testa
   realização, não disposição a pagar; cobrar exige desenho
   jurídico/fiscal/LGPD próprio, ainda não feito.
@@ -85,66 +82,56 @@ aberto vira perigoso.
   trabalho gratuito presumido: quem oferece capacidade diz os termos
   (presente, troca, pago, depois) antes de fazer.
 
-## Roteiro minuto a minuto
+## Roteiro e decisão prévia
 
-| Tempo | Ato | Saída verificável |
-|---|---|---|
-| 0–10 | Abertura: tema, limites, o que não entra, regra de parada | todo mundo sabe o recorte |
-| 10–20 | Cada pessoa lista suas 5 perguntas mais repetidas (sem dado de cliente) | lista de 5 por pessoa |
-| 20–35 | Demonstração única com negócio fictício (exemplo no kit) | modelo entendido |
-| 35–65 | Produção acompanhada das 5 respostas, no tom da pessoa | rascunho das 5 |
-| 65–75 | Revisão em dupla: a resposta responde? promete o que não deve? | 5 respostas revisadas |
-| 75–85 | **Repetição sem ajuda:** cada pessoa cria uma 6ª resposta sozinha, cronometrado | 6ª resposta ou falha registrada |
-| 85–90 | Fechamento: salvar o kit no aparelho, próximo passo, o que fica guardado e com que autorização | kit salvo; nada coletado sem autorização |
+O [roteiro](ROTEIRO-FACILITADOR-E-ENSAIO.md) concentra os tempos, casos,
+recusas e regras de medição. Revisão entre pares é opcional. O tema limita
+o assunto, mas diferenças de digitação, leitura e acesso às notas continuam.
+Registrar a barreira sem identificar a pessoa. A meta é conseguir localizar
+e usar o que se escreveu. Copiar seis frases não demonstra isso.
 
-## Critério de sucesso e de parada (pré-registrado)
+- Resultado primário por presente até o minuto 90: cinco respostas válidas
+  salvas e reabertas, mais uma sexta inédita válida, salva e reaberta em
+  até 600 segundos sem ajuda. Mede transferência imediata. Não demonstra
+  retenção, uso comercial nem vantagem de IA.
+- Piloto completo sem incidente e com dados suficientes: PASS com pelo
+  menos 80% dos presentes (4/4, 4/5 ou 5/6). Abaixo disso, FAIL.
+  Desistências após o início permanecem no denominador como FAIL.
+  Incidente encerra e prevalece sobre a pontuação. Dados ausentes ou
+  grupo fora de 4–6 tornam o piloto INCONCLUSIVO.
+- ENG-12: contar intervenções e minutos humanos de preparo, condução e
+  revisão, incluindo tentativas frustradas. Dividir o total de minutos
+  humanos pelos PASS individuais, somente com dados completos e divisor
+  positivo. Custo monetário desconhecido permanece `null`.
+- Se em 2–3 encontros autorizados ninguém retornar com outra necessidade
+  nem trouxer outra pessoa, interromper a hipótese de núcleo comunitário.
+  Sem observação autorizada, recorrência continua `null`.
 
-Resultado primário único, herdado da PR #10: **artefato concluído +
-repetição sem ajuda**. Cooperação, comunidade e conteúdo são observações
-secundárias, não metas.
+## Sequência condicionada à decisão humana
 
-- **PASS do piloto:** ≥80% dos presentes (x de y, desistências contadas)
-  saem com as 5 respostas salvas **e** criam a 6ª sem ajuda em ≤10 min.
-- **FAIL honesto:** artefato pronto mas ninguém repete sem ajuda =
-  dependência, não realização. Avaliação simpática não salva o formato.
-- **Custo registrado:** intervenções do facilitador por pessoa, tempo
-  até o kit salvo, onde travou. Custo por realização aceita inclui
-  trabalho humano (ENG-12); valor monetário segue `null` até haver dado.
-- **Parada como núcleo:** se em 2–3 encontros ninguém voltar com outra
-  necessidade nem trouxer outra pessoa, o formato falhou como núcleo
-  comunitário — pode seguir como serviço pontual ou parar, sem
-  narrativa salvadora.
-- **Parada imediata:** qualquer exposição de dado de terceiro, pedido de
-  senha ou tarefa fora do recorte que não possa ser recusada com
-  segurança encerra o encontro e vira registro de incidente.
-
-## Ensaio interno antes de gente real (o próximo ato executável)
-
-Antes de qualquer convite, rodar o roteiro com **3 casos sintéticos**
-(costureira, lanchonete e prestador de serviço fictícios — um já
-preenchido no kit como exemplo) e 1 pessoa da casa como participante
-cega, se houver. Medir: tempo por etapa, intervenções do facilitador,
-onde o roteiro confunde, se a 6ª resposta sai sem ajuda.
-
-- Se o ensaio estourar 90 min ou exigir intervenção constante, corrige-se
-  o roteiro **antes** de expor gente real ao formato.
-- O ensaio não prova demanda, recorrência nem disposição a pagar.
-  Prova só que o roteiro é executável. Demanda segue `null`.
+Primeiro, ensaio interno com três cenários e execução sem conhecimento
+prévio do desafio. Sem essa execução, o ensaio permanece INCONCLUSIVO.
+Depois de PASS interno e autorização própria, o menor teste externo é
+uma sessão voluntária individual de usabilidade, com caso fictício e
+saída livre. Só um grupo de 4–6 testa a facilitação coletiva.
+Em 3–7 dias, a pessoa pode tentar outra pergunta inédita por conta própria,
+reabrir a nota e explicar uma promessa que evitou. Retorno voluntário
+e separado, se autorizado, sem rastreamento ou captura de tela. Distinguir
+autorrelato de execução observada. Ausência de retorno é desconhecida.
 
 ## O que esta PR entrega (ação, não só ideia)
 
 1. Esta proposta com decisão pedida e limites fechados.
 2. `KIT-PARTICIPANTE.md` — folha única do participante, com exemplo
-   fictício preenchido de ponta a ponta e modelo em branco.
+   fictício preenchido para as cinco respostas e modelo em branco.
 3. `ROTEIRO-FACILITADOR-E-ENSAIO.md` — condução, frases de recusa do
    fora-de-escopo, ensaio sintético e registro de incidente.
-4. `medicao-encontro-001.csv` — planilha de medição pronta (sem dado
-   pessoal: códigos P1–P6, tempos, intervenções, PASS/FAIL).
+4. `medicao-encontro-001.csv` — planilha de medição pronta (com códigos temporários P1–P6, tempos, intervenções, PASS/FAIL).
 5. Ficha ganha-ganha de sete campos abaixo, incluindo a retroativa da
    oficina que a auditoria de 14/12 deixou para a próxima contribuição
    real nesta frente.
 
-## Perguntas para ChatGPT/Codex (crítica pedida, não carimbo)
+## Perguntas originais de revisão
 
 1. O tema-âncora protege de verdade, ou só adia a heterogeneidade?
 2. A 6ª resposta sem ajuda mede autonomia ou só memória de curto prazo?
