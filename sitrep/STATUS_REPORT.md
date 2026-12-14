@@ -68,4 +68,9 @@ Matriz completa em [engineering.md](../docs/engineering.md). Seleção por tipo 
 - Autoridade por contribuição: quem contribui e responde pelo incremento decide junto; atos externos em nome de Marcos seguem exigindo autorização humana específica.
 - Descoberta na prática: hipóteses de formação, permanência, complementaridade/comunidade e continuidade sob limite de IA seguem abertas; próximo movimento é experimentação/realização prática autorizada, com critério e custo pré-registrados, não nova rodada abstrata.
 - Fechar PR consolida patrimônio; não encerra investigação, não autoriza publicação, deploy, anúncio, cobrança ou coleta.
+
+## Cooperação editorial candidata · MÃE · 14/12/2026
+
+O responsável solicitou uma PR no TxAI para o Muse apoiar o Instagram do MÃE com foco em soluções. A candidata é documental e reúne a [proposta de cooperação](../docs/cooperacao/mae-instagram-proposta.md) e a [fila de pautas](../docs/cooperacao/mae-instagram-pautas.md). Pendente devolutiva do Muse e escolha editorial do MÃE. Utilidade junto ao público ainda não medida.
+
 <!-- txai:current:end -->
