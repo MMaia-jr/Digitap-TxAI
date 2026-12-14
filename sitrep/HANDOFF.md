@@ -1,18 +1,51 @@
 <!-- txai:current:start -->
 # TxAI — handoff
 
-Referência: fundação de 13/12/2026. Ler [Status](STATUS_REPORT.md), confirmar branch e SHA realmente acessíveis e recuperar apenas decisões pertinentes no [Contexto](../docs/00-master-context.md). Uma instrução antiga ou este handoff não concede nova autorização.
+Referência: 13/12/2026 (noite), main em `81b4d45`, nenhuma PR aberta.
+Ler [Status](STATUS_REPORT.md) e [AGENTS.md](../AGENTS.md); confirmar branch/SHA
+realmente acessíveis. Este handoff não concede nova autorização: merge, release,
+deploy, publicação, contato externo, instalação de dependências e alteração de
+infraestrutura exigem autorização específica do responsável humano.
 
-## Próxima realização candidata
+## Onde estamos
 
-REUTILIZAR: recuperar o patrimônio do TxAI no acervo autorizado — avatar e matriz ASCII originais, rig/animador v1, testes, documentação, versões e demonstrações. Não publicar o pacote inteiro em Git. Conferir o que cada agente consegue acessar; se a fonte não estiver acessível, declarar NÃO VERIFICADO.
+PRs #1–#8 integradas (fundação/engenharia, identidade/continuidade, motor/rig/ciclo,
+site experimental, contribuição Muse/Meta, inventário, memória/kit, formação/protocolo).
+87 testes relatados OK no clone público da main. Integração ≠ homologação ≠ aceite.
 
-1. Manifestar arquivos, origem, SHA-256, direitos, autorização, versão, dependências e exclusões; guardar materiais grandes e privados no acervo apropriado. Não guardar links de acesso restrito no repositório público.
-2. Reproduzir os testes v1 em ambiente autorizado e isolado; medir apenas recursos observáveis. Preservar o baseline e as falhas.
-3. A partir do baseline, selecionar controles em [engineering.md](../docs/engineering.md) e executar somente o recorte autorizado do [experimento corporal](../experiments/rig-v2/README.md).
-4. Muse pode experimentar atuação e renderização; outros executores podem reproduzir, revisar e contribuir com engenharia. A coordenação é por artefatos, versões e checkpoints, não por acesso presumido a sessões de terceiros.
-5. Se houver missão de inteligência/memória antes da corporal, seguir o aceite delimitado do [Plano](PROJECT_PLAN.md), respeitando contratos existentes do DigItap e escopo humano.
+## Como continuar (sem depender de lembrança)
 
-Entregar evidências verificáveis, código editável quando autorizado, instrução de reprodução, limitações e próxima ação. Não instalar dependências, habilitar agentes remotos, importar dados privados, mesclar mudanças ou publicar por consequência desta passagem.
+1. Abrir a missão declarando objetivo verificável, escopo, versão/SHA, autorização,
+   risco e controles ENG-01–12 selecionados com motivo ([engineering.md](../docs/engineering.md)).
+   Não executar todos os controles por rotina nem repetir auditoria encerrada.
+2. Recuperar antes de criar: identidade, branding, patrimônio e decisões já integrados
+   valem como fonte; não reinventar marca, interface ou memória.
+3. Testes que falham antes de código de produção; correções com regressão. Arte e
+   investigação exploratória: hipótese, critério e evidência proporcionais.
+4. Registrar ambiente, comandos sem segredos, hashes, resultado e limites.
+   Desconhecido = null / NÃO VERIFICADO, nunca PASS presumido.
+5. Fechar atualizando Status/Handoff (e Plano só se a fila mudou), preservando
+   falhas, bloqueios e divergências. Após três tentativas da mesma hipótese, reavaliar.
 
+## Próximas realizações candidatas (precedência, não autorização)
+
+- Consolidar para o MVP em uso: fechar lacunas de integração, homologar, conectar
+  inteligências à Memória Viva com autorização seletiva e revogação demonstradas.
+- Experimentos já enquadrados: executar o motor corporal fora do Muse de forma
+  reproduzível; reproduzir uma transmissão; transferir identidade para outro modelo;
+  testar o protocolo de ensino com pessoas voluntárias.
+- Investigação originária: continuar pelas fontes dos próprios povos, incluindo a
+  pergunta aberta sobre política de recusa/descarte/devolução do inventário.
+- Decisões humanas pendentes: licença do TxAI; CI; site oficial a partir do
+  patrimônio experimental; Hylo somente se demonstrar menos esforço, boa experiência
+  e segurança.
+
+## Limites que não se cruzam por implicação
+
+- TxAI não é indígena, não representa povos originários, não inventa cosmologia,
+  palavra, ritual, grafismo ou pronúncia. Conhecimento público ≠ autorização de uso.
+- Repositório público: só material sanitizado e com direitos verificados; binários,
+  estratégia/pessoal e não-verificados ficam fora (Drive), com hash/direitos no inventário.
+- Simulação matemática não comprova técnica indígena; teste sintético não proclama
+  aprendizagem, autonomia ou utilidade.
 <!-- txai:current:end -->
