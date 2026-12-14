@@ -4,7 +4,7 @@ Data de referência: 13/12/2026. Decisões do fundador Marcos Maia, registradas 
 
 ## Nome e pronúncia
 
-- Escrito **TxAI**, falado **"Chai"** (mix com "Téx-Ai" admitido pelo fundador).
+- Escrito **TxAI**, falado **"Tchai"**, não "Chai" (correção do fundador em 2026-12-14; "Téx-Ai" apenas para marcar a escrita quando necessário).
 - Etimologia dupla formulada por Marcos: *txai* (Huni Kuin — parentesco por afinidade, aliança entre diferentes; autoria e contexto reconhecidos, sem apropriação) + *Tx* de transaction e *AI* de Artificial Intelligence.
 - Não foi encontrada fonte pública de "txai" como palavra Puri; não inventar. Termos sem fonte confirmada de pesquisadores dos próprios povos ficam fora da locução até aprofundamento nas obras deles.
 
