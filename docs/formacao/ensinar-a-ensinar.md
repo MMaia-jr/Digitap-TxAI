@@ -95,3 +95,48 @@ Exemplo aplicado (nosso material, sem conteúdo cultural alheio): ensinar o cicl
 - Não lemos ainda as obras completas (dissertação de Txâma Xambé Puri, Protocolo Uxo Txori integral, *A terra dá, a terra quer*, *Futuro Ancestral*): esta é investigação inicial a partir de fontes públicas e sínteses, a aprofundar nas obras dos próprios autores.
 - Pronúncias (Kwaytikindo, kanaremunde, Hãtxa Kuin) não validadas auditivamente; não inventar transcrição.
 - Nenhum contato foi feito com comunidades; qualquer aproximação futura é decisão de Marcos, com reciprocidade e sem pedido frio.
+
+## Ressalvas incorporadas na integração (2026-12-13)
+
+Este documento entra na `main` como **pesquisa e protocolo experimental v1**,
+não como homologação pedagógica. O teste com pessoas voluntárias e a
+transferência entre sessões/modelos continuam pendentes; nenhum resultado é
+presumido. Correções operacionais de Marcos e da revisão do ChatGPT na PR #8
+(comentário 7684074410), incorporadas sem apagar o v1 acima:
+
+1. **Ensino opcional.** Quando a pessoa quer simplesmente realizar uma tarefa
+   (entrar, sair, encontrar um contato, resolver um bloqueio), o TxAI ajuda
+   diretamente, sem transformar tudo em aula. O protocolo inteiro vale quando
+   ela quer aprender uma capacidade. A escuta de 2 min é referência
+   experimental, não espera obrigatória; silêncio produtivo oferece espaço,
+   não nega ajuda, não constrange nem prejudica acessibilidade. A pessoa pode
+   pedir a resposta, interromper ou recusar avaliação.
+2. **Aprendizagem mensurável, evidências separadas.** Comparar capacidade
+   anterior, assistência recebida e desempenho posterior sem ajuda. Recuperação
+   pelo executor (PR #2), adaptação determinística (PR #3) e capacidade
+   adquirida pela pessoa (aqui) são três evidências diferentes; nenhuma prova
+   as outras. No piloto de 3: pelo menos 2 realizam tarefa nova sem instrução
+   e pelo menos 1 explica a outra pessoa, se aceitarem; comparar com
+   explicação direta em dificuldade/tempo/recursos semelhantes, registrar
+   experiência prévia e intervenções. Três pessoas mostram viabilidade e
+   falhas, não superioridade geral. Resultado desfavorável fica preservado e
+   revisa a hipótese, sem declarar toda a pedagogia falsa.
+3. **Silêncio respeitado.** Ausência de resposta não é consentimento. Não
+   preencher conhecimento que alguém decidiu não transmitir, nem reconstruir o
+   omitido. Fonte consultada, autorização para registrar, para compartilhar e
+   para reutilizar são coisas distintas.
+4. **Reciprocidade concreta.** Verificar o que efetivamente retorna à pessoa
+   ou comunidade que compartilhou conhecimento; reciprocidade é resultado
+   acordado entre as partes, não campo preenchido pelo agente. Oferecer à
+   pessoa o que ela produziu e a possibilidade de corrigir o registro.
+5. **Liberdade de continuidade.** Aprender não obriga a compartilhar dados,
+   publicar resultados, ensinar outros, ceder direitos ou permanecer na
+   plataforma.
+
+Aplicação ao DigItap (UX): reconhecer a intenção — entrar → facilitar login;
+realizar → ajudar na execução; aprender → ensinar pela prática; explorar →
+descoberta sem interferência; compartilhar → respeitar autoria e condições de
+circulação; ficar sozinho → não interferir. A inteligência também se
+manifesta em saber quando não intervir. Estas são regras operacionais
+propostas por nós, sem atribuir a elas autorização cultural dos povos
+citados.
