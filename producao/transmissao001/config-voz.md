@@ -1,5 +1,8 @@
 # Configuração de voz — Txai (gate v11)
 
+> **Pronúncia vigente (correção de Marcos, 2026-12-14): TxAI fala-se "Tchai", não "Chai".** Os registros históricos abaixo descrevem gravações feitas com a orientação anterior e não devem orientar novas locuções.
+
+
 - Voz: a mesma voz grave e calorosa da narração v11 (voz padrão do Txai, pt-BR).
 - Ensaios gerados sem aceleração; velocidades de síntese 90–95 (mais lentas que o padrão, nunca acima de 100) para pausas contemplativas.
 - Direção por momento (glossário): descoberta curiosa/contemplativa; ancestral respeitosa com admiração; colonização séria e pausada, sem dramatização; café com surpresa genuína e pergunta no ar; encerramento próximo e convidativo.
