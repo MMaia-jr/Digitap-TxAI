@@ -1,0 +1,16 @@
+{
+  "duration": 4.0,
+  "emotions": [
+    {"start": 0.5, "end": 1.8, "state": "curiosidade"},
+    {"start": 1.8, "end": 3.5, "state": "falando"}
+  ],
+  "visemes": [
+    {"start": 1.85, "end": 2.05, "shape": "O"},
+    {"start": 2.05, "end": 2.2, "shape": "L"},
+    {"start": 2.2, "end": 2.48, "shape": "A"},
+    {"start": 2.55, "end": 2.72, "shape": "MBP"},
+    {"start": 2.72, "end": 2.9, "shape": "U"},
+    {"start": 2.9, "end": 3.18, "shape": "E"},
+    {"start": 3.18, "end": 3.42, "shape": "S"}
+  ]
+}
