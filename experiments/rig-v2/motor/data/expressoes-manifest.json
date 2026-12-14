@@ -1,0 +1,209 @@
+{
+  "version": "1.0",
+  "status": "prototype_2_5d",
+  "source": "avatar-txai-cyborg.zip / avatar-txai-cyborg-a.png",
+  "source_sha256": "6c841e5c303e7bd558e08a4619c0efde0e98a34c42c7f64b9e3ccab5569041a3",
+  "base_size": [
+    1080,
+    1350
+  ],
+  "render_size": [
+    864,
+    1080
+  ],
+  "fps": 24,
+  "background": "#050B14",
+  "anchors_px": {
+    "olho_esquerdo": [
+      379,
+      405
+    ],
+    "olho_direito": [
+      703,
+      397
+    ],
+    "boca": [
+      546,
+      493
+    ],
+    "cabeca": [
+      540,
+      560
+    ],
+    "folha": [
+      350,
+      178
+    ],
+    "antena": [
+      658,
+      175
+    ],
+    "luz_antena": [
+      684,
+      93
+    ],
+    "semente": [
+      550,
+      721
+    ],
+    "mao_esquerda": [
+      437,
+      748
+    ],
+    "mao_direita": [
+      650,
+      744
+    ],
+    "ombro_direito": [
+      792,
+      594
+    ],
+    "base": [
+      540,
+      1160
+    ]
+  },
+  "visemes": {
+    "REST": [
+      1.0,
+      0.0
+    ],
+    "MBP": [
+      0.85,
+      0.1
+    ],
+    "A": [
+      1.0,
+      0.96
+    ],
+    "E": [
+      1.16,
+      0.48
+    ],
+    "I": [
+      1.2,
+      0.26
+    ],
+    "O": [
+      0.7,
+      0.9
+    ],
+    "U": [
+      0.48,
+      0.65
+    ],
+    "FV": [
+      0.98,
+      0.22
+    ],
+    "L": [
+      0.86,
+      0.48
+    ],
+    "S": [
+      1.05,
+      0.3
+    ]
+  },
+  "loops": [
+    {
+      "name": "idle",
+      "frames": 67,
+      "duration_s": 2.7916666666666665,
+      "mp4": "loops_mp4/idle.mp4",
+      "gif": "loops_gif/idle.gif"
+    },
+    {
+      "name": "falando",
+      "frames": 60,
+      "duration_s": 2.5,
+      "mp4": "loops_mp4/falando.mp4",
+      "gif": "loops_gif/falando.gif"
+    },
+    {
+      "name": "curiosidade",
+      "frames": 58,
+      "duration_s": 2.4166666666666665,
+      "mp4": "loops_mp4/curiosidade.mp4",
+      "gif": "loops_gif/curiosidade.gif"
+    },
+    {
+      "name": "alegria",
+      "frames": 58,
+      "duration_s": 2.4166666666666665,
+      "mp4": "loops_mp4/alegria.mp4",
+      "gif": "loops_gif/alegria.gif"
+    },
+    {
+      "name": "pensando",
+      "frames": 67,
+      "duration_s": 2.7916666666666665,
+      "mp4": "loops_mp4/pensando.mp4",
+      "gif": "loops_gif/pensando.gif"
+    },
+    {
+      "name": "surpresa",
+      "frames": 43,
+      "duration_s": 1.7916666666666667,
+      "mp4": "loops_mp4/surpresa.mp4",
+      "gif": "loops_gif/surpresa.gif"
+    },
+    {
+      "name": "carinho",
+      "frames": 67,
+      "duration_s": 2.7916666666666665,
+      "mp4": "loops_mp4/carinho.mp4",
+      "gif": "loops_gif/carinho.gif"
+    },
+    {
+      "name": "desenhando",
+      "frames": 62,
+      "duration_s": 2.5833333333333335,
+      "mp4": "loops_mp4/desenhando.mp4",
+      "gif": "loops_gif/desenhando.gif"
+    },
+    {
+      "name": "digitando",
+      "frames": 58,
+      "duration_s": 2.4166666666666665,
+      "mp4": "loops_mp4/digitando.mp4",
+      "gif": "loops_gif/digitando.gif"
+    },
+    {
+      "name": "despedida",
+      "frames": 62,
+      "duration_s": 2.5833333333333335,
+      "mp4": "loops_mp4/despedida.mp4",
+      "gif": "loops_gif/despedida.gif"
+    }
+  ],
+  "expressions": [
+    "expressoes/01_neutro.png",
+    "expressoes/02_curiosidade.png",
+    "expressoes/03_alegria.png",
+    "expressoes/04_falando_A.png",
+    "expressoes/05_falando_E.png",
+    "expressoes/06_falando_I.png",
+    "expressoes/07_falando_O.png",
+    "expressoes/08_falando_U.png",
+    "expressoes/09_falando_MBP.png",
+    "expressoes/10_pensando.png",
+    "expressoes/11_surpresa.png",
+    "expressoes/12_carinho.png",
+    "expressoes/13_tristeza.png",
+    "expressoes/14_sono.png",
+    "expressoes/15_ironia_leve.png",
+    "expressoes/16_concentracao.png",
+    "expressoes/17_camera.png",
+    "expressoes/18_desenho.png",
+    "expressoes/19_digitando.png",
+    "expressoes/20_despedida.png"
+  ],
+  "limitations": [
+    "procedural 2.5D from flattened ASCII raster; not a 3D mesh",
+    "mouth shapes illustrative, not aligned to an audio track",
+    "forearm gestures approximate; no finger articulation",
+    "pure ASCII original supplied; no exact text matrix exported for every deformed frame",
+    "GIF palette and resolution reduced; MP4 preferred for film"
+  ]
+}
