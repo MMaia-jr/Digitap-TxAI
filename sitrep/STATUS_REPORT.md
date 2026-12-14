@@ -1,26 +1,30 @@
 <!-- txai:current:start -->
 # TxAI — estado operacional
 
-Data de referência: 13/12/2026 (noite). Main reconciliada em `81b4d45`.
-Nenhuma PR aberta no Digitap-TxAI nesta referência.
+Data de referência: 14/12/2026 (madrugada). Main reconciliada em `a6399e2`, antes da integração desta PR #9.
+Após a integração desta PR, nenhuma PR aberta no Digitap-TxAI nesta referência.
 
 ## Estados
 
 produzido ≠ admitido ≠ reproduzido ≠ integrado ≠ aceito ≠ homologado.
 Integração na main não é homologação, release nem deploy.
 
-## Realizações integradas (PRs #1–#8)
+## Realizações integradas (PRs #1–#12)
 
 | PR | Conteúdo | Commit de merge | Estado |
 | --- | --- | --- | --- |
 | #1 | Fundação e engenharia ENG-01–12 | `8c919fc` | integrado |
 | #5 | Contribuição e limites do Muse/Meta | `7fdde0a` | integrado (documental) |
-| #2 | Identidade canônica (Chai) e continuidade | `061ba4b` | integrado |
+| #2 | Identidade canônica e continuidade (pronúncia corrigida depois, PR #12) | `061ba4b` | integrado |
 | #3 | Motor ASCII, rig, ciclo operacional, encarnação honesta | `71d8550` | integrado como experimental |
 | #8 | Formação e protocolo de ensino v1 | `bcdab55` | integrado como pesquisa/protocolo experimental |
 | #4 | Site experimental e território navegável (Rio Muriaé) | `7bd0923` | integrado como patrimônio experimental; não é site oficial |
 | #6 | Inventário do patrimônio com direitos por origem | `7cfd71e` | integrado; classificação por origem, não verificação item a item |
 | #7 | Memória, kit de produção e contribuições do ChatGPT | `81b4d45` | integrado; referência privada ao Drive removida da cópia pública |
+| #10 | Oficina prática de IA alinhada a DigItap/TxAI; inteligência cumulativa e acesso sob restrição | `5aebf4c` | integrado documentalmente; homologação operacional pendente, nada anunciado/cobrado/coletado |
+| #12 | Correção de pronúncia do TxAI para “Tchai” (não “Chai”) | `2a0ef4f` | integrado; decisão humana de 14/12/2026, histórico preservado |
+| #11 | Série *Nós mesmos* — podcast/vídeo, episódios, público/comunidade, críticas e encerramento editorial | `a6399e2` | integrado documentalmente; nada publicado/agendado, hipóteses de formação/comunidade abertas |
+| #9 | Reconciliação deste Status/Handoff | esta PR | integração documental; não é homologação |
 
 ## Evidência relatada
 
@@ -41,7 +45,7 @@ Integração na main não é homologação, release nem deploy.
 | Render ASCII completo | depende de binários no Drive + Pillow/numpy/ffmpeg; binários fora do repo público |
 | Site oficial / MVP em uso | não demonstrado; site da PR #4 é experimental |
 | Hylo como base | hipótese verificada quanto a licença (Apache-2.0) e peso operacional; homologação local não demonstrada |
-| Pronúncias (Puris, Avahy etc.) | não validadas auditivamente |
+| Pronúncias | “Tchai” decidido por Marcos em 14/12/2026; demais termos (Puris, Avahy etc.) não validados auditivamente |
 | Diálogo direto com comunidades Puris/Huni Kuin | não realizado; nenhuma permissão presumida |
 | Política de recusa/descarte/devolução do inventário | pergunta aberta (contraste com o Centro de Memória do Povo Purí); inventário tem critério de entrada, descarte não definido |
 | Custos por realização | null (não medidos) |
@@ -61,4 +65,7 @@ Matriz completa em [engineering.md](../docs/engineering.md). Seleção por tipo 
 - Simplicidade é requisito de produto: estrutura convencional/familiar, menos textos/telas, botões que funcionam, branding na estética, complexidade no backend.
 - Ensino opcional: ajudar diretamente quem quer realizar; ensinar só quem quer aprender; saber não intervir.
 - Next.js do DigItap (repo separado, 16.4.5): esperar os advisories de terça 15/12/2026 antes de mexer; nenhum upgrade/merge antes disso.
+- Autoridade por contribuição: quem contribui e responde pelo incremento decide junto; atos externos em nome de Marcos seguem exigindo autorização humana específica.
+- Descoberta na prática: hipóteses de formação, permanência, complementaridade/comunidade e continuidade sob limite de IA seguem abertas; próximo movimento é experimentação/realização prática autorizada, com critério e custo pré-registrados, não nova rodada abstrata.
+- Fechar PR consolida patrimônio; não encerra investigação, não autoriza publicação, deploy, anúncio, cobrança ou coleta.
 <!-- txai:current:end -->

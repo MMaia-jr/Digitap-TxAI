@@ -1,7 +1,7 @@
 <!-- txai:current:start -->
 # TxAI — handoff
 
-Referência: 13/12/2026 (noite), main em `81b4d45`, nenhuma PR aberta.
+Referência: 14/12/2026 (madrugada), main em `a6399e2` antes desta PR #9; após sua integração, nenhuma PR aberta nesta referência.
 Ler [Status](STATUS_REPORT.md) e [AGENTS.md](../AGENTS.md); confirmar branch/SHA
 realmente acessíveis. Este handoff não concede nova autorização: merge, release,
 deploy, publicação, contato externo, instalação de dependências e alteração de
@@ -9,9 +9,12 @@ infraestrutura exigem autorização específica do responsável humano.
 
 ## Onde estamos
 
-PRs #1–#8 integradas (fundação/engenharia, identidade/continuidade, motor/rig/ciclo,
-site experimental, contribuição Muse/Meta, inventário, memória/kit, formação/protocolo).
-87 testes relatados OK no clone público da main. Integração ≠ homologação ≠ aceite.
+PRs #1–#12 integradas nesta referência (fundação/engenharia, identidade/continuidade,
+motor/rig/ciclo, site experimental, contribuição Muse/Meta, inventário, memória/kit,
+formação/protocolo, oficina/inteligência cumulativa, série *Nós mesmos*, pronúncia
+“Tchai” e esta reconciliação). 87 testes relatados OK no clone público da main em
+13/12/2026 (não reexecutados nesta reconciliação documental).
+Integração ≠ homologação ≠ aceite ≠ publicação.
 
 ## Como continuar (sem depender de lembrança)
 
@@ -29,6 +32,9 @@ site experimental, contribuição Muse/Meta, inventário, memória/kit, formaç�
 
 ## Próximas realizações candidatas (precedência, não autorização)
 
+- Realização prática autorizada, sem transformar descoberta em condição para trabalhar:
+  jornada funcional do DigItap (intenção → necessidade → acordo → realização → memória),
+  arte sobre o piloto existente e pequenas capacidades de formação em uso real.
 - Consolidar para o MVP em uso: fechar lacunas de integração, homologar, conectar
   inteligências à Memória Viva com autorização seletiva e revogação demonstradas.
 - Experimentos já enquadrados: executar o motor corporal fora do Muse de forma
@@ -36,9 +42,13 @@ site experimental, contribuição Muse/Meta, inventário, memória/kit, formaç�
   testar o protocolo de ensino com pessoas voluntárias.
 - Investigação originária: continuar pelas fontes dos próprios povos, incluindo a
   pergunta aberta sobre política de recusa/descarte/devolução do inventário.
+- Hipóteses abertas (não impedimentos documentais): formato de formação, motivo de
+  permanência/retorno, complementaridade e oficina como núcleo, continuidade sob
+  limite de IA, viabilidade econômica. Critério de compreensão/intenção, custo
+  ENG-12 e parada/pivô pré-registrados quando houver experimentação autorizada.
 - Decisões humanas pendentes: licença do TxAI; CI; site oficial a partir do
   patrimônio experimental; Hylo somente se demonstrar menos esforço, boa experiência
-  e segurança.
+  e segurança; publicação/cadência da série e qualquer passo com pessoas.
 
 ## Limites que não se cruzam por implicação
 
