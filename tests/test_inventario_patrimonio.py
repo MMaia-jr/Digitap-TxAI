@@ -19,6 +19,19 @@ class TestInventario(unittest.TestCase):
         for i in self.m["items"]:
             self.assertNotIn("muse-github-snapshot-sync", i["path"])
             self.assertNotIn("__pycache__", i["path"])
+    def test_direitos_por_origem_e_divulgacao(self):
+        classes = {"catalogo-licencas", "derivado-foto-real",
+                   "autoria-propria-licenca-pendente",
+                   "autoria-chatgpt-licenca-pendente",
+                   "gerado-ou-derivado-licenca-pendente",
+                   "estrategia-ou-pessoal", "nao-verificado"}
+        for i in self.m["items"]:
+            self.assertIn(i["rights_class"], classes)
+            self.assertTrue(i["disclosure"])
+            if i["disclosure"] == "nao-divulgar-sem-revisao-humana":
+                self.assertEqual(i["destination"], "drive")
+            if i["rights_class"] in ("estrategia-ou-pessoal", "nao-verificado"):
+                self.assertNotEqual(i["destination"], "repo-candidato")
     def test_binarios_fora_do_repo(self):
         for i in self.m["items"]:
             if i["category"] == "binario":

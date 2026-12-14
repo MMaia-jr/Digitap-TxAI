@@ -4,8 +4,8 @@ Transferência pedida por Marcos: memória, arquivos, inventário e engenharia p
 Este PR é o **inventário**: o que existe, onde fica, com hash e direitos. Nada de binário no repo público.
 
 - Itens inventariados: **2341** (~4.75 GB)
-- Texto/código (candidatos a repo): 280
-- Binários (Drive, hash aqui): 2061
+- Texto/código: 280; candidatos a repo após revisão humana: 225
+- Drive (hash aqui): 2116 itens
 - Excluídos: registros de sincronização locais, `__pycache__`, miniaturas.
 - Licença do TxAI: **pendente de decisão de Marcos**. Hash ≠ autorização de publicação.
 - Estados: produzido ≠ admitido ≠ reproduzido ≠ integrado ≠ aceito. Integração não é homologação nem deploy.
@@ -59,6 +59,25 @@ Este PR é o **inventário**: o que existe, onde fica, com hash e direitos. Nada
 | proposta-ascii-classica | 10 | 5.9 |
 | txai-ciclo-operacional | 10 | 0.0 |
 | avatar-txai-realista | 9 | 9.4 |
+
+## Direitos e divulgação (reclassificação por origem, fechamento 2026-12-13)
+
+A classificação inicial derivava sobretudo da extensão e usava 3 textos
+genéricos — insuficiente para autorizar publicação/reuso. Agora cada item tem
+`rights_class` e `disclosure` por origem conhecida; sem prova, `nao-verificado`:
+
+| rights_class | itens | divulgação |
+|---|---|---|
+| catalogo-licencas | 39 | conforme catálogo item a item (domínio público/CC BY-SA, crédito) |
+| derivado-foto-real | 193 | conforme catálogo item a item |
+| autoria-propria-licenca-pendente | 177 | candidato após revisão humana |
+| autoria-chatgpt-licenca-pendente | 57 | candidato após revisão humana |
+| gerado-ou-derivado-licenca-pendente | 1779 | não publicar sem revisão de direitos |
+| estrategia-ou-pessoal | 9 | não divulgar sem revisão humana (fora do repo público) |
+| nao-verificado | 87 | não divulgar sem revisão humana (metadados/logs de geração) |
+
+Classificação por origem não é verificação item a item de cada arquivo, e
+nenhuma classe concede licença: a licença do TxAI segue pendente de Marcos.
 
 ## Como regenerar
 
