@@ -20,7 +20,11 @@ class TestTerritorioRio(unittest.TestCase):
 
     def test_arte_e_documento_distintos(self):
         self.assertIn("[arte]", HTML)
-        self.assertIn("[documento]", HTML)
+        # Rotulagem evoluiu para dois eixos (natureza x cobertura); o teste
+        # protege a distincao, nao o selo antigo "[documento]".
+        self.assertIn("natureza: fato documentado", HTML)
+        self.assertIn("natureza: expressão artística", HTML)
+        self.assertIn("cobertura:", HTML)
         self.assertIn("não é mapa", HTML)
 
     def test_registro_rio_e_fonte_s16(self):
