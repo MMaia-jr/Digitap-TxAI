@@ -96,7 +96,7 @@ class Scene:
 
 
 def run_cycle(*, target, region_radius, scene, lesson, authorized,
-              idempotency_key, body=None, interrupt_after_contact=False):
+              idempotency_key, body=None, interrupt_after_contact=False, before_effect=None):
     body = body or Body()
     before = {"zoom": scene.zoom}
     base = {"eventos": [], "residuo_h": 0.0,
@@ -123,6 +123,8 @@ def run_cycle(*, target, region_radius, scene, lesson, authorized,
         return {**base, "resultado": "interrompido", "eventos": events}
     events.append({"tipo": "soltura"})
     # Causalidade: efeito somente apos contato confirmado + soltura.
+    if before_effect is not None and not before_effect():
+        return {**base, "resultado": "bloqueado", "eventos": events}
     if lesson.get("consequencia") == "zoom":
         scene.zoom = round(scene.zoom * 2.0, 6)
     scene.applied_effects.add(idempotency_key)
