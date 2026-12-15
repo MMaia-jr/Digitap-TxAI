@@ -50,10 +50,20 @@ class Contrato(unittest.TestCase):
     def test_t4_vigencia(self):
         futura = self.m.criar("a", {"geometria"}, {}, inicio=15)
         self.assertIsNone(self.m.recuperar(futura))
+        # Outra chave nunca consultada no instante exato do vencimento.
+        tardia = self.m.criar("a", {"geometria"}, {"consequencia": "zoom"}, fim=20)
+        self.agora = 19
+        self.assertIsNotNone(self.m.recuperar(self.r))
         self.agora = 20
         self.assertIsNotNone(self.m.recuperar(futura))
         self.assertIsNone(self.m.recuperar(self.r))
         self.assertEqual(self.m.ficha(self.r).estado, "expirada")
+        self.agora = 21
+        self.assertEqual(self.m.ficha(tardia).estado, "ativa")
+        self.assertIsNone(self.m.recuperar(tardia))
+        self.assertEqual(self.m.ficha(tardia).estado, "expirada")
+        self.assertEqual(self.executar(tardia)["resultado"], "bloqueado")
+        self.assertEqual(self.s.zoom, 1)
 
     def test_t5_esquecimento_distinto(self):
         antes = self.m.ficha(self.r)
@@ -86,6 +96,7 @@ class Contrato(unittest.TestCase):
     def test_t8_revogacao_idempotente(self):
         for _ in range(2):
             self.m.revogar(self.r, "a")
+        self.assertEqual(self.m.ficha(self.r).estado, "revogada")
         self.assertEqual(sum(e.tipo == "revogada" for e in self.m.eventos), 1)
 
     def test_revogacao_durante_avaliacao_do_corpo(self):
