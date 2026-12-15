@@ -58,4 +58,7 @@ Integração ≠ homologação ≠ aceite ≠ publicação.
   estratégia/pessoal e não-verificados ficam fora (Drive), com hash/direitos no inventário.
 - Simulação matemática não comprova técnica indígena; teste sintético não proclama
   aprendizagem, autonomia ou utilidade.
+## Experimento de memória autorizada · 15/12/2026
+
+Reproduzir os três comandos do contrato. Revisar cascata, separação entre revogação e esquecimento e o limite de execução sequencial. Manter dados sintéticos. A política de contestação continua em aberto. [Contrato, origem e evidências](../experiments/ciclo-operacional/MEMORIA-AUTORIZADA.md) · base adf0b4c.
 <!-- txai:current:end -->
