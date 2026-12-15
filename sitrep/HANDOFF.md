@@ -58,4 +58,7 @@ Integração ≠ homologação ≠ aceite ≠ publicação.
   estratégia/pessoal e não-verificados ficam fora (Drive), com hash/direitos no inventário.
 - Simulação matemática não comprova técnica indígena; teste sintético não proclama
   aprendizagem, autonomia ou utilidade.
+## Licenciamento em revisão · 15/12/2026
+
+Retomar pela [ficha de origem](../LICENCIAMENTO.md). Conferir motor, recursos do personagem, memória e contribuições das PRs #15 e #16. Nenhuma licença ativada. O próximo registro deve indicar permissões e lacunas por material.
 <!-- txai:current:end -->

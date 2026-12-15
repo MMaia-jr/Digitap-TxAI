@@ -68,4 +68,7 @@ Matriz completa em [engineering.md](../docs/engineering.md). Seleção por tipo 
 - Autoridade por contribuição: quem contribui e responde pelo incremento decide junto; atos externos em nome de Marcos seguem exigindo autorização humana específica.
 - Descoberta na prática: hipóteses de formação, permanência, complementaridade/comunidade e continuidade sob limite de IA seguem abertas; próximo movimento é experimentação/realização prática autorizada, com critério e custo pré-registrados, não nova rodada abstrata.
 - Fechar PR consolida patrimônio; não encerra investigação, não autoriza publicação, deploy, anúncio, cobrança ou coleta.
+## Licenciamento em revisão · 15/12/2026
+
+A [minuta](../LICENCIAMENTO.md) registra o modelo proposto para código e documentação e separa os ativos de identidade. Concessão pendente de revisão por item.
 <!-- txai:current:end -->
