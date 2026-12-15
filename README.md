@@ -30,4 +30,4 @@ O [DigItap](https://github.com/MMaia-jr/digitap) é a infraestrutura mais ampla 
 - Desenvolver em incrementos pequenos, com testes, evidências, portabilidade e revisão independente quando pertinente.
 - Não confundir uma narrativa de IA com consciência demonstrada, uma simulação com realização, ou um artefato renderizado com capacidade reutilizável.
 
-O repositório é público, mas isso não torna todo patrimônio do TxAI público nem concede uma licença de redistribuição. A licença específica do TxAI está pendente de decisão; consulte [Contribuições](CONTRIBUTING.md).
+O repositório é público, mas isso não torna todo patrimônio do TxAI público nem concede uma licença de redistribuição. A [minuta de licenciamento](LICENCIAMENTO.md) separa código, documentação e identidade. A concessão de licenças continua pendente. Consulte [Contribuições](CONTRIBUTING.md).
