@@ -71,4 +71,17 @@ Matriz completa em [engineering.md](../docs/engineering.md). Seleção por tipo 
 ## Experimento de memória autorizada · 15/12/2026
 
 No ciclo sintético, passaram 8 testes do toque, 5 do A/B/C/D e 14 do contrato de memória. A verificação final impediu o zoom após revogação. Sem integração à Memória Viva ou homologação. [Contrato, origem e evidências](../experiments/ciclo-operacional/MEMORIA-AUTORIZADA.md) · base adf0b4c.
+## Revisão da fila em 15/12/2026
+
+A #16 foi integrada por squash em `029ef33`. Os cinco arquivos conferem com `4ad766d`. A revisão reproduziu os dois exemplos e testou em memória a expressão adicional “atento”. As seis expressões percorreram as 13 fases dos quatro movimentos, totalizando 78 combinações. A limpeza do documento atual não remove versões históricas.
+
+| PR | Condição para concluir o recorte |
+| --- | --- |
+| #13 | Decidir se o recorte da oficina segue, precisa de correção ou deve ser arquivado. Conferir o teste pendente antes de integrar. |
+| #14 | Preservar evidências e concluir revisão individual de referências e decisão de encerramento sem merge. |
+| #15 | Registrar o resultado da exportação e da avaliação de loop e legibilidade. Separar o aceite técnico dos geradores da escolha artística do ícone. |
+| #17 | Concluir revisão da minuta e de suas exclusões. A ativação das licenças é outra decisão. |
+| #18 | Reconciliar a contraprova do Codex e os casos do Muse com os testes, explicitar limites e submeter a decisão de integração. |
+
+Ao concluir uma revisão, registrar evidência, decisão e SHA de integração ou motivo de fechamento. Se uma hipótese nova não alterar o aceite atual, registrar o próximo trabalho separadamente.
 <!-- txai:current:end -->
