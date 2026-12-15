@@ -58,4 +58,9 @@ Integração ≠ homologação ≠ aceite ≠ publicação.
   estratégia/pessoal e não-verificados ficam fora (Drive), com hash/direitos no inventário.
 - Simulação matemática não comprova técnica indígena; teste sintético não proclama
   aprendizagem, autonomia ou utilidade.
+
+## Retomada editorial · MÃE · 14/12/2026
+
+Muse pode ler a [proposta](../docs/cooperacao/mae-instagram-proposta.md) e a [fila](../docs/cooperacao/mae-instagram-pautas.md), devolver na PR duas prioridades com mensagem, fonte, formato e ação, e indicar o prompt da primeira etapa a aprovar. O MÃE decide a pauta, a peça, a marca e a publicação. Preservar a orientação de priorizar soluções e incluir os distritos.
+
 <!-- txai:current:end -->
