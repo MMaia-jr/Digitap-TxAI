@@ -63,5 +63,5 @@ Integração ≠ homologação ≠ aceite ≠ publicação.
 Reproduzir os três comandos do contrato. Revisar cascata, separação entre revogação e esquecimento e o limite de execução sequencial. Manter dados sintéticos. A política de contestação continua em aberto. [Contrato, origem e evidências](../experiments/ciclo-operacional/MEMORIA-AUTORIZADA.md) · base adf0b4c.
 ## Custódia experimental · 15/12/2026
 
-Retomar pelo guia de revisão. Pedir contraprova de devolução e novo aceite. Preservar a distinção entre autorização, custódia e contestação. Resolução humana, autenticação e persistência permanecem fora do experimento. [Código, limites e perguntas](../docs/cooperacao/REVISAO-PR18.md).
+Retomar pelo guia de revisão. Contraprova de devolução e novo aceite executada por GPT Work em 72dbd69. Decidir se gestor e custodiante podem coincidir. Preservar a distinção entre autorização, custódia e contestação. Resolução humana, autenticação e persistência permanecem fora do experimento. [Código, limites e perguntas](../docs/cooperacao/REVISAO-PR18.md).
 <!-- txai:current:end -->
