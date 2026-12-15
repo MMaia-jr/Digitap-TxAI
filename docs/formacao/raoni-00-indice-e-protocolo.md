@@ -8,7 +8,7 @@
 | --- | --- | --- |
 | RAONI-01 | A floresta não é uma mercadoria: é condição de vida | [Pesquisa aprofundada](raoni-01-pesquisa-aprofundada-2026-12-15.md), [caderno inicial](raoni-01-valor-da-vida-territorio-propriedade.md), [matriz sintética](raoni-01-matriz-de-ensaios.md), [revisão](raoni-01-revisao-e-r01.md), [prompts R01](raoni-01-r01-prompts-sinteticos.md). Pesquisa versionada, revisão independente/ensaios pendentes. |
 | RAONI-02 | A terra é memória, ancestralidade e futuro | [Pesquisa aprofundada sobre Kapôt Nhĩnore](raoni-02-pesquisa-aprofundada-2026-12-15.md), com referências e três hipóteses técnicas; revisão independente e ensaios pendentes. |
-| RAONI-03 | Liderança sem abandonar as raízes | Não investigado em profundidade neste ciclo. |
+| RAONI-03 | Liderança sem abandonar as raízes | [Investigação sobre identidade e diplomacia](raoni-03-pesquisa-aprofundada-2026-12-15.md): contatos históricos, cinema, campanha internacional de 1989, mediações linguísticas, críticas de representação e três hipóteses R03-A/B/C. Pesquisa versionada; contraparecer e execução de ensaios pendentes. |
 | RAONI-04 | União dos povos | Não investigado em profundidade neste ciclo. |
 | RAONI-05 | Princípios sem subordinação a governos | Não investigado em profundidade neste ciclo. |
 | RAONI-06 | Sabedoria e transmissão | Não investigado em profundidade neste ciclo. |
