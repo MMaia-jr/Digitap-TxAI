@@ -1,8 +1,7 @@
 <!-- txai:current:start -->
 # TxAI — estado operacional
 
-Data de referência: 14/12/2026 (madrugada). Main reconciliada em `a6399e2`, antes da integração desta PR #9.
-Após a integração desta PR, nenhuma PR aberta no Digitap-TxAI nesta referência.
+Referência de 15/12/2026. A [PR #18](https://github.com/MMaia-jr/Digitap-TxAI/pull/18) reúne o experimento de memória e custódia. A validação considerou a main em `029ef33` e o código em `f161423`. O GitHub registra a decisão e o SHA de integração.
 
 ## Estados
 
@@ -24,9 +23,9 @@ Integração na main não é homologação, release nem deploy.
 | #10 | Oficina prática de IA alinhada a DigItap/TxAI; inteligência cumulativa e acesso sob restrição | `5aebf4c` | integrado documentalmente; homologação operacional pendente, nada anunciado/cobrado/coletado |
 | #12 | Correção de pronúncia do TxAI para “Tchai” (não “Chai”) | `2a0ef4f` | integrado; decisão humana de 14/12/2026, histórico preservado |
 | #11 | Série *Nós mesmos* — podcast/vídeo, episódios, público/comunidade, críticas e encerramento editorial | `a6399e2` | integrado documentalmente; nada publicado/agendado, hipóteses de formação/comunidade abertas |
-| #9 | Reconciliação deste Status/Handoff | esta PR | integração documental; não é homologação |
+| #9 | Reconciliação deste Status/Handoff | `adf0b4c` | integração documental; não é homologação |
 
-## Evidência relatada
+## Evidência histórica
 
 - Clone público limpo da main: `python3 -m unittest discover -s tests` → **87 testes OK** (relatado no fechamento das PRs #8/#4/#6/#7 em 13/12/2026; não reexecutado nesta reconciliação documental).
 - Motor executado fora do Muse a partir do clone público: experimento A/B/C/D com `memoria_acrescentou_capacidade: true` e transferência em D, nos limites determinísticos registrados na PR #3.
@@ -68,23 +67,31 @@ Matriz completa em [engineering.md](../docs/engineering.md). Seleção por tipo 
 - Autoridade por contribuição: quem contribui e responde pelo incremento decide junto; atos externos em nome de Marcos seguem exigindo autorização humana específica.
 - Descoberta na prática: hipóteses de formação, permanência, complementaridade/comunidade e continuidade sob limite de IA seguem abertas; próximo movimento é experimentação/realização prática autorizada, com critério e custo pré-registrados, não nova rodada abstrata.
 - Fechar PR consolida patrimônio; não encerra investigação, não autoriza publicação, deploy, anúncio, cobrança ou coleta.
+
 ## Experimento de memória autorizada · 15/12/2026
 
 No ciclo sintético, passaram 8 testes do toque, 5 do A/B/C/D e 14 do contrato de memória. A verificação final impediu o zoom após revogação. Sem integração à Memória Viva ou homologação. [Contrato, origem e evidências](../experiments/ciclo-operacional/MEMORIA-AUTORIZADA.md) · base adf0b4c.
+
 ## Revisão da fila em 15/12/2026
 
 A #16 foi integrada por squash em `029ef33`. Os cinco arquivos conferem com `4ad766d`. A revisão reproduziu os dois exemplos e testou em memória a expressão adicional “atento”. As seis expressões percorreram as 13 fases dos quatro movimentos, totalizando 78 combinações. A limpeza do documento atual não remove versões históricas.
 
 | PR | Condição para concluir o recorte |
 | --- | --- |
-| #13 | Decidir se o recorte da oficina segue, precisa de correção ou deve ser arquivado. Conferir o teste pendente antes de integrar. |
+| #13 | Decidir se o recorte da oficina segue, precisa de correção ou deve ser arquivado. Reexecutar a suíte com o manifesto corrigido antes de integrar. |
 | #14 | Preservar evidências e concluir revisão individual de referências e decisão de encerramento sem merge. |
 | #15 | Registrar o resultado da exportação e da avaliação de loop e legibilidade. Separar o aceite técnico dos geradores da escolha artística do ícone. |
 | #17 | Concluir revisão da minuta e de suas exclusões. A ativação das licenças é outra decisão. |
-| #18 | Reconciliar a contraprova do Codex e os casos do Muse com os testes, explicitar limites e submeter a decisão de integração. |
+| #18 | Escopo técnico de memória e custódia. Governança segue separadamente. |
 
 Ao concluir uma revisão, registrar evidência, decisão e SHA de integração ou motivo de fechamento. Se uma hipótese nova não alterar o aceite atual, registrar o próximo trabalho separadamente.
-## Custódia experimental · 15/12/2026
 
-Na #18, a extensão local em a7ae1ad acrescentou 7 testes aos 27 do recorte. Passaram 34/34 e as três mutações de custódia foram detectadas. A revisão de Muse sobre 9f8f9de cobre apenas a etapa anterior. Em 72dbd69, mais cinco testes de duas fontes passaram, totalizando 39/39 no recorte. A coincidência de gestor e custodiante continua possível. [Código, limites e perguntas](../docs/cooperacao/REVISAO-PR18.md).
+## Evidência da revisão técnica da #18
+
+- GPT Work reconstruiu a árvore de integração pelos arquivos das PRs integradas e da #18, conferindo os identificadores Git de conteúdo. Python 3.12.16, sem instalações. Comando na raiz: `python3 -B -m unittest discover -s tests`.
+- A main em `029ef33` reproduziu 86/87. A versão de integração antes da reconciliação atingiu 112/113, com a mesma falha em `test_itens_existem_e_hash`.
+- A [correção de pronúncia da #12](https://github.com/MMaia-jr/Digitap-TxAI/pull/12) mudou o glossário e a configuração de voz. Os dois hashes antigos conferem com `5aebf4c`. Os dois arquivos atuais conferem com `2a0ef4f`. Em `b096db0`, foram atualizados somente os dois pares de tamanho e SHA-256 no manifesto. A verificação de integridade foi mantida.
+- Após a correção, 113/113 testes passaram, incluindo 39 do ciclo. Os testes anteriores de inventário e transferência ainda emitem avisos de arquivos não fechados. O [guia de revisão](../docs/cooperacao/REVISAO-PR18.md) descreve as três contraprovas, reproduzidas em cópias descartáveis.
+- Muse reproduziu os 27 testes anteriores à custódia. Claude revisou o código por leitura. Para a revisão final, consultar os [pareceres na PR](https://github.com/MMaia-jr/Digitap-TxAI/pull/18#issuecomment-7724913359). Solicitação de parecer não equivale a aprovação.
+
 <!-- txai:current:end -->
