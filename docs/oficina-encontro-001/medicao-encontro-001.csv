@@ -1,8 +1,8 @@
-codigo,modo,presente,desistiu,cinco_validas,cinco_salvas_reabertas,min_ate_cinco_salvas,sexta_inedita,sexta_sem_ajuda,sexta_valida,sexta_salva_reaberta,sexta_segundos,ajudas_35_50,ajudas_50_65,ajudas_revisao,recusa,barreira,abertura_min,lista_min,demo_min,producao_min,revisao_min,desafio_min,fecho_min,duracao_min,preparo_pessoa_min,conducao_pessoa_min,revisao_pessoa_min,incidente,resultado
-P1,,,,,,,,,,,,,,,,,,,,,,,,,,,,,
-P2,,,,,,,,,,,,,,,,,,,,,,,,,,,,,
-P3,,,,,,,,,,,,,,,,,,,,,,,,,,,,,
-P4,,,,,,,,,,,,,,,,,,,,,,,,,,,,,
-P5,,,,,,,,,,,,,,,,,,,,,,,,,,,,,
-P6,,,,,,,,,,,,,,,,,,,,,,,,,,,,,
-SESSAO,,,,,,,,,,,,,,,,,,,,,,,,,,,,,
+codigo,modo,presente,desistiu,cinco_validas,cinco_salvas_reabertas,min_ate_cinco_salvas,sexta_inedita,sexta_sem_ajuda,sexta_valida,sexta_salva_reaberta,sexta_segundos,ajudas_35_50,ajudas_50_65,ajudas_revisao,recusa,barreira,abertura_min,lista_min,demo_min,producao_min,revisao_min,desafio_min,fecho_min,duracao_min,preparo_pessoa_min,conducao_pessoa_min,revisao_pessoa_min,incidente,resultado,desafio_id,conhecia_desafio,ajuda_tipo,acomodacao
+P1,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,
+P2,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,
+P3,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,
+P4,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,
+P5,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,
+P6,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,
+SESSAO,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,

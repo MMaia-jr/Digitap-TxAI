@@ -30,9 +30,9 @@ Registrar somente etapa e categoria de contenção se autorizado.
 | 10–20 | Listar cinco perguntas genéricas de memória ou usar ficha fictícia. |
 | 20–35 | Demonstrar as cinco da costureira. Não demonstrar a sexta. |
 | 35–65 | Produzir cinco. Contar ajudas individuais nos dois blocos de 15 min. |
-| 65–75 | Revisar sozinho ou em dupla. Salvar as cinco e o procedimento, fechar e reabrir. |
-| 75–85 | Revelar desafio inédito simultaneamente. Cada pessoa sinaliza ao reabrir a sexta. Marcar segundos desde a revelação. |
-| 85–90 | Até 50 s por pessoa para ler a sexta fictícia e conferir critérios. Não pedir tela. |
+| 65–73 | Revisar sozinho ou em dupla. Salvar as cinco e o procedimento, fechar e reabrir. |
+| 73–83 | Revelar desafio inédito simultaneamente. Cada pessoa sinaliza ao reabrir a sexta. Marcar segundos desde a revelação. |
+| 83–90 | Até 50 s por pessoa para ler a sexta fictícia e conferir critérios. Reservar os dois minutos restantes para transições. Não pedir tela. |
 
 Cada resposta deve resolver a pergunta, respeitar as condições fornecidas
 ou já praticadas, evitar promessa sem base e dispensar dados pessoais.
@@ -79,7 +79,19 @@ Contar revisão assistida à parte. Falha conhecida exige correção e
 novo ensaio com desafio inédito. Sem execução cega, INCONCLUSIVO.
 Mesmo PASS não comprova capacidade de conduzir seis pessoas.
 
+Se as cinco forem concluídas em menos de 20 minutos de produção sem ajuda,
+registrar INCONCLUSIVO para a dificuldade do instrumento naquele perfil.
+Preservar qualquer falha observada. A janela da sexta continua em 600 segundos.
+
 ## Medição manual
+
+[Revisão do instrumento pelo TxAI](https://github.com/MMaia-jr/Digitap-TxAI/pull/13#issuecomment-7739510837), 15/12. Preencher na linha individual apenas se autorizado.
+
+- `desafio_id` identifica a ficha e versão, como L1 ou M1. Não incluir dados da pessoa.
+- `conhecia_desafio` recebe S ou N. S ou desconhecido impede comprovar ineditismo.
+- `ajuda_tipo` na sexta recebe NENHUMA, PROCEDIMENTO, CONTEUDO ou AMBAS. Só NENHUMA permite declarar execução sem ajuda.
+- `acomodacao` recebe S ou N para ajuste de acesso. Não registrar motivo ou diagnóstico. Se houve orientação sobre a solução, registrar também a ajuda.
+
 
 Usar cópia vazia por sessão, fora do Git, somente com autorização,
 finalidade, acesso e prazo de descarte definidos. Códigos temporários
