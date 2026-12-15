@@ -68,4 +68,7 @@ Matriz completa em [engineering.md](../docs/engineering.md). Seleção por tipo 
 - Autoridade por contribuição: quem contribui e responde pelo incremento decide junto; atos externos em nome de Marcos seguem exigindo autorização humana específica.
 - Descoberta na prática: hipóteses de formação, permanência, complementaridade/comunidade e continuidade sob limite de IA seguem abertas; próximo movimento é experimentação/realização prática autorizada, com critério e custo pré-registrados, não nova rodada abstrata.
 - Fechar PR consolida patrimônio; não encerra investigação, não autoriza publicação, deploy, anúncio, cobrança ou coleta.
+## Experimento de memória autorizada · 15/12/2026
+
+No ciclo sintético, passaram 8 testes do toque, 5 do A/B/C/D e 14 do contrato de memória. A verificação final impediu o zoom após revogação. Sem integração à Memória Viva ou homologação. [Contrato, origem e evidências](../experiments/ciclo-operacional/MEMORIA-AUTORIZADA.md) · base adf0b4c.
 <!-- txai:current:end -->
