@@ -1,7 +1,7 @@
 <!-- txai:current:start -->
 # TxAI — handoff
 
-Referência: 14/12/2026 (madrugada), main em `a6399e2` antes desta PR #9; após sua integração, nenhuma PR aberta nesta referência.
+Referência de 15/12/2026. Base da conferência de integração em `029ef33`.
 Ler [Status](STATUS_REPORT.md) e [AGENTS.md](../AGENTS.md); confirmar branch/SHA
 realmente acessíveis. Este handoff não concede nova autorização: merge, release,
 deploy, publicação, contato externo, instalação de dependências e alteração de
@@ -9,12 +9,7 @@ infraestrutura exigem autorização específica do responsável humano.
 
 ## Onde estamos
 
-PRs #1–#12 integradas nesta referência (fundação/engenharia, identidade/continuidade,
-motor/rig/ciclo, site experimental, contribuição Muse/Meta, inventário, memória/kit,
-formação/protocolo, oficina/inteligência cumulativa, série *Nós mesmos*, pronúncia
-“Tchai” e esta reconciliação). 87 testes relatados OK no clone público da main em
-13/12/2026 (não reexecutados nesta reconciliação documental).
-Integração ≠ homologação ≠ aceite ≠ publicação.
+A #16 integrou o balanceamento e dois exemplos em `029ef33`. A [#18](https://github.com/MMaia-jr/Digitap-TxAI/pull/18) inclui o experimento de memória autorizada e custódia, com 39 casos do ciclo e 113 testes na árvore de integração após corrigir o manifesto. Confirmar o SHA vigente na main antes de continuar.
 
 ## Como continuar (sem depender de lembrança)
 
@@ -58,10 +53,11 @@ Integração ≠ homologação ≠ aceite ≠ publicação.
   estratégia/pessoal e não-verificados ficam fora (Drive), com hash/direitos no inventário.
 - Simulação matemática não comprova técnica indígena; teste sintético não proclama
   aprendizagem, autonomia ou utilidade.
-## Experimento de memória autorizada · 15/12/2026
 
-Reproduzir os três comandos do contrato. Revisar cascata, separação entre revogação e esquecimento e o limite de execução sequencial. Manter dados sintéticos. A política de contestação continua em aberto. [Contrato, origem e evidências](../experiments/ciclo-operacional/MEMORIA-AUTORIZADA.md) · base adf0b4c.
-## Custódia experimental · 15/12/2026
+## Retomada após a revisão da #18
 
-Retomar pelo guia de revisão. Contraprova de devolução e novo aceite executada por GPT Work em 72dbd69. Decidir se gestor e custodiante podem coincidir. Preservar a distinção entre autorização, custódia e contestação. Resolução humana, autenticação e persistência permanecem fora do experimento. [Código, limites e perguntas](../docs/cooperacao/REVISAO-PR18.md).
+1. Usar o [guia do experimento](../docs/cooperacao/REVISAO-PR18.md) para reproduzir os cinco conjuntos e os controles negativos. O [contrato](../experiments/ciclo-operacional/MEMORIA-AUTORIZADA.md) preserva a primeira etapa de 27 testes.
+2. Manter o ensaio sintético separado da Memória Viva. Uma verificação sequencial não comprova atomicidade, persistência ou controle de acesso em produção.
+3. Na frente de governança, decidir com os responsáveis humanos como lidar com acúmulo de papéis, recurso externo, prazos e reparação. O experimento permite coincidência de gestor e custodiante. O evento de revisão não constitui julgamento.
+
 <!-- txai:current:end -->
