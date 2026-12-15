@@ -13,7 +13,7 @@
 | RAONI-05 | Princípios sem subordinação a governos | [Investigação aprofundada sobre Belo Monte, governos, empresas e legitimidade](raoni-05-pesquisa-aprofundada-2026-12-15.md). Diferencia compromissos, decisões administrativas, ações efetivas e resultados; três requisitos candidatos R05-A/B/C. Pesquisa versionada; revisão independente e ensaios pendentes. |
 | RAONI-06 | Sabedoria e transmissão | [Investigação aprofundada: entrevistas, livro e aprendizagem intergeracional](raoni-06-pesquisa-aprofundada-2026-12-15.md): produção de *Memórias do cacique*, papéis dos netos e tradutores, limites editoriais, educação Mẽbêngôkre, autoridade cultural e critérios de aprendizagem; três hipóteses R06-A/B/C. Pesquisa registrada; revisão independente e testes pendentes. |
 | RAONI-07 | Paz sem aceitar a injustiça | [Investigação aprofundada de resistência, confronto, paz e proteção](raoni-07-pesquisa-aprofundada-2026-12-15.md): declarações de Raoni (2019), Guerra da Balsa (1984) com reféns e negociações, manifesto coletivo Piaraçu (2020), diálogo de 2023, direitos e estudos da paz, com três hipóteses R07-A/B/C. Pesquisa versionada; revisão e execução pendentes. |
-| RAONI-08 | Continuidade do legado além de uma pessoa | Não investigado em profundidade neste ciclo. |
+| RAONI-08 | Continuidade do legado além de uma pessoa | [Investigação aprofundada sobre sucessão, instituições, transmissão e legado](raoni-08-pesquisa-aprofundada-2026-12-15.md): entrevista de 2025 sobre Yabuti/Tay, possíveis lideranças políticas, Instituto Raoni e seu Fundo de Legado, ROPNI, pendência territorial e três hipóteses R08-A/B/C. Série documental 01–08 completa; revisões e execução técnica pendentes. |
 
 ## Procedimento para as próximas investigações
 
