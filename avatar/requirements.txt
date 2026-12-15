@@ -1,0 +1,2 @@
+Pillow
+# também é preciso o ffmpeg instalado no sistema (não é pacote Python)
