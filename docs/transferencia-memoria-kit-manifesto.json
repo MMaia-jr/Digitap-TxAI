@@ -80,8 +80,8 @@
   },
   {
    "path": "memoria/glossario-pronuncia-txai.md",
-   "bytes": 2024,
-   "sha256": "12b741b2082a3ce83e3812b201125dbd0a51d665b78187f97f319d94101f94e1",
+   "bytes": 2106,
+   "sha256": "de8c8c28dcc3ca227804081c83735012966c40357a4ae8e2f7e33892a906f0dd",
    "rights": "autoria Marcos/TxAI/ChatGPT; licenca do TxAI pendente de decisao de Marcos; fontes de terceiros citadas nos documentos",
    "state": "produzido",
    "destination": "repo"
@@ -328,8 +328,8 @@
   },
   {
    "path": "producao/transmissao001/config-voz.md",
-   "bytes": 4338,
-   "sha256": "ca26b8261927a701762882cfb2f0a2546ae17d704f8c931effa3ce9f1ee4803c",
+   "bytes": 4565,
+   "sha256": "45595faf0533a9424dba0c064e3979132804e1a2951c0d9068db1152543bc69e",
    "rights": "autoria Marcos/TxAI/ChatGPT; licenca do TxAI pendente de decisao de Marcos; fontes de terceiros citadas nos documentos",
    "state": "produzido",
    "destination": "repo"
