@@ -33,9 +33,13 @@ As linhas abaixo indicam o que investigar. Nenhuma está liberada por esta tabel
 
 Copiar este bloco por arquivo ou grupo com origem, direitos e condições idênticos. Separar exceções em linhas próprias. Usar `desconhecido` para informação sem evidência.
 
-| Caminho e revisão | Origem e modificações | Base de autorização | Escopo e termos | Pendência e revisão |
-| --- | --- | --- | --- | --- |
-| Caminho público + commit ou SHA-256 | Criação, adaptação ou terceiro, ferramentas e revisão humana | Titular ou responsável verificado, evidência pública ou indicação de conferência restrita | Uso interno, publicação, modificação, redistribuição e licenciamento, com atribuições | Pendente, autorizado no escopo indicado ou excluído, com data e responsável |
+| Caminho e revisão | Origem e modificações | Natureza da contribuição | Base de autorização | Escopo e termos | Pendência e revisão |
+| --- | --- | --- | --- | --- | --- |
+| Caminho público + commit ou SHA-256 | Criação, adaptação ou terceiro, ferramentas e revisão humana | Humana, assistida com escolhas humanas documentadas, geração sem contribuição criativa humana demonstrada ou origem indeterminada | Titular ou responsável verificado, evidência pública ou indicação de conferência restrita | Uso interno, publicação, modificação, redistribuição e licenciamento, com atribuições | Pendente, autorizado no escopo indicado ou excluído, com data e responsável |
+
+A classificação proposta na revisão de Claude orienta a investigação. Registrar exemplos verificáveis de seleção, composição, edição e decisões humanas por versão. A ausência de evidência não permite concluir que uma obra esteja em domínio público, atribuir titularidade, aplicar CC0 ou autorizar redistribuição. Deixar o item pendente até revisão.
+
+A [resposta do Muse](https://github.com/MMaia-jr/Digitap-TxAI/pull/17#issuecomment-7724257152) é o primeiro levantamento declaratório. Na #16, os exemplos sintéticos foram integrados em `029ef33`. Na #18, o contrato proposto por Claude foi adaptado com GPT Work para o ciclo existente. Em ambos os casos, manter separadas a comprovação técnica e a autorização para licenciar.
 
 Registrar separadamente assistência de IA e contribuição humana. Não inferir direitos do login que publicou, da ferramenta usada ou de um arquivo estar visível. Não expor documentos pessoais, links privados ou comprovantes restritos. Para divergência de autoria ou pedido de correção, indicar apenas o caminho público e suspender a inclusão do item até revisão humana.
 
