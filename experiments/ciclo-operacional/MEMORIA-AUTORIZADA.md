@@ -44,3 +44,35 @@ Os seis controles adicionais verificam revogação durante o movimento, retomada
 A primeira execução falhou pela ausência do módulo. Antes da integração, o ciclo recusou o argumento before_effect. Após a integração passaram 27 testes do recorte. Numa cópia com a verificação final desabilitada falhou somente o caso de revogação durante a avaliação, com efeito indevido. Não se executou a suíte integral.
 
 ENG-01 preserva versão e retomada. ENG-02 e ENG-05 limitam entradas a dados sintéticos. ENG-04 separa escolhas de teste de decisões humanas. ENG-06 exige contraprova. ENG-08 pede revisão externa. Para retornar à linha de base basta não integrar esta branch. A ficha de origem e as condições de licenciamento são acompanhadas na PR #17.
+
+## Revisão de cobertura e contraprovas
+
+Em 15/12/2026, GPT Work repetiu os testes a partir de `43b53e8` após as perguntas de Claude. O teste de integração do efeito entrou em `4c2bc71`. O bloco abaixo mostra a única linha alterada na cópia descartável para desativar a última verificação. Nenhuma versão desprotegida foi integrada ao código.
+
+```diff
+--- a/experiments/ciclo-operacional/toque_matriz.py
++++ b/experiments/ciclo-operacional/toque_matriz.py
+@@ -123,7 +123,7 @@
+         return {**base, "resultado": "interrompido", "eventos": events}
+     events.append({"tipo": "soltura"})
+     # Causalidade: efeito somente apos contato confirmado + soltura.
+-    if before_effect is not None and not before_effect():
++    if False:
+         return {**base, "resultado": "bloqueado", "eventos": events}
+     if lesson.get("consequencia") == "zoom":
+         scene.zoom = round(scene.zoom * 2.0, 6)
+```
+
+Para reproduzir, aplicar cada alteração isoladamente em uma cópia descartável, executar os três comandos acima e descartar a cópia. A versão intacta deve passar 27/27 no recorte.
+
+| Alteração apenas na cópia | Falha esperada e observada |
+| --- | --- |
+| Desativar a verificação final como no diff | Um teste falha. A cena aplica o efeito mesmo após a revogação durante a avaliação corporal. |
+| Trocar `frozenset.intersection` por `frozenset.union` em memoria_autorizada.py | T2 e o caso de interseção vazia falham. |
+| Trocar `agora >= r.fim` por `agora == r.fim` em memoria_autorizada.py | Em `43b53e8` os 27 testes passaram indevidamente. O T4 reforçado detecta a falha na primeira consulta de outra chave em 21, com fim em 20. A chave inicial é verificada em 19 e 20. |
+
+T5 preserva o hash na ficha local depois da remoção do conteúdo. T7 desativa o emissor, separadamente da revogação de registro do T1. T8 verifica um evento e o estado final no mesmo processo. Não cobre reinício.
+
+**Quem escolheu a regra.** Na implementação deste experimento, GPT Work adotou exclusivamente a invalidação transitiva proposta por Claude para T2 e I3. Essa escolha facilita testar a negativa de uso quando qualquer fonte perde autoridade. Manter derivados com ressalva não foi implementado. Uma política permanente depende de decisão humana.
+
+**Próxima questão de interface.** O [protocolo de ensino](../../docs/formacao/ensinar-a-ensinar.md) pede origem e regra de circulação. Para uma futura revisão pelo Codex, propor que registrar e recuperar preservem a cadeia de transmissão e distingam permissão de ensinar da permissão de agir. Critério sugerido para um adaptador futuro, sem implementação nesta PR: após revogação na fonte de autoridade, negar nova recuperação mesmo com o conteúdo armazenado e impedir o efeito de uma leitura anterior. Definir onde verificar a versão da autorização na mesma operação que aplica o efeito.
