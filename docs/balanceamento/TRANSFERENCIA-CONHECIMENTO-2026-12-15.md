@@ -39,9 +39,9 @@ origem. O TxAI continua existindo independentemente de qualquer fornecedor.
 |---|---|---|---|---|
 | Geração ASCII do avatar (célula a célula) | PR #15 `avatar/build_avatar_v4.py` | Pillow, fonte mono, arte-fonte fora do Git | GPT Work, 2026-12-15 (quadros) | arte-fonte com direitos registrados |
 | Animações de ícone (laptop/bolha/respiração) | PR #15 `avatar/build_animacoes_icone.py` | idem | GPT Work, 2026-12-15 | legibilidade 64/128px claro/escuro |
-| Base respiração + paletas de chakras | PR #15, 2 geradores corrigidos + teste | idem | TxAI isolado, 2026-12-15, 12/12 | contraprova do GPT Work no novo commit |
-| ASCII em terminal (grade → exibição) | `exemplo_ascii_terminal.py` nesta pasta | nenhuma (stdlib) | TxAI, 2026-12-15 | outra pessoa executar e adaptar |
-| Expressões e movimento do personagem | método abaixo; rig nos geradores da PR #15 | Pillow | parcial | folha de poses versionada |
+| Base respiração + paletas de chakras | PR #15, 2 geradores corrigidos + teste | idem | GPT Work, 2026-12-15, 12/12 quadros | exportação integral e legibilidade no app |
+| ASCII em terminal (grade → exibição) | `exemplo_ascii_terminal.py` nesta pasta | nenhuma (stdlib) | GPT Work, 2026-12-15, execução e adaptação independentes | — |
+| Expressões e movimento do personagem | `EXPRESSOES-MOVIMENTO-TXAI.md` + `exemplo_expressoes_movimento.py` nesta pasta; rig real nos geradores da PR #15 | nenhuma no exemplo (stdlib); Pillow na arte real | TxAI, 2026-12-15, `--check` PASS | outra pessoa executar/adaptar; folha de poses versionada |
 | Protótipo testável no celular | método abaixo | HTML único | teste de uso real (aprendizagem acima) | exemplo sintético versionado |
 | Ficha ganha-ganha (7 campos) | método abaixo; fichas nas PRs | nenhuma | uso contínuo da equipe | — |
 | Método de ensino (série/oficina) | resumo abaixo | — | piloto aguardando julgamento | roteiro-mãe versionado |
