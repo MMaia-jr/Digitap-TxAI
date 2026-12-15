@@ -17,6 +17,7 @@ Fundação documental em revisão. Este repositório ainda não contém um motor
 - [Engenharia](docs/engineering.md) — adoção proporcional da ENG-01–12 do DigItap.
 - [Plano](sitrep/PROJECT_PLAN.md) — realizações condicionais, dependências e aceites.
 - [Status](sitrep/STATUS_REPORT.md) e [Handoff](sitrep/HANDOFF.md) — evidências, estado e próxima ação.
+- [Memória autorizada e custódia](docs/cooperacao/REVISAO-PR18.md) — experimento sintético de revogação antes do efeito, com comandos de teste e limites de uso.
 - [Experimento corporal](experiments/rig-v2/README.md) — avaliação delimitada de rig, ASCII e integração com agentes.
 - [Contribuições](CONTRIBUTING.md) — proveniência, direitos e revisão.
 
