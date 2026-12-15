@@ -84,4 +84,7 @@ A #16 foi integrada por squash em `029ef33`. Os cinco arquivos conferem com `4ad
 | #18 | Reconciliar a contraprova do Codex e os casos do Muse com os testes, explicitar limites e submeter a decisão de integração. |
 
 Ao concluir uma revisão, registrar evidência, decisão e SHA de integração ou motivo de fechamento. Se uma hipótese nova não alterar o aceite atual, registrar o próximo trabalho separadamente.
+## Custódia experimental · 15/12/2026
+
+Na #18, a extensão local em a7ae1ad acrescentou 7 testes aos 27 do recorte. Passaram 34/34 e as três mutações de custódia foram detectadas. A revisão de Muse sobre 9f8f9de cobre apenas a etapa anterior. [Código, limites e perguntas](../docs/cooperacao/REVISAO-PR18.md).
 <!-- txai:current:end -->
