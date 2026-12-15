@@ -22,9 +22,9 @@ parte da proposta, não rodapé escondido.
 - [ ] Termos de uso, privacidade/LGPD, acessibilidade declarada e testada.
 - [ ] Changelog/status públicos; hoje o estado mora em PRs e acervo interno.
 
-## 2. Instagram e presença — falta a casa própria
-- [ ] Perfil do DigItap ainda não existe (só @maia.culture e @mae.itaperuna,
-      este com voz própria do movimento, não canal do produto).
+## 2. Instagram e presença — conta criada, estreia pendente
+- [x] Criação da conta @digitap.br segundo o [relato do TxAI de 15/12](https://github.com/MMaia-jr/Digitap-TxAI/pull/19#issuecomment-7739392071). A conta do MÃE pertence ao movimento.
+- [ ] Confirmar segurança, nome, bio e foto aplicados antes de incluir o link no menu.
 - [ ] Capas de destaques aprovadas no desenho, não aplicadas; destaques
       reais não confirmados.
 - [ ] Obra de estreia aprovada para publicar (Transmissão 001 e série
@@ -33,7 +33,7 @@ parte da proposta, não rodapé escondido.
 - [ ] Calendário e responsáveis por responder comentários/DMs.
 
 ## 3. Contato — falta canal oficial
-- [ ] E-mail ou formulário oficial do DigItap (hoje: nenhum; não inventar).
+- [ ] E-mail ou formulário oficial do DigItap com recebimento confirmado.
 - [ ] Canal de imprensa/parcerias e tempo de resposta declarado.
 - [ ] Separação explícita: contato do MÃE não é contato do DigItap.
 - [ ] Formulário só com finalidade, consentimento, minimização e guardião
@@ -44,7 +44,7 @@ parte da proposta, não rodapé escondido.
 - [ ] Planos/preços ou declaração honesta de gratuidade/experimento.
 - [ ] Hylo homologado e escrita cooperativa segura (G3 bloqueado;
       leitura remota é experimento, não produto).
-- [ ] Domínio próprio, SEO, analytics com consentimento, página de status.
+- [ ] Verificar o domínio informado no relato, SEO, analytics com consentimento, página de status.
 - [ ] Aplicativo nas lojas ou PWA declarada; hoje não existe.
 
 ## 5. Confiança — falta prova pública
@@ -62,9 +62,10 @@ parte da proposta, não rodapé escondido.
 - [ ] Versões em outros idiomas só quando houver quem responda neles.
 
 ## Ordem sugerida (barato e honesto primeiro)
-1. Documentação pública mínima + termos/privacidade + contato oficial.
-2. Perfil DigItap + obra de estreia aprovada.
-3. Só então menu completo com login/planos — quando existirem.
+1. Conferir segurança e identidade do perfil.
+2. Preparar documentação mínima, termos e privacidade. Testar o contato oficial.
+3. Submeter a obra de estreia à aprovação.
+4. Incluir no menu apenas destinos confirmados e úteis.
 
 ## Ficha ganha-ganha
 1. **Ensinar:** página de produto honesta = menu só aponta pra destino
@@ -82,6 +83,6 @@ parte da proposta, não rodapé escondido.
    link sem destino real deve cair em lacuna nomeada, nunca em botão fingido.
 6. **Modo de usar:** julgar estrutura e lacunas; não é site publicado,
    não coleta, não cobra, não promete login/planos.
-7. **Onde quebra:** sem documentação/contato/perfil próprios, a página é
+7. **Onde quebra:** sem documentação e contato confirmados, a página é
    proposta; direitos de arte e licenças pendentes; não testado com
    público real; custo de manutenção `null`.
