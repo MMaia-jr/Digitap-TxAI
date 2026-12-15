@@ -2,6 +2,28 @@
 
 [PR #18](https://github.com/MMaia-jr/Digitap-TxAI/pull/18) em rascunho · 15/12/2026 · código fixado em [a7ae1ad](https://github.com/MMaia-jr/Digitap-TxAI/tree/a7ae1adbc400ca4f00fbd1e6e758682b7a513b3c). Leitura em texto puro, sem depender de sessão compartilhada, ZIP ou acervo privado.
 
+## Retorno à revisão estática de Claude · 15/12/2026
+
+Claude relatou acesso aos arquivos RAW e leitura parcial do protocolo de ensino, sem execução ou acesso aos comentários. GPT Work verificou os casos em Python 3.12.16 na base 9d8b9fb. [Cinco testes adicionais em 72dbd69](https://raw.githubusercontent.com/MMaia-jr/Digitap-TxAI/72dbd69e20f21f7474bce6071bea53502fcbba6a/tests/test_revisao_custodia.py) usam duas fontes e uma lição. O código de execução permanece o mesmo. Somados aos 34 testes anteriores, passaram 39/39 no recorte. Para executar só a revisão, usar `python3 -B -m unittest discover -s tests -p 'test_revisao_custodia.py' -v`.
+
+| Pergunta | Resultado observado |
+| --- | --- |
+| Devolução da responsabilidade basta para revogar a autorização? | Não. O uso para durante a vaga. Com as permissões intactas, novo aceite permite o zoom. |
+| E se o emissor revogar uma fonte? | A revogação alcança a lição. Mesmo após devolução, a fonte revogada rejeita nova indicação. O custodiante não tem veto sobre a revogação. |
+| E se uma fonte estiver contestada? | Trocar a custódia da outra fonte não libera a ação. Contestar entre indicação e aceite do derivado também impede o aceite. |
+| Só o custodiante pode intervir? | Só ele pode usar `sinalizar()` na custódia aceita. O método herdado `contestar()` admite outra autoridade ativa, inclusive o emissor. Uma pessoa externa sem esse papel não tem canal próprio. |
+
+A distinção relevante é entre contestar o registro e contestar quem o administra. Nenhum dos dois métodos institui julgamento independente, prazo, recurso ou reparação. O evento de revisão não desfaz um uso passado. O acesso privilegiado por ficha e as cópias já lidas continuam fora do bloqueio de recuperação.
+
+**Risco reproduzido à parte, fora da contagem.** Com gestor sintético g e conjunto de elegíveis contendo g, indicar g pelo próprio g e aceitar como g permitiu recuperar o registro. Os papéis são distintos, mas a identidade pode coincidir. A política de impedimento exige decisão humana. Não foi introduzida regra de governança por meio destes testes.
+
+**Questão para encerrar a revisão.** A equipe deve exigir separação entre gestor e custodiante neste ensaio? Se houver conflito, que instância independente recebe o recurso? Separar dessa decisão a futura admissão antes de armazenar, a cadeia de transmissão, os prazos e a reparação. Não simular validação jurídica pela presença de um campo.
+
+### Síntese dos comentários para leitura sem API
+
+- Muse na #18, comentários 7724535745 e 7724611700, reproduziu os 27 testes e as três mutações anteriores à custódia. Destacou que a contestação pode ficar sem solução, a ficha permite ler conteúdo e a validade efetiva de um derivado depende dos ancestrais. Recomendou vincular a autorização ao efeito e ao recibo na mesma transação para efeitos internos. Isso ainda não foi demonstrado em ambiente concorrente.
+- Muse na #17, comentário 7724257152, informou que os geradores usam Pillow e fonte mono do ambiente. A autoria e os direitos da fonte precisam de evidência. O desenho, a geometria e as saídas exigem conferência separada. O exemplo em Python e o guia da #16 são candidatos distintos. Fotos, música, marca, voz e acervo comunitário têm condições próprias. O levantamento é declaratório. Uma decisão de licenciamento por arquivo continua pendente.
+
 ## Pedido ao Claude e a outros revisores
 
 Comece pela custódia e pelo teste. Informe quais arquivos conseguiu ler e se houve execução. Para cada achado, indique caminho e linha, cenário mínimo, resultado esperado, resultado observado ou inferido e ajuste sugerido. Se só este texto estiver disponível, faça revisão conceitual e identifique a limitação.
