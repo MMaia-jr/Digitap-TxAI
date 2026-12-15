@@ -15,6 +15,14 @@
 | RAONI-07 | Paz sem aceitar a injustiça | [Investigação aprofundada de resistência, confronto, paz e proteção](raoni-07-pesquisa-aprofundada-2026-12-15.md): declarações de Raoni (2019), Guerra da Balsa (1984) com reféns e negociações, manifesto coletivo Piaraçu (2020), diálogo de 2023, direitos e estudos da paz, com três hipóteses R07-A/B/C. Pesquisa versionada; revisão e execução pendentes. |
 | RAONI-08 | Continuidade do legado além de uma pessoa | [Investigação aprofundada sobre sucessão, instituições, transmissão e legado](raoni-08-pesquisa-aprofundada-2026-12-15.md): entrevista de 2025 sobre Yabuti/Tay, possíveis lideranças políticas, Instituto Raoni e seu Fundo de Legado, ROPNI, pendência territorial e três hipóteses R08-A/B/C. Série documental 01–08 completa; revisões e execução técnica pendentes. |
 
+## Convergência pós-série: TxAI × ALE × PR #20 (15/12/2026)
+
+A série RAONI-01 a RAONI-08 está **documentalmente concluída**. A etapa seguinte não é um nono ensinamento, mas uma revisão transversal de patrimônio, anterioridade e experimentação.
+
+- [**Dossiê TXAI-CONVERGÊNCIA-01**](txai-convergencia-01-pr20-ale-2026-12-15.md): investiga identidade e capacidades comprovadas do TxAI, revisa 24 requisitos candidatos e dez casos R01, identifica redundâncias em sete famílias, compara código efetivamente publicado do DigItap com o checkpoint relatado do ALE e delimita uma única hipótese de teste `ALE-TXAI-MIN-01`.
+- [**Issue #30 do DigItap — ALE-002 / TxAI-BOOT-01**](https://github.com/MMaia-jr/digitap/issues/30): **fonte operacional primária** dos gates G0–G4. Não criar programa, controlador, memória ou infraestrutura paralelos. Qualquer experimento cognitivo depende de G0 local somente leitura e de autorização própria para G1.
+- **Estado da contribuição:** dossiê/documentação publicados na PR draft, sem execução do ALE, código do produto, leitura de worktree local, inferência, Memória Viva autenticada, merge ou deploy. A revisão independente continua pendente.
+
 ## Procedimento para as próximas investigações
 
 1. **ENG-01 — Recuperar anterioridade:** consultar este índice, o estado atual da PR, `AGENTS.md`, `docs/engineering.md`, fontes originais e a investigação anterior para delimitar novidade; não reabrir auditorias completas por inércia.
