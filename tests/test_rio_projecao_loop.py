@@ -1,14 +1,9 @@
-# Versão corrigida proposta para tests/test_rio_projecao_loop.py
-# (MMaia-jr/Digitap-TxAI, main 867c918).
-#
-# Conversão de estilo pytest (funções soltas) para unittest.TestCase, para que
-# o comando documentado `python3 -m unittest discover -s tests` descubra
-# também estes 5 testes (118 no total, em vez de 113).
-#
-# Nomes, asserções e intenção preservados; nenhuma asserção enfraquecida.
-# Preparado em 15/12/2026, sem postar nada no GitHub. Para aplicar: substituir
-# o conteúdo de tests/test_rio_projecao_loop.py por este arquivo (sem este
-# cabeçalho, se preferir), em branch/PR próprios com aprovação de Marcos.
+"""Testes de projeção do território navegável do Rio.
+
+Convertidos de funções soltas em estilo pytest para unittest.TestCase,
+para o comando documentado descobrir também estes 5 testes.
+Nomes, asserções e intenção preservados.
+"""
 
 import pathlib
 import unittest
