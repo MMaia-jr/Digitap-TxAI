@@ -11,7 +11,7 @@
 | RAONI-03 | Liderança sem abandonar as raízes | [Investigação sobre identidade e diplomacia](raoni-03-pesquisa-aprofundada-2026-12-15.md): contatos históricos, cinema, campanha internacional de 1989, mediações linguísticas, críticas de representação e três hipóteses R03-A/B/C. Pesquisa versionada; contraparecer e execução de ensaios pendentes. |
 | RAONI-04 | União dos povos | [Investigação aprofundada sobre organização e inteligência coletiva](raoni-04-pesquisa-aprofundada-2026-12-15.md): Piaraçu 2020/2023, Altamira 1989, instituições, garimpo/dissenso, participação de mulheres e pesquisa acadêmica; três requisitos candidatos R04-A/B/C. Pesquisa documentada; revisão e ensaios pendentes. |
 | RAONI-05 | Princípios sem subordinação a governos | [Investigação aprofundada sobre Belo Monte, governos, empresas e legitimidade](raoni-05-pesquisa-aprofundada-2026-12-15.md). Diferencia compromissos, decisões administrativas, ações efetivas e resultados; três requisitos candidatos R05-A/B/C. Pesquisa versionada; revisão independente e ensaios pendentes. |
-| RAONI-06 | Sabedoria e transmissão | Não investigado em profundidade neste ciclo. |
+| RAONI-06 | Sabedoria e transmissão | [Investigação aprofundada: entrevistas, livro e aprendizagem intergeracional](raoni-06-pesquisa-aprofundada-2026-12-15.md): produção de *Memórias do cacique*, papéis dos netos e tradutores, limites editoriais, educação Mẽbêngôkre, autoridade cultural e critérios de aprendizagem; três hipóteses R06-A/B/C. Pesquisa registrada; revisão independente e testes pendentes. |
 | RAONI-07 | Paz sem aceitar a injustiça | Não investigado em profundidade neste ciclo. |
 | RAONI-08 | Continuidade do legado além de uma pessoa | Não investigado em profundidade neste ciclo. |
 
