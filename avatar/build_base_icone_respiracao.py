@@ -19,7 +19,7 @@ import importlib.util, math, os
 from PIL import Image, ImageDraw, ImageFont
 
 HERE = os.path.dirname(os.path.abspath(__file__))
-V4 = os.path.join(HERE, "..", "avatar-txai-evolucao-v4-2026-12-14", "build_avatar_v4.py")
+V4 = os.path.join(HERE, "build_avatar_v4.py")
 spec = importlib.util.spec_from_file_location("v4", V4)
 v4 = importlib.util.module_from_spec(spec); spec.loader.exec_module(v4)
 

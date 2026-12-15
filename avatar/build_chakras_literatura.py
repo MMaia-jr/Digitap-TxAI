@@ -23,8 +23,7 @@ import importlib.util, os
 from PIL import Image, ImageDraw
 
 HERE = os.path.dirname(os.path.abspath(__file__))
-BASE = os.path.join(HERE, "..", "avatar-txai-base-icone-respiracao-2026-12-14",
-                    "build_base_icone_respiracao.py")
+BASE = os.path.join(HERE, "build_base_icone_respiracao.py")
 spec = importlib.util.spec_from_file_location("base", BASE)
 base = importlib.util.module_from_spec(spec); spec.loader.exec_module(base)
 
