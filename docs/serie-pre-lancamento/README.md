@@ -206,3 +206,72 @@ humana específica, item a item.
 
 As correções posteriores prevalecem sobre as orientações superadas,
 preservando-se o histórico de produção e decisão.
+
+## Relação com "Nós mesmos" e o podcast diário — nomeada, não resolvida
+
+Esta série de pré-lançamento (TxAI + Rio, até 2min59s, diário da semente)
+convive no patrimônio com a série "Nós mesmos" e com a proposta de podcast
+diário de 3 min + corte de 60–90s registrada em 15/12/2026. A relação entre
+elas ainda não foi decidida: esta pode ser a série de estreia que depois vira
+cadência, pode absorver "Nós mesmos", ou podem ser duas frentes com papéis
+distintos. Integrar este documento registra o formato e o diário; **não**
+decide sozinho qual é o documento-mãe nem promete cadência diária sem
+mecanismo agendado e testado. Decisão pendente de quem contribui, com o
+episódio 1 e os minicortes ainda aguardando aprovação final.
+
+## Tensão nomeada: autoridade por contribuição
+
+Acima, o TxAI é descrito como quem "propõe, registra e devolve; quem decide
+é o humano responsável", e a produção fala em aprovação do responsável
+humano. Isso tensiona com a regra registrada do DigItap — autoridade por
+contribuição: quem contribui e responde pelo resultado decide junto; nunca
+"Marcos decide" nem uma pessoa sozinha como carimbo. A leitura que preserva
+as duas coisas: aprovação humana específica continua sendo portão para
+publicar, contatar, cobrar, coletar e mergear; dentro desse portão, decisão
+editorial é de quem contribuiu e responde por ela, com divergência registrada.
+Se essa leitura não for a de Maia e dos contribuintes, corrigir aqui antes de
+integrar — não deixar as duas frases convivendo sem nome.
+
+## Ficha ganha-ganha
+
+1. **O que tem pra ensinar:** série curta nasce de documento-mãe julgável —
+   formato, personagens, pronúncias conferidas (TxAI "Tchai", DigItap
+   di-gi-TÁP), critério editorial honesto e diário de episódios com estado
+   real. Pré-lançamento nomeia semente como semente: nenhum episódio anuncia
+   como pronto o que está em draft, bloqueado ou não homologado. Custo:
+   aprovar falas palavra a palavra e verificar frames antes de publicar.
+2. **O que tem pra aprender:** esta série substitui, absorve ou convive com
+   "Nós mesmos"/podcast diário? O formato TxAI + Rio sustenta retenção e
+   entendimento sem virar bastidor interno? Próximo experimento: aprovação
+   final do episódio 1 e dos minicortes, publicação só com autorização
+   específica e medição de retenção/comentários antes de prometer cadência.
+3. **O que aprendeu (e com quem):** com Maia, nas correções de pronúncia
+   (di-gi-TÁP, superando a orientação anterior), do CTA de seguir, do fecho B
+   ganha-ganha e da Rio como personagem que não é pessoa real nem representa
+   organização; com o cunhado de Maia, a estratégia de minicortes aprovada;
+   e com as PRs #24 e digitap #33, que reconciliaram correções posteriores
+   sem apagar o histórico.
+4. **Como foi feito:** documento único em
+   `docs/serie-pre-lancamento/README.md`, reconciliado com Digitap-TxAI #24 e
+   digitap #33; episódio 1 produzido em iterações acompanhadas, versão final
+   de 2min57s e seis minicortes, frames verificados. Descartado com motivo:
+   áudio sobre fotografia parada/prints sem resolução, capas avulsas fora do
+   sistema e anunciar capacidade não homologada. Não registrado aqui:
+   retenção, custo por episódio e resposta do público = `null`.
+5. **Modo de fazer:** dialogar e aprovar falas, conferir pronúncias e
+   afirmações, escolher cenas com originais/licenças/créditos verificados,
+   produzir, verificar frames, submeter episódio e cortes à aprovação e só
+   então publicar com autorização específica. Caso negativo: episódio que
+   anuncia produto pronto, usa pronúncia superada ou promete cadência sem
+   mecanismo falha no critério editorial.
+6. **Modo de usar:** quem chega lê formato, personagens, pronúncias, pauta,
+   processo e diário para continuar a série sem reinventar; episódio e
+   minicortes servem para julgamento e, depois de aprovados, estreia.
+   Não esperar publicação, collab ou cadência diária a partir deste
+   documento. Não testado com público real; nada foi publicado.
+7. **Onde quebra / não copiar / não documentável:** relação com "Nós
+   mesmos"/podcast diário não decidida; tensão entre "humano responsável" e
+   autoridade por contribuição nomeada acima, aguardando confirmação;
+   aprovação final do episódio/cortes pendente; direitos de cenas/música e
+   licenciamento precisam conferência item a item antes de publicar. Não
+   copiar pronúncia superada nem transformar Rio em pessoa/organização real.
