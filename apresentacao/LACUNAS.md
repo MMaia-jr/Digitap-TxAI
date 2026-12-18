@@ -22,9 +22,16 @@ parte da proposta, não rodapé escondido.
 - [ ] Termos de uso, privacidade/LGPD, acessibilidade declarada e testada.
 - [ ] Changelog/status públicos; hoje o estado mora em PRs e acervo interno.
 
-## 2. Instagram e presença — conta criada, estreia pendente
-- [x] Criação da conta @digitap.br segundo o [relato do TxAI de 15/12](https://github.com/MMaia-jr/Digitap-TxAI/pull/19#issuecomment-7739392071). A conta do MÃE pertence ao movimento.
-- [ ] Confirmar segurança, nome, bio e foto aplicados antes de incluir o link no menu.
+## 2. Instagram e presença — perfil aplicado, estreia pendente
+- [x] Conta @digitap.br criada e convertida a profissional/empresa em
+      15/12/2026. Nome de exibição "DigItap | Tecnologia cooperativa",
+      bio A, link digitap.com.br e e-mail comercial contato@digitap.com.br
+      constando no perfil, conferidos por leitura. A conta do MÃE pertence
+      ao movimento.
+- [ ] Foto de perfil definitiva pendente da logo escolhida/aplicada;
+      categoria escolhida no app voltou `null` na leitura do conector —
+      conferir no app. Segurança da conta (2FA, senha única, dispositivos)
+      é passo de Maia no app, não confirmado aqui.
 - [ ] Capas de destaques aprovadas no desenho, não aplicadas; destaques
       reais não confirmados.
 - [ ] Obra de estreia aprovada para publicar (Transmissão 001 e série
@@ -33,7 +40,10 @@ parte da proposta, não rodapé escondido.
 - [ ] Calendário e responsáveis por responder comentários/DMs.
 
 ## 3. Contato — falta canal oficial
-- [ ] E-mail ou formulário oficial do DigItap com recebimento confirmado.
+- [x] E-mail comercial contato@digitap.com.br consta no perfil do
+      @digitap.br.
+- [ ] Recebimento confirmado nesse e-mail (teste de ida e volta) e/ou
+      formulário oficial; constar no perfil não prova recebimento.
 - [ ] Canal de imprensa/parcerias e tempo de resposta declarado.
 - [ ] Separação explícita: contato do MÃE não é contato do DigItap.
 - [ ] Formulário só com finalidade, consentimento, minimização e guardião
@@ -62,7 +72,7 @@ parte da proposta, não rodapé escondido.
 - [ ] Versões em outros idiomas só quando houver quem responda neles.
 
 ## Ordem sugerida (barato e honesto primeiro)
-1. Conferir segurança e identidade do perfil.
+1. Conferir segurança, categoria e foto definitiva do perfil.
 2. Preparar documentação mínima, termos e privacidade. Testar o contato oficial.
 3. Submeter a obra de estreia à aprovação.
 4. Incluir no menu apenas destinos confirmados e úteis.
