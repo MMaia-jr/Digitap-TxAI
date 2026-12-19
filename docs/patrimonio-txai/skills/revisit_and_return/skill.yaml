@@ -1,0 +1,8 @@
+name: "revisit_and_return"
+title: "Revisit, align, produce once, and return the record"
+description: "Use before proposing or creating a form, site, page, video, episode, series, logo, tool, design or contribution for a project with existing work, when aligning lines, audio, cast voices, scenes and a demo before production, and when recording a decision or teaching the user gave for that project."
+category: "Work and knowledge"
+include_in_prompt: true
+skill_improvement:
+  managed: true
+  status: active
