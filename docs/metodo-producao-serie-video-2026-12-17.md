@@ -35,6 +35,18 @@ Correções anteriores que esta regra consolida: diálogo e falas aprovadas ante
 - [ ] 4. Transições e microcenas definidas — sim do Maia
 - [ ] 5. Montagem uma vez só + revisão integral antes de entregar — aprovação final do Maia antes de qualquer postagem
 
+## Verificação proporcional no próximo episódio
+
+Aplicar [ENG-01/03/04/06/08/09/11/12](engineering.md) no checklist e na ficha já existentes, sem novo relatório, ferramenta ou etapa:
+
+- **Contexto:** recuperar somente a regra vigente, a versão aprovada da etapa, seu antecessor e as falhas pertinentes; apontar para fontes/hashes, sem transcrever histórico. Preservar decisões e ampliar a leitura se houver dúvida de autoridade ou segurança.
+- **Portão:** registrar o sim humano com a versão identificável da etapa (referência e, para arquivo, hash), não apenas com o nome da etapa. Alteração material invalida a aprovação afetada e as dependentes que deixaram de corresponder; retomar somente daí. Não iniciar a próxima etapa enquanto faltar esse aceite. Se já houver mecanismo de controle aplicável, reutilizá-lo e verificar a recusa de avanço sem aceite; checklist é regra de trabalho, não prova de bloqueio técnico.
+- **Regressões de falhas reais:** antes da entrega, conferir a ordem e os aceites; comparar fala/voz/pronúncia por personagem, cena com trecho aprovado, movimento previsto com movimento observado e revisão integral (legenda, overlay, identidade própria e arquivo corrigido sem cache). Rejeitar declaração de entrega sem artefato recuperável. Esses critérios derivam das falhas e proibições acima; acrescentar apenas casos novos constatados, reutilizar testes e evidências válidos por versão. Priorizar verificações determinísticas onde couber; juízo artístico continua humano.
+- **Revisão independente:** fornecer critérios e versão antes da conclusão do autor; distinguir defeito, risco, preferência e falta de evidência. Não forçar consenso nem premiar texto longo ou autoria. Revisor aponta a evidência e o limite; o aceite artístico e a publicação continuam com Maia.
+- **Economia observada:** na ficha existente, registrar resultado aceito (ou estado pendente), rodadas de correção material, intervenções humanas extraordinárias para desbloquear, repasses manuais de contexto e tempo do início ao aceite. Separar os sims humanos previstos das correções/desbloqueios e do transporte de contexto; medida desconhecida = `null`, não zero. Não estimar economia sem base comparável. Primeiro uso mede a linha de base, não prova ganho.
+
+A aplicação ao produto DigItap segue seus próprios contratos, gates de segurança e homologação; o método artístico não impõe cinco aprovações a cada mudança de código. A prova ocorre na realização em andamento, não em outra frente de documentação.
+
 ## Ficha ganha-ganha (7 campos)
 
 1. **O que foi aprendido:** o método de cinco etapas com sim em cada uma é a economia real; pular etapa e copiar peça de outra série gera retrabalho e rejeição.
