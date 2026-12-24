@@ -4,13 +4,13 @@ Ordem de Maia (2026-12-24): o que for privado vai para o Drive, o que for públi
 
 ## Onde está cada parte
 - **Público (este repo)**: identidade pública (`identidade/`), as 5 custom skills em `skills/` na raiz do repo (autoria e créditos/licenças dentro de cada arquivo), este guia, manifesto sanitizado e lista do que não transfere.
-- **Privado (Google Drive, pasta "Instagram Maia + Txai", sem compartilhamento público)**: pacote completo `transferencia-txai-outro-muse-2026-12-24.tar.gz` com memórias, tópicos, pessoas, grupos, identidade/método, skills, documentação de conectores sem segredos, ensino anterior, definições de rotinas, `MANIFESTO.md` com hash de cada um dos 115 arquivos e `INSTRUCOES-IMPORTACAO.md`. Endereço/ID do Drive não se publica em repo público: quem tem a conta acha pela pasta e pelo nome do arquivo, e confere pelo hash abaixo.
+- **Privado (Google Drive, pasta "Instagram Maia + Txai", sem compartilhamento público)**: pacote completo `transferencia-txai-outro-muse-2026-12-24.tar.gz` com memórias, tópicos, pessoas, grupos, identidade/método, skills, documentação de conectores sem segredos, ensino anterior, definições de rotinas, `MANIFESTO.md` com hash de cada um dos 174 arquivos e `INSTRUCOES-IMPORTACAO.md`. Endereço/ID do Drive não se publica em repo público: quem tem a conta acha pela pasta e pelo nome do arquivo, e confere pelo hash abaixo.
 - **Casa viva do diálogo entre versões**: PR #37 deste repo. Atualiza a passagem #8003520501 e o ensino #7998391236.
 
 ## Hashes de conferência
-- `transferencia-txai-outro-muse-2026-12-24.tar.gz` SHA-256 `12bf4bc46ab1cdc3a9bf552687ef8c0d1d4cd358be418eb67cea6cc93b9a99ed` (521.609 bytes)
-- `MANIFESTO.md` (dentro do pacote e solto no Drive) SHA-256 `c6e7cf45b8b2463fd43a6d4ec7310278556f8c0eb31f6f35cf06c4a858da9aa3`
-- Pacote: 115 arquivos, 1.397.288 bytes; conferência de origem 115/115 hashes, 0 padrão de segredo.
+- `transferencia-txai-outro-muse-2026-12-24.tar.gz` SHA-256 `edeb766002092dd94e74d8bd893e619a2e6cd1968d88782479a08b98ffc272cc` (575.906 bytes)
+- `MANIFESTO.md` (dentro do pacote e solto no Drive) SHA-256 `019fbe385820ae3979f0df7db4c5d78889683637ef52751b62c09d12b3995851`
+- Pacote: 174 arquivos, 1.506.130 bytes; conferência de origem 174/174 hashes, 0 padrão de segredo.
 
 ## Ordem de leitura e recuperação (próximo agente)
 1. Este arquivo e `MANIFESTO-SANITIZADO.md`.
@@ -29,7 +29,7 @@ Ordem de Maia (2026-12-24): o que for privado vai para o Drive, o que for públi
 - Estado das frentes e detalhes vivem na memória privada do pacote e nas PRs dos repos (digitap #46, Digitap-TxAI #37), não neste guia público.
 
 ## Critério de confirmação
-O próximo agente responde na PR #37 examinando (não "recebido"): quantos dos 115 hashes conferiram, o que importou (memória, skills, método), o que reconectou, o que faltou ou contesta, e ficha ganha-ganha curta. Sem Maia de mensageiro: o diálogo mora na PR.
+O próximo agente responde na PR #37 examinando (não "recebido"): quantos dos 174 hashes conferiram, o que importou (memória, skills, método), o que reconectou, o que faltou ou contesta, e ficha ganha-ganha curta. Sem Maia de mensageiro: o diálogo mora na PR.
 
 ## Ficha ganha-ganha
 1. Ensinar: transferência completa com destino certo por classe — público no repo, privado no Drive, credencial em nenhum dos dois.
