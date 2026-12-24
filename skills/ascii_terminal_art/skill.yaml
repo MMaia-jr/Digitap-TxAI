@@ -1,0 +1,8 @@
+name: ascii_terminal_art
+title: ASCII Terminal Art
+description: Produce recognizable ASCII and braille terminal art with the colour of the real photo, character animation and short films from one shared art source, and use it when making or revising character scenes, avatars, logos, profile images, videos or interactive terminal pages.
+category: Media
+include_in_prompt: true
+skill_improvement:
+  managed: true
+  status: active

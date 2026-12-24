@@ -1,0 +1,8 @@
+name: documentacao_ganha_ganha
+title: Documentação Ganha-Ganha
+description: Document every TxAI/DigItap contribution with the seven-field ficha (ensinar, aprender, aprendeu, como foi feito, modo de fazer, modo de usar, onde quebra), and use it whenever delivering a prototype, artwork, video, code change, PR, investigation or workshop material.
+category: Work and knowledge
+include_in_prompt: true
+skill_improvement:
+  managed: true
+  status: active

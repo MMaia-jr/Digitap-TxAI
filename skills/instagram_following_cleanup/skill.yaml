@@ -1,0 +1,8 @@
+name: instagram_following_cleanup
+title: Instagram Following Cleanup
+description: Group the accounts the user follows on Instagram, cross who does not follow back, and unfollow in small sharp daily batches by the criteria the user settled, with the list and profile photos shown before each batch.
+category: Communication
+include_in_prompt: true
+skill_improvement:
+  managed: true
+  status: active
